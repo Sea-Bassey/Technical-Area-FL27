@@ -1,0 +1,126 @@
+# id|name|what they do|kinds (shirt, sleeve, training, travel)|logo style (optional)|tile colour rrggbb (optional; else a light tint by id). Logos: sNN.png, 512x256. All invented.
+1|Northfield Bank|a retail bank|shirt,sleeve
+2|Vireo Mobile|a mobile phone network|shirt,sleeve
+3|Brightwater Energy|a renewable energy supplier|shirt,sleeve
+4|Kestrel Motors|a car maker|shirt,sleeve
+5|Orbelle Telecom|a broadband and telecoms company|shirt,sleeve
+6|Larkspur Insurance|an insurance company|shirt,sleeve
+7|Copperline Logistics|a parcel delivery company|shirt,sleeve
+8|Nova Kitchens|a kitchen appliance maker|sleeve
+9|Aldmere Brewery|a craft brewery|sleeve
+10|Stratovia Cloud|a cloud computing company|shirt,sleeve
+11|Harbour and Finch|an online fashion retailer|shirt,sleeve
+12|Quayside Homes|a house builder|sleeve
+13|Redwing Software|a software company|shirt,sleeve
+14|Sterling Vale Finance|an investment firm|shirt
+15|Lumora Grid|an electricity network|sleeve
+16|Cobalt Pay|a payments app|shirt,sleeve
+17|Marrow Coffee|a coffee shop chain|sleeve
+18|Tidewell Water|a bottled water brand|sleeve,training
+19|Oakhurst Building Society|a building society|shirt,sleeve
+20|Vantor Tyres|a tyre maker|sleeve
+21|Solace Hotels|a hotel group|shirt,sleeve,travel
+22|Quill and Ledger|an accountancy firm|sleeve
+23|Halo Streaming|a video streaming service|shirt,sleeve
+24|Ember Gas|a gas supplier|sleeve
+25|Crestmark Watches|a watchmaker|sleeve
+26|Driftwood Cider|a cider maker|sleeve
+27|Polarine Data|a data centre company|shirt,sleeve
+28|Saffron Foods|a food company|shirt,sleeve
+29|Ridgeback Security|a security company|sleeve
+30|Atlasway Freight|a shipping and freight company|shirt,sleeve
+31|Halcyon Air|an airline|shirt,travel
+32|Skyvane Airways|an airline|shirt,travel
+33|Northline Rail|a railway company|travel
+34|Corvid Coaches|a coach travel company|travel
+35|Albatross Air|a charter airline|travel
+36|Meridia Rail|a high speed rail operator|travel
+37|Tern Travel|a travel agency|travel,sleeve
+38|Waypoint Car Hire|a car hire company|travel
+39|Bluepeak Airlines|an airline|shirt,travel
+40|Easterly Ferries|a ferry company|travel
+41|Pinecrest Health|a private health clinic group|training,sleeve
+42|Vitalis Nutrition|a sports nutrition brand|training
+43|Strideform|a running shoe and sportswear brand|training
+44|Kinetra Labs|a sports science lab|training
+45|Ironbark Fitness|a gym equipment maker|training
+46|Clearwater Physio|a physiotherapy clinic chain|training
+47|Pulsewave Wearables|a fitness tracker maker|training,sleeve
+48|Granite Sports Science|a performance analysis company|training
+49|Fernleaf Foods|a healthy food brand|training,sleeve
+50|Apexa Turf|a pitch and grass company|training
+51|Halden and Rowe|a private bank|shirt,sleeve|an elegant serif wordmark only, no symbol, in deep green
+52|VOLTA|an electric car charging network|shirt,sleeve|a bold geometric all-capitals wordmark with a lightning cut through the letter O, electric blue and black
+53|Bramble and Co|a jam and preserves maker|sleeve|a round vintage stamp badge with the name around the edge, berry red and cream
+54|Zentro|an online marketplace|shirt,sleeve|a playful rounded lowercase wordmark, bright orange
+55|Kite Mobile|a budget mobile network|shirt,sleeve|a simple kite symbol above the name, stacked, sky blue and yellow
+56|Monarch Lager|a lager brand|sleeve|a retro crest with a crown above flowing script lettering, gold and dark red
+57|Fjordline|a cruise ferry line|travel|a minimal line drawing of a ship's bow with thin spaced capitals, navy
+58|PEAKFUEL|an energy drink|training,sleeve|aggressive slanted italic capitals with a mountain peak, black and lime green
+59|Tallis Tea|a tea company|sleeve|a classic serif wordmark with a small leaf, dark teal
+60|Orbit Games|a video game publisher|shirt,sleeve|a ringed planet monogram with blocky letters, purple and black
+61|Hearthstone Homes|an estate agent|sleeve|a house outline holding a monogram H beside the name, warm red
+62|Nimbus Air|a low cost airline|shirt,travel|a soft cloud symbol and a rounded friendly wordmark, bright red
+63|Castellan Wealth|a wealth manager|shirt|a heraldic castle tower mark above small spaced capitals, stacked, dark gold and black
+64|Tiko|a food delivery app|shirt,sleeve|a square app-icon style mark with a smiling bowl and a chunky lowercase name, hot orange
+65|Wrenfield Tools|a power tool maker|sleeve,training|heavy industrial stencil capitals in a rectangle, yellow and black
+66|Lumen Optics|an optician chain|sleeve|a thin circle with a light ray and a light sans-serif wordmark, turquoise
+67|Baxter and Vine|a wine merchant|sleeve|a handwritten signature style wordmark, burgundy
+68|GRID8|a data analytics company|training,sleeve|a grid of eight dots forming a square beside monospaced capitals, dark blue and green
+69|Sunloop Solar|a solar panel installer|shirt,sleeve|a looping sun made of one line above the name, stacked, orange and yellow
+70|Ostler Coaches|a luxury coach company|travel|an art deco winged wheel with capitals underneath, stacked, silver grey and navy
+71|Pemberton Shirtmakers|a tailor|sleeve|a small monogram P in a diamond with a refined serif name, charcoal
+72|Rivet Workwear|a workwear brand|training,sleeve|a hexagonal bolt-head badge with the name inside, rust orange and dark grey
+73|Calypso Juice|a fruit juice brand|sleeve,training|bouncy hand-drawn lettering with an orange slice, orange and green
+74|Northgate Parcels|a courier|shirt,sleeve|an arrow built into the letter N beside condensed capitals, red and dark blue
+75|Aurelia Hotels|a boutique hotel group|travel,sleeve|a thin elegant sunburst above widely spaced capitals, stacked, gold on its own
+76|Brio Espresso|a coffee machine maker|sleeve|a retro Italian style script wordmark with an underline flourish, espresso brown and red
+77|Tundra Outdoor|an outdoor clothing brand|training,sleeve|a pine tree and mountain inside a circle patch, forest green and white
+78|Pixelforge|a web design studio|sleeve|a pixel-art anvil with pixel style lettering, violet and black
+79|Mercer Marine|a boat builder|travel,sleeve|an anchor monogram inside a rope circle, navy and red
+80|Swift and Sure|a breakdown recovery service|travel|a swift bird in flight above the name, stacked, yellow and black
+81|Verdant Bank|an online bank|shirt,sleeve|a single leaf made of two shapes and a modern lowercase wordmark, emerald green
+82|Hollis Dairy|a dairy|sleeve,training|a friendly 1950s style oval badge with script lettering, light blue and cream
+83|TRAKR|a parcel tracking app|shirt,sleeve|a location pin inside the letter A of wide capitals, teal and black
+84|Stonebridge Law|a law firm|sleeve|a simple arched bridge above small serif capitals, stacked, slate grey
+85|Jetstream Holidays|a package holiday company|shirt,travel|a curved jet trail swoosh under a bold wordmark, sunny yellow and blue
+86|Oakwell Physio|a sports injury clinic|training|a running figure made of two strokes beside a clean name, green and navy
+87|Copperpot Kitchens|a restaurant chain|sleeve|a copper pot illustration above hand lettered capitals, stacked, copper and dark brown
+88|Zephyr Cycles|a bicycle maker|training,travel|a bicycle wheel with wind lines and italic capitals, light blue and black
+89|Ardent Insurance|an insurer|shirt,sleeve|a shield with a flame beside a solid sans-serif wordmark, red and navy
+90|Mosswood Garden Centres|a garden centre chain|sleeve|an acorn and oak leaf stamp with the name around it in a circle, dark green
+91|Blue Harbour Shipping|a container shipping line|shirt,travel|a container ship silhouette in a square beside stacked capitals, blue and white
+92|Quantum Fibre|a fibre broadband provider|shirt,sleeve|converging light lines forming a Q with a thin futuristic wordmark, cyan and dark blue
+93|Finch and Farrow|a furniture maker|sleeve|a small perched finch above a serif name, stacked, mustard and charcoal
+94|Ironclad Gym|a gym chain|training|a kettlebell with thick block capitals, black and red
+95|Sapphire Rail|a sleeper train company|travel|a faceted gem and a streamlined train line, royal blue and silver grey
+96|Honeybrook Bakery|a bakery chain|sleeve|a honeycomb hexagon and warm script lettering, honey yellow and brown
+97|Kairo Electronics|an electronics maker|shirt,sleeve|a minimal all-capitals wordmark with a distinctive letter K, black and red
+98|Seaglass Spa|a spa and wellness company|training,travel|a soft wave circle with thin lowercase lettering, sea green
+99|Bolt and Barrel|a hardware shop chain|sleeve|a retro shop sign rectangle with slab serif letters, red and cream
+100|Everline Pensions|a pension provider|shirt,sleeve|an unbroken line forming an E, beside a calm sans-serif wordmark, plum and grey
+101|Nightjar Audio|a headphone maker|shirt,sleeve|a sleek minimal bird-wing soundwave mark above thin wide-spaced capitals, stacked, in white and warm gold|14161f
+102|Solara Bank|a digital bank|shirt,sleeve|a rising half sun built from concentric arcs beside a confident modern wordmark, in white and soft yellow|e4572e
+103|Verdigris Hotels|a design hotel group|travel,sleeve|an ornate art nouveau monogram V in a thin oval frame with elegant serif capitals below, stacked, in cream and pale gold|1f4e46
+104|Kobalt Energy|an electricity company|shirt,sleeve|a hexagon split by a lightning line with heavy geometric capitals, in white and cyan|0b2a6f
+105|Petrel Airways|a long haul airline|shirt,travel|a single-line seabird in flight sweeping over refined italic lettering, in white and silver grey|7a1f3d
+106|Maison Clair|a perfume house|sleeve|a luxury fashion style high-contrast serif wordmark with a tiny star, in ivory only|111111
+107|Tangent Labs|an artificial intelligence company|shirt,sleeve|a circle touched by a straight line, very minimal, with a lowercase techno wordmark, in white and mint green|2b1a55
+108|Brasswick Ale|a traditional brewery|sleeve|a Victorian pub-sign style badge with hops, banner and ornate lettering, in cream and brass gold|3b2414
+109|Ultramar Cruises|a cruise line|travel|a compass rose fused with a wave above stately capitals, stacked, in white and aqua|083d56
+110|Rosso Corsa Motors|a sports car maker|shirt,sleeve|a racing stripe shield with a prancing stylised R and fast italic capitals, in white and yellow|b3121d
+111|Juniper and Sage|an organic supermarket|sleeve,training|a hand-drawn botanical sprig wreath around friendly rounded lettering, in cream and soft lime|2f5d3a
+112|Obsidian Watches|a luxury watchmaker|sleeve|a faceted gem crown above ultra-thin spaced capitals, stacked, in silver and white|0c0c10
+113|Papaya|a mobile payments app|shirt,sleeve|a juicy rounded lowercase wordmark with a leaf on the letter p, playful, in white and pale yellow|ff7a1a
+114|Glacier Springs|a mineral water brand|training,sleeve|a crisp mountain peak with a water drop cut out, clean capitals, in white and ice blue|1c7fb5
+115|Hexa Sport|a sportswear brand|training,sleeve|a dynamic six-sided swoosh mark, bold slanted capitals, in white and neon yellow|18181b
+116|Magnolia Insurance|an insurance company|shirt,sleeve|a soft magnolia flower from overlapping petals beside a calm serif wordmark, in white and blush peach|46325c
+117|Railhaus|a rail travel booking app|travel|a rounded square app mark with two converging rails, chunky lowercase name, in white and bright yellow|d1345b
+118|Cinder and Oak|a barbecue restaurant chain|sleeve|a flame inside an oak leaf, rustic woodcut style with slab lettering, in cream and ember orange|2a1d18
+119|Lyra Telecom|a mobile network|shirt,sleeve|five dots forming a constellation harp beside a smooth modern wordmark, in white and lilac|3a0ca3
+120|Topaz Air|a regional airline|shirt,travel|a faceted gem tail-fin with a flowing ribbon and bold italic name, in white and sky blue|f2a900
+121|Bastion Security|a cyber security company|sleeve,training|a fortress shield built from pixels with strong condensed capitals, in white and signal green|10202b
+122|Florentine Gelato|an ice cream maker|sleeve|a retro Italian parlour script with a little cone and stripes, in cream and pistachio green|c2416b
+123|Summit Physio Labs|a sports medicine company|training|a heartbeat line turning into a mountain ridge above tidy capitals, stacked, in white and coral|12355b
+124|Wildermoor Whisky|a distillery|sleeve|a stag head engraved in fine lines within a diamond, classic capitals below, stacked, in pale gold and cream|1d2a22
+125|Nomad Luggage|a suitcase maker|travel,sleeve|a globe made of suitcase straps beside a bold stencil wordmark, in white and sand|5a3e2b

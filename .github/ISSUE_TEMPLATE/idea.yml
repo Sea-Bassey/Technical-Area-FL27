@@ -1,0 +1,27 @@
+name: Suggestion
+description: Something Technical Area should do, or do differently
+title: "[Suggestion] "
+labels: ["suggestion", "beta"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: The suggestion
+      description: What would you like to be able to do as a manager, or what should work differently?
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: Which part
+      options: [Office, Inbox, Club, Squad, Finances, Staff, Transfers, World, Career, Settings, Controls, Something new]
+  - type: textarea
+    id: why
+    attributes:
+      label: Why it matters to you
+      description: The moment in a season where you missed it.
+  - type: dropdown
+    id: much
+    attributes:
+      label: How much would you use it
+      options: [Every session, Now and then, Rarely, but it would be nice]
