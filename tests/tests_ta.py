@@ -1272,8 +1272,11 @@ def test_allstar_invite_letter_and_answer():
         TA_TROPHY_NEW = { season = "2026", name = "FA Cup", date = "2027-05-20" }
     ''')
     g.frames(130)
+    assert list(g.L.eval("MOCK.as_calls").values() or []) == [], "a domestic cup brought the tour"      # 0.99.72: champions only
+    g.L.execute('TA_TROPHY_NEW = { season = "2026", name = "UEFA Europa League", date = "2027-05-20" }')
+    g.frames(130)
     titles = [r[5] for r in g.inbox() if len(r) > 5]
-    assert titles.count("The World XI All-Star Tour, 2027-05-20") == 1, titles[-6:]
+    assert titles.count("The All-Star Tour, 2027-05-20") == 1, titles[-6:]
     assert g.state().get("as.xi.n") == "1" and g.state().get("as.xi.1", "").startswith("as|10|1|Erling Haaland|CF")
     assert g.state().get("as.open") == "1"
     assert g.state().get("as.cal", "") == "", g.state().get("as.cal")      # no tile on the invitation's day
@@ -1292,7 +1295,7 @@ def test_allstar_waits_for_april():
             allstar_enabled = function() return true end,
             allstar_invite = function(w) MOCK.as_calls[#MOCK.as_calls + 1] = "invite " .. w; return nil, "building" end,
             allstar_offer = function() return nil end }
-        TA_TROPHY_NEW = { season = "2026", name = "League Cup", date = "2027-02-10" }
+        TA_TROPHY_NEW = { season = "2026", name = "league title", date = "2027-02-10", league = true }
     ''')
     g.frames(130)
     assert list(g.L.eval("MOCK.as_calls").values() or []) == [], "asked in February"

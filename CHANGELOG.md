@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.99.73 (2026-12-13)
+From the first All-Star Tour match seen in the game (the fixture joined the August tour).
+
+- The all-stars have their crest in Technical Area (crests\\5129.png); before, the tile showed the letters WS.
+- Calendar: the star on the All-Star Tour match is small and sits in the bottom corner. It was large and covered the round's name.
+
+## 0.99.72 (2026-12-13)
+The All-Star Tour, first step. Checked with the test harness; the August match itself has not yet been seen in the game.
+
+- The all-star match is now the All-Star Tour: the season's best go round the world to play its champions. The letter, the calendar tile and the wording say so.
+- The tour comes only for champions: a league title or a continental cup. A domestic cup alone no longer brings it. A league title did not bring the invitation at all before (only cup finals were looked at); it does now.
+
 ## 0.99.71 (2026-12-13)
 Needs the transfer module at v123. Checked with the test harness; the offer itself was proven in the game by the transfer module's own test (an offer made, shown on the game's screen, accepted, the manager moved).
 

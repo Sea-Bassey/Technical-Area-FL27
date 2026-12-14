@@ -7,7 +7,7 @@
 -- sider.ini needs  luajit.ext.enabled = 1  (the DLL is loaded through ffi).
 -- Sider gives modules no pcall and no require, so this file uses neither.
 
-local m = { version = "0.99.71" }
+local m = { version = "0.99.73" }
 
 -- game versions this build was checked on (size of FL_2027.exe in bytes)
 local KNOWN_EXE = { [461007872] = "27.1.2" }
@@ -1574,6 +1574,15 @@ function TA_AS.lines(list, a, b)
     for i = a, math.min(b, #list) do local x = list[i]; if type(x) == "table" then o[#o + 1] = string.format("- %s, %s (%s)", tostring(x.name or "?"), tostring(x.position or ""), tostring(x.club or "")) end end
     return table.concat(o, NL)
 end
+-- 0.99.72 (the All-Star Tour): the tour comes for champions only: a league title or a continental cup. A domestic cup
+-- alone does not bring it.
+function TA_AS.earns(tn)
+    if type(tn) ~= "table" then return false end
+    if tn.league then return true end
+    local low = tostring(tn.name or ""):lower()
+    for _, w in ipairs({ "champions league", "europa league", "conference league", "libertadores", "sudamericana" }) do if low:find(w, 1, true) then return true end end
+    return false
+end
 function TA_AS_PUSH(ctx, put, date)
     local F = ctx and ctx.fl27 and ctx.fl27.friendlies
     if not (F and F.allstar_enabled) then put("as.on", 0); return end
@@ -1582,7 +1591,7 @@ function TA_AS_PUSH(ctx, put, date)
     local tn = TA_TROPHY_NEW
     -- 0.99: the board brings it up at the end of the season only, from April; a trophy won earlier waits until then
     local mon = tonumber(tostring(date or ""):match("^%d+%-(%d+)")) or 0
-    if tn and TA_AS.asked ~= tn and en and F.allstar_invite and mon >= 4 and mon <= 6 then
+    if tn and TA_AS.asked ~= tn and en and F.allstar_invite and mon >= 4 and mon <= 6 and TA_AS.earns(tn) then
         TA_AS.asked = tn
         local o, why = F.allstar_invite("tour")
         say("all-star: invited after " .. tostring(tn.name) .. ": " .. (o and "offer ready" or tostring(why)))
@@ -1601,9 +1610,9 @@ function TA_AS_PUSH(ctx, put, date)
     local key = tostring(o.when or "") .. tostring(o.day)
     local dd = tostring(o.day)
     local shown = dd:match("^%d%d%d%d%d%d%d%d$") and (dd:sub(1, 4) .. "-" .. dd:sub(5, 6) .. "-" .. dd:sub(7, 8)) or dd
-    local title = "The World XI All-Star Tour, " .. shown
+    local title = "The All-Star Tour, " .. shown
     local have = false
-    for _, m2 in ipairs(IN.msgs) do if m2.title == title or m2.title == "An all-star invitation, " .. shown then have = true end end
+    for _, m2 in ipairs(IN.msgs) do if m2.title == title or m2.title == "The World XI All-Star Tour, " .. shown or m2.title == "An all-star invitation, " .. shown then have = true end end
     local pl = type(o.players) == "table" and o.players or {}
     -- 0.97: their eleven on a pitch (as.xi.i = as|slot|pid|name|pos|pos|club|club id), and the man in their dugout (as.mgr)
     do
@@ -1633,9 +1642,9 @@ function TA_AS_PUSH(ctx, put, date)
     end
     if not have then
         local tro = TA_TROPHY_NEW and TA_TROPHY_NEW.name
-        inbox_add(date, "allstar", title, "The board is looking to enter the club into the World XI All-Star Tour next summer." ..
+        inbox_add(date, "allstar", title, "The All-Star Tour wants to stop here next summer. Each year the best players of the season go round the world to play its champions, and we are on the list." ..
             (tro and (" The organisers asked for us after the " .. clean(tro) .. ".") or " The organisers asked for us by name.") .. NL .. NL ..
-            "## The match" .. NL .. "A World XI of the season's best, picked by the organisers, against our first team, as part of our summer tour. It counts for nothing in the table and everything on the television." .. NL .. NL ..
+            "## The match" .. NL .. "The all-stars, the best player of the season in every position and none of them ours, against our first team, as part of our summer tour. It counts for nothing in the table and everything on the television." .. NL .. NL ..
             "## Their eleven" .. NL .. TA_AS.lines(pl, 1, 11) .. (#pl > 11 and (NL .. NL .. "## On the bench" .. NL .. TA_AS.lines(pl, 12, 22)) or "") .. NL .. NL ..
             "## What the board says" .. NL .. "\"A sell-out, a worldwide audience and our players beside the best in the game. The decision is yours, but we would like to say yes.\"")
     end
@@ -10127,6 +10136,7 @@ season_day = function(T, tr, b)
     local month = tostring(tr.date):sub(1, 7)
     local merit = fin_merit(month, pos, n)
     local champion = pos == 1
+    if champion and not late then TA_TROPHY_NEW = { season = season, name = "league title", date = tostring(tr.date), league = true } end      -- 0.99.72: the All-Star Tour comes for the champions
     if AM_SEASON_BONUS then AM_SEASON_BONUS(tr, champion, #cups, pos, target, n, function(due)
         local Bm = FIN and FIN.ctx and FIN.ctx.fl27 and FIN.ctx.fl27.budget
         if Bm and Bm.set and TA_BUDGET_ADD(Bm, -due / 1e6) == true then FIN_ADD("exp", "bonuses", due, tostring(tr.date):sub(1, 7)) end
