@@ -1267,7 +1267,7 @@ def test_allstar_invite_letter_and_answer():
                 players = { { player_id = 1, name = "Erling Haaland", club_id = 2, club = "Manchester City", position = "CF" } } }; return nil, "building" end,
             allstar_offer = function() return offer end,
             allstar_accept = function() MOCK.as_calls[#MOCK.as_calls + 1] = "accept"; offer = nil; sched = { accepted = true, joined = false, from = 20270802, to = 20270808, comp_name = "Pre-season friendly Cup" }; return true end,
-            allstar_scheduled = function() return sched end,
+            allstar_scheduled = function() if sched and MOCK.as_join then sched.joined = true; sched.day = 20270805 end return sched end,
             allstar_decline = function() MOCK.as_calls[#MOCK.as_calls + 1] = "decline"; return true end }
         TA_TROPHY_NEW = { season = "2026", name = "FA Cup", date = "2027-05-20" }
     ''')
@@ -1284,6 +1284,11 @@ def test_allstar_invite_letter_and_answer():
     assert g.state().get("as.open") == "0"
     assert g.state().get("as.cal") == "2027-08-02|2027-08-08|0", g.state().get("as.cal")
     assert list(g.L.eval("MOCK.as_calls").values()) == ["invite tour", "accept"], list(g.L.eval("MOCK.as_calls").values())
+    # 0.99.74: once the match is in the tour, the transfer module's fixtures are dropped, once
+    g.L.execute('MOCK.fxr = 0; MOCK.ctx_last.fl27.transfers.refresh_fixtures = function() MOCK.fxr = MOCK.fxr + 1; return true end')
+    g.frames(130); assert g.L.eval("MOCK.fxr") == 0
+    g.L.execute('MOCK.as_join = true')
+    g.frames(260); assert g.L.eval("MOCK.fxr") == 1, g.L.eval("MOCK.fxr")
     return g
 
 def test_allstar_waits_for_april():

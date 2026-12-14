@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.99.74 (2026-12-13)
+Needs the transfer module at v124 for this fix (older ones behave as before).
+
+- Calendar: when the All-Star Tour match went into the summer tour, the club it replaced stayed on the calendar until the next game day, though the game's own schedule had changed. The transfer module kept the fixtures for the day; its list is now dropped at the moment the match joins.
+
 ## 0.99.73 (2026-12-13)
 From the first All-Star Tour match seen in the game (the fixture joined the August tour).
 

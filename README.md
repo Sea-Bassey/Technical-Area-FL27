@@ -28,7 +28,7 @@ The full list, page by page with pictures: [FEATURES.md](FEATURES.md). What come
 ## What you need
 
 SP Football Life 2027 (game version 27.1.2) started through Sider. The download carries Technical Area and the modules
-it works with (AI transfers v118, budget, write guard, ML Home, ML_FastForward); see [INSTALL.md](INSTALL.md).
+it works with (AI transfers v125, budget, write guard, ML Home, ML_FastForward); see [INSTALL.md](INSTALL.md).
 Optional: minifaces in your livecpk folders (`common\render\symbol\player\<id>.dds`) for player pictures; ReShade
 6.x (its effects pause while Technical Area is open).
 

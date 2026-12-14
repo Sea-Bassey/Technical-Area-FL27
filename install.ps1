@@ -20,7 +20,7 @@ param(
 $ErrorActionPreference = "Stop"
 $here = Split-Path -Parent $MyInvocation.MyCommand.Path
 $LINE = 'lua.module = "technical_area.lua"'
-$NEED_TRANSFERS = 116                # the lowest AI transfers module this Technical Area works with (set_playing_style)
+$NEED_TRANSFERS = 124                # the lowest AI transfers module this Technical Area works with (since 0.99.74)
 $KNOWN_EXE = @(461007872)            # FL_2027.exe sizes of the game builds the in-memory features were measured on
 $script:log = @()
 $script:problems = 0

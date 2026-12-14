@@ -7,7 +7,7 @@
 -- sider.ini needs  luajit.ext.enabled = 1  (the DLL is loaded through ffi).
 -- Sider gives modules no pcall and no require, so this file uses neither.
 
-local m = { version = "0.99.73" }
+local m = { version = "0.99.74" }
 
 -- game versions this build was checked on (size of FL_2027.exe in bytes)
 local KNOWN_EXE = { [461007872] = "27.1.2" }
@@ -1600,6 +1600,13 @@ function TA_AS_PUSH(ctx, put, date)
     -- tour's window, from|to), or joined to it (the real fixture, which the calendar shows by itself). as.cal = from|to|joined
     local sch = F.allstar_scheduled and F.allstar_scheduled()
     if type(sch) == "table" and sch.accepted then
+        -- 0.99.74: the match has just gone into the tour: the transfer module keeps the fixtures for the game day, so the
+        -- calendar showed the club it replaced until the next day. Its list is dropped once (transfers v124).
+        if sch.joined and TA_AS.joined ~= tostring(sch.day) then
+            TA_AS.joined = tostring(sch.day)
+            local T = ctx.fl27.transfers
+            if T and T.refresh_fixtures then T.refresh_fixtures() end
+        end
         local function iso(n) local d2 = tostring(n or ""); return d2:match("^%d%d%d%d%d%d%d%d$") and (d2:sub(1, 4) .. "-" .. d2:sub(5, 6) .. "-" .. d2:sub(7, 8)) or "" end
         put("as.cal", sch.joined and (iso(sch.day) .. "|" .. iso(sch.day) .. "|1") or (iso(sch.from) .. "|" .. iso(sch.to) .. "|0"))
         put("as.calname", clean(sch.comp_name or ""))

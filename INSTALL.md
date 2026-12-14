@@ -14,7 +14,7 @@ Everything else comes in the download:
 | Module | What it does for Technical Area |
 |---|---|
 | `technical_area.lua` + `technical_area\` | the app itself, with crests, league logos, trophies, staff portraits and the world map |
-| `fl27_ai_transfers.lua` (v118) | CPU clubs buy, sell and loan; Technical Area reads the league, squads and fixtures through it |
+| `fl27_ai_transfers.lua` (v125) | CPU clubs buy, sell and loan; Technical Area reads the league, squads and fixtures through it |
 | `fl27_budget.lua` | board budgets, wage ceiling, the board's expectation |
 | `fl27_write_guard.lua` | stops a game crash that memory-writing modules can trigger |
 | `fl27_ml_home.lua` | a "Technical Area" item on the Master League home screen |
