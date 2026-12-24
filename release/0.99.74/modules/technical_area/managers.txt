@@ -1,0 +1,74 @@
+# Technical Area: managers. name|year of birth|nationality|styles (comma separated)
+# Styles: Master tactician, Tactician, Motivator, Man-manager, Pragmatist, Possession, Gegenpress, Counter-attacker,
+# Defensive, Attacking, High line, Youth developer, Disciplinarian, Innovator, Boring
+# Matched by name to the manager the game gives a club (accents and case ignored). Add or change lines freely.
+Pep Guardiola|1971|Spain|Master tactician,Possession,Innovator
+Carlo Ancelotti|1959|Italy|Man-manager,Pragmatist,Motivator
+Jürgen Klopp|1967|Germany|Motivator,Gegenpress,Attacking
+José Mourinho|1963|Portugal|Pragmatist,Defensive,Disciplinarian
+Diego Simeone|1970|Argentina|Motivator,Defensive,Counter-attacker
+Mikel Arteta|1982|Spain|Tactician,Possession,Disciplinarian
+Arne Slot|1978|Netherlands|Tactician,Possession,Attacking
+Xabi Alonso|1981|Spain|Master tactician,Innovator,Possession
+Luis Enrique|1970|Spain|Tactician,Possession,Disciplinarian
+Hansi Flick|1965|Germany|Attacking,High line,Man-manager
+Thomas Tuchel|1973|Germany|Master tactician,Innovator
+Antonio Conte|1969|Italy|Motivator,Disciplinarian,Tactician
+Massimiliano Allegri|1967|Italy|Pragmatist,Defensive,Boring
+Simone Inzaghi|1976|Italy|Tactician,Counter-attacker
+Gian Piero Gasperini|1958|Italy|Attacking,Innovator,Youth developer
+Unai Emery|1971|Spain|Tactician,Pragmatist
+Enzo Maresca|1980|Italy|Possession,Tactician
+Ange Postecoglou|1965|Australia|Attacking,High line,Motivator
+Eddie Howe|1977|England|Motivator,Gegenpress
+Oliver Glasner|1974|Austria|Counter-attacker,Tactician
+Thomas Frank|1973|Denmark|Tactician,Pragmatist
+Rúben Amorim|1985|Portugal|Tactician,Innovator
+Roberto De Zerbi|1979|Italy|Possession,Innovator,Attacking
+Marco Silva|1977|Portugal|Tactician,Attacking
+Andoni Iraola|1982|Spain|Gegenpress,Attacking
+Nuno Espírito Santo|1974|Portugal|Pragmatist,Counter-attacker
+David Moyes|1963|Scotland|Pragmatist,Defensive,Man-manager
+Sean Dyche|1971|England|Defensive,Pragmatist,Boring
+Fabian Hürzeler|1993|Germany|Innovator,Possession
+Vincent Kompany|1986|Belgium|Possession,Attacking
+Julian Nagelsmann|1987|Germany|Master tactician,Innovator
+Erik ten Hag|1970|Netherlands|Possession,Disciplinarian
+Mauricio Pochettino|1972|Argentina|Gegenpress,Youth developer
+Zinedine Zidane|1972|France|Man-manager,Motivator
+Didier Deschamps|1968|France|Pragmatist,Man-manager
+Luciano Spalletti|1959|Italy|Tactician,Possession
+Stefano Pioli|1965|Italy|Pragmatist,Man-manager
+Maurizio Sarri|1959|Italy|Possession,Tactician
+Igor Tudor|1978|Croatia|Gegenpress,Disciplinarian
+Marcelo Gallardo|1976|Argentina|Motivator,Tactician
+Lionel Scaloni|1978|Argentina|Man-manager,Pragmatist
+Roberto Martínez|1973|Spain|Possession,Man-manager
+Ralf Rangnick|1958|Germany|Gegenpress,Innovator
+Niko Kovač|1971|Croatia|Disciplinarian,Pragmatist
+Sebastian Hoeneß|1982|Germany|Tactician,Attacking
+Francesco Farioli|1989|Italy|Possession,Innovator
+Peter Bosz|1963|Netherlands|Attacking,Gegenpress,High line
+Sérgio Conceição|1974|Portugal|Motivator,Disciplinarian
+Abel Ferreira|1978|Portugal|Pragmatist,Tactician
+Rafael Benítez|1960|Spain|Defensive,Tactician
+Steven Gerrard|1980|England|Motivator
+Frank Lampard|1978|England|Attacking,Youth developer
+Gareth Southgate|1970|England|Pragmatist,Man-manager
+Brendan Rodgers|1973|Northern Ireland|Possession,Man-manager
+Imanol Alguacil|1971|Spain|Tactician,Youth developer
+Ernesto Valverde|1964|Spain|Pragmatist,Man-manager
+José Bordalás|1964|Spain|Defensive,Pragmatist,Boring
+Paulo Fonseca|1973|Portugal|Possession,Attacking
+Cesc Fàbregas|1987|Spain|Possession,Attacking
+Kieran McKenna|1986|Northern Ireland|Tactician,Possession
+Graham Potter|1975|England|Innovator,Tactician
+Raffaele Palladino|1984|Italy|Tactician
+Thiago Motta|1982|Italy|Possession,Innovator
+Jesse Marsch|1973|United States|Gegenpress,Motivator
+Marco Rose|1976|Germany|Gegenpress
+Dino Toppmöller|1980|Germany|Attacking,Tactician
+Thiago Alcântara|1991|Spain|Possession,Innovator
+Míchel|1975|Spain|Possession,Attacking
+Liam Rosenior|1984|England|Possession,Man-manager
+Pedro Martins|1970|Portugal|Pragmatist

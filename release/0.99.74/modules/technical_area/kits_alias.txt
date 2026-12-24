@@ -1,0 +1,68 @@
+# kits_alias.txt: the game's club name|the name in kits.txt. Add a line for any club whose shirt still shows the crest colours.
+AA Argentinos Juniors|Argentinos Juniors
+AA Estudiantes de Río Cuarto|Estudiantes de Rio Cuarto
+ACF Fiorentina|Fiorentina
+Al Ahli Saudi FC|Al-Ahli
+Al Ettifaq FC|Al-Ettifaq
+Al Hilal Saudi FC|Al-Hilal
+Al Ittihad Club|Al-Ittihad
+Al Nassr FC|Al-Nassr
+Al Shabab FC|Al-Shabab
+Associação Chapecoense de Futebol|Chapecoense
+Atalanta BC|Atalanta
+Bayern München|Bayern Munich
+Beşiktaş JK|Besiktas
+CA Central Córdoba|Central Cordoba (SdE)
+CA San Lorenzo de Almagro|San Lorenzo
+CA Tucumán|Atletico Tucuman
+CA Unión|Union de Santa Fe
+CR Flamengo|Flamengo
+CR Vasco da Gama|Vasco da Gama
+CS Independiente Rivadavia|Independiente Rivadavia
+CSD Defensa y Justicia|Defensa y Justicia
+Cercle Brugge KSV|Cercle Brugge
+Clube Athletico Paranaense|Athletico Paranaense
+Clube Atlético Mineiro|Atletico Mineiro
+Clube do Remo|Remo
+Cruzeiro EC|Cruzeiro
+EC Bahia|Bahia
+Excelsior Rotterdam|Excelsior
+FC Bayern München|Bayern Munich
+FC Internazionale Milano|Inter
+Feyenoord Rotterdam|Feyenoord
+GD Estoril Praia|Estoril Praia
+Genoa CFC|Genoa
+Grêmio FBPA|Gremio
+Havre AC|Le Havre AC
+Instituto Atlético Central Córdoba|Instituto
+Inter Milan|Inter
+Internazionale|Inter
+Los Angeles Galaxy|LA Galaxy
+OGC Nice Côte d'Azur|OGC Nice
+PSV Eindhoven|PSV
+RC Strasbourg Alsace|RC Strasbourg
+Real Betis Balompié|Real Betis
+Real Sociedad de Fútbol|Real Sociedad
+Royal Charleroi SC|Sporting Charleroi
+Royal Standard de Liège|Standard Liege
+Royale Union Saint-Gilloise|Union Saint-Gilloise
+SC Corinthians Paulista|Corinthians
+SE Palmeiras|Palmeiras
+Sport-Club Freiburg|SC Freiburg
+Al Fayha Club|Al-Fayha
+Al Kholood Club|Al-Kholood
+Ettifaq Club|Al-Ettifaq
+Al Qadsiah FC|Al-Qadsiah
+Al Riyadh SC|Al-Riyadh
+Al Khaleej FC|Al-Khaleej
+Al Taawoun FC|Al-Taawoun
+Al Fateh SC|Al-Fateh
+NEOM SC|NEOM SC
+Gimnasia y Esgrima de Mendoza|Gimnasia y Esgrima Mendoza
+Racing de Santander|Racing Santander
+RC Deportivo de La Coruña|Deportivo La Coruna
+Málaga CF|Malaga
+SC Telstar|Telstar
+CF Estrela da Amadora|Estrela da Amadora
+OH Leuven|OH Leuven
+RAAL La Louvière|RAAL La Louviere

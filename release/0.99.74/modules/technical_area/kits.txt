@@ -1,0 +1,687 @@
+# kits.txt
+# SP Football Life 2027 - Technical Area overlay kit data
+# Generated 2026-11-27
+#
+# FORMAT (one line per kit, two per club):
+#   club name|kit|pattern|primary hex|secondary hex|trim hex|sleeve hex
+#   kit     = home | away
+#   pattern = plain | stripes | hoops | halves | sash | chevron | pinstripe | quarters
+#   Lines starting with "#" are comments; parsers should skip them.
+#
+# METHODOLOGY: Hex codes are estimates read from official launch images and
+# manufacturer colour names, not crest colours and not Pantone-certified values.
+# Liverpool is anchored to the true red #C8102E with white trim as specified.
+# Patterns are mapped to the nearest allowed value (e.g. checkerboard -> quarters,
+# zig-zag -> chevron, horizontal pinstripes -> hoops, single chest band -> hoops).
+#
+# CONFIDENCE TIERS (listed per league):
+#   S = design/colours described in cited 2026/27 launch coverage
+#   T = kit released, colours taken from the club's standard identity (verify)
+#   U = kit released but colours not confirmed; written as a commented line
+#       ("#U ...") rather than invented. Replace before shipping.
+#
+# SEASONS USED:
+#   Europe + Saudi Arabia: 2026/27.
+#   Brazil (Serie A 2026, Jan-Dec 2026) and Argentina (Liga Profesional 2026,
+#   Apertura + Clausura): 2026 calendar-year kits, because these leagues run
+#   on the calendar year and their 2026 season is the one in play during the
+#   European 2026/27 season. Some Argentine clubs (River, Boca, Independiente,
+#   Tigre) moved to "26-27" kits mid-2026; where so, the current kit applies.
+#   USA (MLS 2026, Feb-Dec 2026): 2026 kits. home = primary, away = secondary.
+#   MLS releases one new kit per club per year; the other carries over.
+#
+# NOT RELEASED YET:
+#   - No European or Saudi top-flight club found without released 2026/27
+#     home and away kits as of 2026-11-27.
+#   - Brazil 2027 and MLS 2027 kits: not released; 2026 kits used (see above).
+#   - Al-Hilal 2027/28 (first adidas) kits are leaked only; ignored.
+
+########## ENGLAND - PREMIER LEAGUE 2026/27 ##########
+# Clubs: 17 retained + promoted Coventry City, Ipswich Town (automatic), Hull City (play-off).
+# Source: https://www.espn.com/soccer/story/_/id/49163915/premier-league-202627-kits-ranking-every-jersey-released-arsenal-chelsea-liverpool-man-city-man-united-tottenham
+# Source: https://en.wikipedia.org/wiki/2026_EFL_Championship_play-off_final
+# S: all except T for Arsenal home, Bournemouth home, Sunderland home, Hull away base colour.
+# Liverpool away: white with red and grey detailing, mid-1980s style (This Is Anfield, liverpoolfc.com); "navy" claim unsupported.
+# Crystal Palace away: black "Eagle Black" with red and blue detailing on neck and cuffs (cpfc.co.uk); red-blue design is the separate "Eagle Wings" third (Football Fashion).
+# Chelsea away: plain black with "Midwest Gold" laurel pattern on collar and cuffs (ESPN, 21 Jul 2026).
+Arsenal|home|plain|#DB0007|#FFFFFF|#FFFFFF|#FFFFFF
+Arsenal|away|chevron|#F4D03F|#1F4E9C|#1F4E9C|#F4D03F
+Aston Villa|home|plain|#670E36|#95BFE5|#95BFE5|#95BFE5
+Aston Villa|away|plain|#141414|#C9A646|#670E36|#141414
+Bournemouth|home|stripes|#DA291C|#000000|#000000|#DA291C
+Bournemouth|away|chevron|#B8A5D6|#2A2A2A|#2A2A2A|#B8A5D6
+Brentford|home|stripes|#E30613|#FFFFFF|#F2B33D|#E30613
+Brentford|away|pinstripe|#1C2A48|#FFFFFF|#FFFFFF|#1C2A48
+Brighton & Hove Albion|home|pinstripe|#0057B8|#FFFFFF|#FFFFFF|#0057B8
+Brighton & Hove Albion|away|pinstripe|#FFFFFF|#0057B8|#0057B8|#FFFFFF
+Chelsea|home|plain|#034694|#034694|#F2C230|#034694
+Chelsea|away|plain|#111111|#D4A72C|#D4A72C|#111111
+Coventry City|home|stripes|#3E8EDE|#FFFFFF|#1B2A48|#3E8EDE
+Coventry City|away|plain|#E8DFCC|#F47A20|#1B2A48|#E8DFCC
+Crystal Palace|home|sash|#FFFFFF|#C4122E|#1B458F|#FFFFFF
+Crystal Palace|away|plain|#111111|#C4122E|#1B458F|#111111
+Everton|home|plain|#003399|#003399|#F2A900|#003399
+Everton|away|pinstripe|#FFFFFF|#1B2A48|#F2C230|#FFFFFF
+Fulham|home|plain|#FFFFFF|#000000|#000000|#FFFFFF
+Fulham|away|quarters|#CC0000|#000000|#000000|#CC0000
+Hull City|home|stripes|#F5A12D|#000000|#000000|#F5A12D
+Hull City|away|plain|#FFFFFF|#F5821F|#000000|#F5821F
+Ipswich Town|home|plain|#0044A9|#1B2A48|#FFFFFF|#0044A9
+Ipswich Town|away|pinstripe|#EFE6D0|#0044A9|#0044A9|#EFE6D0
+Leeds United|home|hoops|#FFFFFF|#FFCD00|#1D428A|#FFFFFF
+Leeds United|away|plain|#F2B705|#000000|#000000|#F2B705
+Liverpool|home|plain|#C8102E|#FFFFFF|#FFFFFF|#C8102E
+Liverpool|away|plain|#FFFFFF|#C8102E|#C8102E|#FFFFFF
+Manchester City|home|plain|#6CABDD|#FFFFFF|#1C2C5B|#6CABDD
+Manchester City|away|plain|#1A1A1A|#F2C230|#F2C230|#1A1A1A
+Manchester United|home|plain|#DA291C|#000000|#000000|#DA291C
+Manchester United|away|plain|#1F4E9C|#FFFFFF|#FFFFFF|#1F4E9C
+Newcastle United|home|stripes|#000000|#FFFFFF|#41B6E6|#FFFFFF
+Newcastle United|away|plain|#6F8299|#1B2A48|#1B2A48|#6F8299
+Nottingham Forest|home|plain|#DD0000|#FFFFFF|#FFFFFF|#DD0000
+Nottingham Forest|away|plain|#0F4D2A|#DD0000|#DD0000|#0F4D2A
+Sunderland|home|stripes|#EB172B|#FFFFFF|#000000|#EB172B
+Sunderland|away|plain|#F4A6C6|#000000|#000000|#000000
+Tottenham Hotspur|home|plain|#FFFFFF|#132257|#132257|#FFFFFF
+Tottenham Hotspur|away|plain|#132257|#7B3FA0|#F28C28|#132257
+
+########## SPAIN - LA LIGA 2026/27 ##########
+# Clubs include promoted Deportivo La Coruna, Malaga, Racing Santander.
+# Source: https://www.nss-sports.com/en/kits/46432/best-laliga-jerseys-2026-2027
+# Source: https://www.footpack.fr/239751-les-maillots-de-liga-2026-2027-club-par-club
+# S: Levante away (blanquinegra), Real Betis home (green-white stripes). All other home lines T.
+# S: Real Madrid away = dark green "Aurora Ivy" base, off-white details, released 23 Jul 2026 (Football Kit Archive).
+Athletic Club|home|stripes|#EE2523|#FFFFFF|#000000|#EE2523
+#U Athletic Club|away|released (Castore); colours not confirmed
+Atletico Madrid|home|stripes|#CB3524|#FFFFFF|#272E61|#CB3524
+#U Atletico Madrid|away|released (Nike); colours not confirmed
+Barcelona|home|stripes|#A50044|#004D98|#EDBB00|#A50044
+#U Barcelona|away|released (Nike); colours not confirmed
+Celta Vigo|home|plain|#8AC3EE|#FFFFFF|#FFFFFF|#8AC3EE
+#U Celta Vigo|away|released; colours not confirmed
+Deportivo Alaves|home|stripes|#0761AF|#FFFFFF|#FFFFFF|#0761AF
+#U Deportivo Alaves|away|released (Macron); colours not confirmed
+Deportivo La Coruna|home|stripes|#0055A4|#FFFFFF|#FFFFFF|#0055A4
+#U Deportivo La Coruna|away|released (Nike); colours not confirmed
+Elche|home|plain|#FFFFFF|#05642C|#05642C|#FFFFFF
+#U Elche|away|released; colours not confirmed
+Espanyol|home|stripes|#007FC8|#FFFFFF|#FFFFFF|#007FC8
+#U Espanyol|away|released (Kelme); colours not confirmed
+Getafe|home|plain|#005999|#FFFFFF|#FFFFFF|#005999
+#U Getafe|away|released (Joma); colours not confirmed
+Levante|home|stripes|#B4053F|#00428E|#00428E|#B4053F
+Levante|away|plain|#FFFFFF|#000000|#000000|#FFFFFF
+Malaga|home|stripes|#0B5FA5|#FFFFFF|#FFFFFF|#0B5FA5
+#U Malaga|away|released; colours not confirmed
+Osasuna|home|plain|#D91A21|#0A346F|#0A346F|#D91A21
+#U Osasuna|away|released; colours not confirmed
+Racing Santander|home|plain|#FFFFFF|#00A651|#00A651|#FFFFFF
+#U Racing Santander|away|released (Austral); colours not confirmed
+Rayo Vallecano|home|sash|#FFFFFF|#E53027|#E53027|#FFFFFF
+#U Rayo Vallecano|away|released (Umbro); colours not confirmed
+Real Betis|home|stripes|#00954C|#FFFFFF|#FFFFFF|#00954C
+#U Real Betis|away|released (hummel); colours not confirmed
+Real Madrid|home|plain|#FFFFFF|#FEBE10|#00529F|#FFFFFF
+Real Madrid|away|plain|#1F4D3A|#F2EFE6|#F2EFE6|#1F4D3A
+Real Sociedad|home|stripes|#0067B1|#FFFFFF|#FFFFFF|#0067B1
+#U Real Sociedad|away|released (Joma); colours not confirmed
+Sevilla|home|plain|#FFFFFF|#D4021D|#D4021D|#FFFFFF
+#U Sevilla|away|released (adidas); colours not confirmed
+Valencia|home|plain|#FFFFFF|#000000|#EE3524|#FFFFFF
+#U Valencia|away|released (PUMA); colours not confirmed
+Villarreal|home|plain|#FFE667|#005187|#005187|#FFE667
+#U Villarreal|away|released (Joma); colours not confirmed
+
+########## GERMANY - BUNDESLIGA 2026/27 ##########
+# Clubs include SV Elversberg, SC Paderborn, FC Schalke 04 (promoted).
+# Source: https://www.absolutfussball.com/deutschland/1-bundesliga/das-sind-die-neuen-trikots-der-fussball-bundesligisten-94452820.html
+# Source: https://www.11teamsports.com/de-de/fan-shop/bundesliga/
+# S: Bayern, Dortmund, Leipzig, Stuttgart, Hoffenheim, Leverkusen away, Freiburg away,
+#    Frankfurt, Augsburg home, Mainz home, Union home, Gladbach home, Werder, Koln away (red).
+# Note: Dortmund lilac shirt is described as "Ausweichtrikot" (alternate); used as away.
+# T: Leverkusen home, Freiburg home, Koln home, HSV, Schalke, Paderborn, Elversberg home.
+FC Augsburg|home|plain|#FFFFFF|#BA3733|#46714D|#FFFFFF
+#U FC Augsburg|away|released; colours not confirmed
+Bayern Munich|home|pinstripe|#DC052D|#FFFFFF|#FFFFFF|#DC052D
+Bayern Munich|away|plain|#FFFFFF|#DC052D|#DC052D|#FFFFFF
+Borussia Dortmund|home|plain|#FDE100|#000000|#000000|#FDE100
+Borussia Dortmund|away|plain|#7B4FA0|#FDE100|#FDE100|#7B4FA0
+SV Elversberg|home|plain|#1A1A1A|#FFFFFF|#FFFFFF|#1A1A1A
+#U SV Elversberg|away|released; colours not confirmed
+Eintracht Frankfurt|home|plain|#E1000F|#000000|#000000|#E1000F
+Eintracht Frankfurt|away|plain|#FFFFFF|#000000|#000000|#FFFFFF
+SC Freiburg|home|plain|#E2001A|#000000|#000000|#E2001A
+SC Freiburg|away|plain|#000000|#E2001A|#E2001A|#000000
+Hamburger SV|home|plain|#FFFFFF|#E2001A|#0A3F86|#FFFFFF
+#U Hamburger SV|away|released; colours not confirmed
+TSG Hoffenheim|home|pinstripe|#1961B5|#FFFFFF|#FFFFFF|#1961B5
+TSG Hoffenheim|away|plain|#FFFFFF|#1961B5|#1961B5|#FFFFFF
+1. FC Koln|home|plain|#FFFFFF|#ED1C24|#ED1C24|#FFFFFF
+1. FC Koln|away|plain|#ED1C24|#FFFFFF|#FFFFFF|#ED1C24
+RB Leipzig|home|pinstripe|#FFFFFF|#DD0741|#DD0741|#FFFFFF
+RB Leipzig|away|plain|#DD0741|#FFCC00|#FFCC00|#DD0741
+Bayer Leverkusen|home|plain|#E32221|#000000|#000000|#E32221
+Bayer Leverkusen|away|plain|#1E4FA0|#FFFFFF|#FFFFFF|#1E4FA0
+1. FSV Mainz 05|home|plain|#C3141E|#FFFFFF|#FFFFFF|#C3141E
+#U 1. FSV Mainz 05|away|released; colours not confirmed
+Borussia Monchengladbach|home|plain|#FFFFFF|#000000|#00A650|#FFFFFF
+#U Borussia Monchengladbach|away|released; colours not confirmed
+SC Paderborn 07|home|plain|#005CA9|#000000|#000000|#005CA9
+#U SC Paderborn 07|away|released; colours not confirmed
+FC Schalke 04|home|plain|#004D9D|#FFFFFF|#FFFFFF|#004D9D
+#U FC Schalke 04|away|released (adidas); colours not confirmed
+VfB Stuttgart|home|plain|#FFFFFF|#E32219|#E32219|#E32219
+VfB Stuttgart|away|plain|#E32219|#FFFFFF|#FFFFFF|#FFFFFF
+1. FC Union Berlin|home|plain|#EB1923|#FFFFFF|#FFFFFF|#EB1923
+#U 1. FC Union Berlin|away|released; colours not confirmed
+Werder Bremen|home|stripes|#1D9053|#FFFFFF|#FFFFFF|#1D9053
+Werder Bremen|away|plain|#0B4D2C|#FFFFFF|#FFFFFF|#0B4D2C
+
+########## ITALY - SERIE A 2026/27 ##########
+# Clubs include promoted Venezia, Monza, Frosinone.
+# Source: https://tg24.sky.it/sport/2026/05/21/serie-a-maglie-2026-2027
+# Source: https://amalamaglia.it/2026/07/24/maglie-da-calcio-2026-2027-serie-a/
+# S: Juventus (home stripes + pink away), Inter (home stripes with gold, white away),
+#    Milan home (wide stripes), Cagliari away (white, red + navy), Torino away
+#    (River Plate twinning, white with red sash), Napoli home (centenary).
+# T/est: Atalanta away (1989-91 design revival; white base assumed). Other homes T.
+Atalanta|home|stripes|#1E71B8|#000000|#000000|#1E71B8
+Atalanta|away|plain|#FFFFFF|#1E71B8|#000000|#FFFFFF
+Bologna|home|stripes|#A21C26|#1A2F48|#FFFFFF|#A21C26
+#U Bologna|away|released (Macron); colours not confirmed
+Cagliari|home|halves|#A6192E|#002350|#FFFFFF|#A6192E
+Cagliari|away|plain|#FFFFFF|#A6192E|#002350|#FFFFFF
+Como 1907|home|plain|#1B3F8F|#FFFFFF|#FFFFFF|#1B3F8F
+#U Como 1907|away|released; colours not confirmed
+Fiorentina|home|plain|#482E92|#FFFFFF|#FFFFFF|#482E92
+#U Fiorentina|away|released; colours not confirmed
+Frosinone|home|plain|#FFD200|#0047AB|#0047AB|#FFD200
+#U Frosinone|away|released; colours not confirmed
+Genoa|home|halves|#A0161E|#002B5C|#FFFFFF|#A0161E
+#U Genoa|away|released; colours not confirmed
+Inter|home|stripes|#0068A8|#000000|#C9A646|#0068A8
+Inter|away|plain|#FFFFFF|#0068A8|#0068A8|#FFFFFF
+Juventus|home|stripes|#FFFFFF|#000000|#C9A646|#FFFFFF
+Juventus|away|plain|#F4A7C0|#000000|#000000|#F4A7C0
+Lazio|home|plain|#87D8F7|#FFFFFF|#FFFFFF|#87D8F7
+#U Lazio|away|released; colours not confirmed
+Lecce|home|stripes|#FFDD00|#D7141A|#D7141A|#FFDD00
+#U Lecce|away|released; colours not confirmed
+AC Milan|home|stripes|#FB090B|#000000|#FFFFFF|#FB090B
+#U AC Milan|away|released (PUMA); colours not confirmed
+Monza|home|plain|#E2001A|#FFFFFF|#FFFFFF|#E2001A
+#U Monza|away|released (Nike); colours not confirmed
+Napoli|home|plain|#12A0D7|#FFFFFF|#C9A646|#12A0D7
+#U Napoli|away|released (dedicated to fans living away); colours not confirmed
+Parma|home|plain|#FFFFFF|#FFD200|#1B3F8F|#FFFFFF
+#U Parma|away|released; colours not confirmed
+AS Roma|home|plain|#8E1F2F|#F0BC42|#F0BC42|#8E1F2F
+#U AS Roma|away|released (adidas); colours not confirmed
+Sassuolo|home|stripes|#00A752|#000000|#000000|#00A752
+#U Sassuolo|away|released; colours not confirmed
+Torino|home|plain|#881F19|#FFFFFF|#FFFFFF|#881F19
+Torino|away|sash|#FFFFFF|#E2001A|#E2001A|#FFFFFF
+Udinese|home|stripes|#FFFFFF|#000000|#000000|#FFFFFF
+#U Udinese|away|released; colours not confirmed
+Venezia|home|plain|#1A1A1A|#F47920|#00785A|#1A1A1A
+#U Venezia|away|released; colours not confirmed
+
+########## FRANCE - LIGUE 1 2026/27 ##########
+# Clubs: 18 incl. Troyes (ESTAC), Le Mans; Metz and Nantes relegated.
+# Source: https://www.footmercato.net/france/ligue-1/maillot
+# Source: https://www.11teamsports.com/fr-fr/supporters/ligue-1/
+# S: PSG away (white), Lyon home (white), Lille home (red), Lens home (yellow, red details).
+# T: all other home lines.
+Angers SCO|home|stripes|#FFFFFF|#000000|#000000|#FFFFFF
+#U Angers SCO|away|released; colours not confirmed
+AJ Auxerre|home|plain|#FFFFFF|#1F3F8F|#1F3F8F|#FFFFFF
+#U AJ Auxerre|away|released; colours not confirmed
+Stade Brestois|home|plain|#E30613|#FFFFFF|#FFFFFF|#E30613
+#U Stade Brestois|away|released; colours not confirmed
+Le Havre AC|home|halves|#8EC9EE|#002C5A|#002C5A|#8EC9EE
+#U Le Havre AC|away|released (hummel); colours not confirmed
+Le Mans FC|home|plain|#E30613|#FFD100|#000000|#E30613
+#U Le Mans FC|away|released (adidas); colours not confirmed
+RC Lens|home|plain|#FFD400|#E2001A|#E2001A|#FFD400
+#U RC Lens|away|released (adidas); colours not confirmed
+LOSC Lille|home|plain|#E01E13|#FFFFFF|#1E2B4F|#E01E13
+#U LOSC Lille|away|released (New Balance); colours not confirmed
+FC Lorient|home|plain|#F47920|#000000|#000000|#F47920
+#U FC Lorient|away|released (Joma); colours not confirmed
+Olympique Lyonnais|home|plain|#FFFFFF|#DA001A|#1F3F8F|#FFFFFF
+#U Olympique Lyonnais|away|released (adidas); colours not confirmed
+Olympique de Marseille|home|plain|#FFFFFF|#2FAEE0|#2FAEE0|#FFFFFF
+#U Olympique de Marseille|away|released (PUMA); colours not confirmed
+AS Monaco|home|halves|#E2001A|#FFFFFF|#FFFFFF|#E2001A
+#U AS Monaco|away|released; colours not confirmed
+OGC Nice|home|stripes|#E2001A|#000000|#000000|#E2001A
+#U OGC Nice|away|released; colours not confirmed
+Paris FC|home|plain|#1B2A4A|#FFFFFF|#FFFFFF|#1B2A4A
+#U Paris FC|away|released; colours not confirmed
+Paris Saint-Germain|home|plain|#004170|#DA291C|#FFFFFF|#004170
+Paris Saint-Germain|away|plain|#FFFFFF|#004170|#DA291C|#FFFFFF
+Stade Rennais|home|plain|#E2001A|#000000|#000000|#E2001A
+#U Stade Rennais|away|released; colours not confirmed
+RC Strasbourg|home|plain|#009FE3|#FFFFFF|#FFFFFF|#009FE3
+#U RC Strasbourg|away|released (adidas); colours not confirmed
+Toulouse FC|home|plain|#5B2C83|#FFFFFF|#FFFFFF|#5B2C83
+#U Toulouse FC|away|released; colours not confirmed
+ES Troyes AC|home|plain|#1F4E9C|#FFFFFF|#FFFFFF|#1F4E9C
+#U ES Troyes AC|away|released; colours not confirmed
+
+########## NETHERLANDS - EREDIVISIE 2026/27 ##########
+# Source: https://www.voetbalzone.nl/nieuws/voetbalzone-s-eredivisie-shirtparade-van-2026-27/blt675b91e72f86240b
+# Source: https://www.voetbalshirtsdirect.nl/voetbalshop-artikelen/eredivisie/
+# Voetbalzone confirms all 18 clubs have presented 2026/27 kits.
+# S: Feyenoord away (blue), FC Twente away (black). T: all home lines.
+ADO Den Haag|home|halves|#FFD200|#00813D|#00813D|#FFD200
+#U ADO Den Haag|away|released; colours not confirmed
+Ajax|home|plain|#FFFFFF|#D2122E|#D2122E|#FFFFFF
+#U Ajax|away|released (adidas); colours not confirmed
+AZ Alkmaar|home|plain|#DB0021|#FFFFFF|#FFFFFF|#DB0021
+#U AZ Alkmaar|away|released; colours not confirmed
+SC Cambuur|home|plain|#FFE600|#0062B1|#0062B1|#FFE600
+#U SC Cambuur|away|released; colours not confirmed
+Excelsior|home|stripes|#E2001A|#000000|#000000|#E2001A
+#U Excelsior|away|released; colours not confirmed
+Feyenoord|home|halves|#E2001A|#FFFFFF|#000000|#E2001A
+Feyenoord|away|plain|#1F4E9C|#FFFFFF|#FFFFFF|#1F4E9C
+Fortuna Sittard|home|plain|#FFD200|#00813D|#00813D|#FFD200
+#U Fortuna Sittard|away|released; colours not confirmed
+Go Ahead Eagles|home|halves|#E2001A|#FFD200|#FFD200|#E2001A
+#U Go Ahead Eagles|away|released; colours not confirmed
+FC Groningen|home|plain|#00A650|#FFFFFF|#FFFFFF|#00A650
+#U FC Groningen|away|released; colours not confirmed
+SC Heerenveen|home|stripes|#0055A4|#FFFFFF|#FFFFFF|#0055A4
+#U SC Heerenveen|away|released; colours not confirmed
+NEC Nijmegen|home|stripes|#E2001A|#00843D|#000000|#E2001A
+#U NEC Nijmegen|away|released; colours not confirmed
+PEC Zwolle|home|plain|#0055A4|#FFFFFF|#FFFFFF|#0055A4
+#U PEC Zwolle|away|released; colours not confirmed
+PSV|home|stripes|#ED1C24|#FFFFFF|#FFFFFF|#ED1C24
+#U PSV|away|released (PUMA, Eindhoven sunrise theme); colours not confirmed
+Sparta Rotterdam|home|stripes|#E2001A|#FFFFFF|#000000|#E2001A
+#U Sparta Rotterdam|away|released; colours not confirmed
+Telstar|home|plain|#FFFFFF|#E2001A|#E2001A|#FFFFFF
+#U Telstar|away|released; colours not confirmed
+FC Twente|home|plain|#E2001A|#FFFFFF|#FFFFFF|#E2001A
+FC Twente|away|plain|#111111|#E2001A|#E2001A|#111111
+FC Utrecht|home|plain|#FFFFFF|#E2001A|#E2001A|#FFFFFF
+#U FC Utrecht|away|released; colours not confirmed
+Willem II|home|stripes|#E2001A|#FFFFFF|#003DA5|#E2001A
+#U Willem II|away|released; colours not confirmed
+
+########## PORTUGAL - PRIMEIRA LIGA 2026/27 ##########
+# Source: https://www.flashscore.pt/noticias/futebol-liga-portugal-betclic-liga-portugal-todos-os-equipamentos-das-equipas-para-a-temporada-2026-27/tMKSyjFt/
+# Source: https://www.cabinedesportiva.pt/noticia/afinal-que-cores-vao-pintar-os-estadios-da-liga-portugal-em-2026-27
+# S: FC Porto home (blue-white, red numbers), Gil Vicente home (blue for first time),
+#    Casa Pia home (black, white + red) and away (white, black + red), Estoril away (black).
+# Note: Cabine Desportiva describes an all-gold alternate and a 120th-anniversary white/gold
+#   third; attribution between Porto and Sporting is ambiguous in the text, so both
+#   aways are left as U.
+# Note: Moreirense and Arouca aways were "por apresentar" in July; later listed as released.
+FC Porto|home|stripes|#0A55A3|#FFFFFF|#FFFFFF|#0A55A3
+#U FC Porto|away|released (New Balance, city-inspired); colours not confirmed
+Sporting CP|home|hoops|#008057|#FFFFFF|#FFFFFF|#008057
+#U Sporting CP|away|released (Nike); colours not confirmed
+SL Benfica|home|plain|#E30613|#FFFFFF|#FFFFFF|#E30613
+#U SL Benfica|away|released (adidas, "Papoilas Saltitantes" theme); colours not confirmed
+SC Braga|home|plain|#E30613|#FFFFFF|#FFFFFF|#FFFFFF
+#U SC Braga|away|released (PUMA); colours not confirmed
+Vitoria SC|home|plain|#FFFFFF|#000000|#000000|#FFFFFF
+#U Vitoria SC|away|released (hummel); colours not confirmed
+FC Famalicao|home|plain|#1F3F8F|#FFFFFF|#FFFFFF|#1F3F8F
+#U FC Famalicao|away|released (PUMA); colours not confirmed
+Gil Vicente|home|plain|#1F4E9C|#E30613|#E30613|#1F4E9C
+#U Gil Vicente|away|released (Joma); colours not confirmed
+Moreirense|home|plain|#00843D|#FFFFFF|#FFFFFF|#00843D
+#U Moreirense|away|colours not confirmed
+FC Arouca|home|plain|#FFD200|#1F3F8F|#1F3F8F|#FFD200
+#U FC Arouca|away|colours not confirmed
+Estoril Praia|home|plain|#FFD200|#8EC9EE|#8EC9EE|#FFD200
+Estoril Praia|away|plain|#111111|#FFD200|#FFD200|#111111
+Rio Ave|home|stripes|#00843D|#FFFFFF|#FFFFFF|#00843D
+#U Rio Ave|away|released; colours not confirmed
+Santa Clara|home|plain|#E30613|#FFFFFF|#FFFFFF|#E30613
+#U Santa Clara|away|released; colours not confirmed
+CD Nacional|home|stripes|#000000|#FFFFFF|#FFFFFF|#000000
+#U CD Nacional|away|released; colours not confirmed
+Estrela da Amadora|home|plain|#E30613|#00843D|#FFFFFF|#E30613
+#U Estrela da Amadora|away|released; colours not confirmed
+Casa Pia|home|plain|#000000|#FFFFFF|#E30613|#000000
+Casa Pia|away|plain|#FFFFFF|#000000|#E30613|#FFFFFF
+Maritimo|home|stripes|#E30613|#00843D|#FFFFFF|#E30613
+#U Maritimo|away|released; colours not confirmed
+Academico de Viseu|home|plain|#000000|#FFFFFF|#FFFFFF|#000000
+#U Academico de Viseu|away|released; colours not confirmed
+#U FC Alverca|home|released; colours not confirmed
+#U FC Alverca|away|released; colours not confirmed
+
+########## SCOTLAND - PREMIERSHIP 2026/27 ##########
+# Clubs: 12 incl. promoted St Johnstone.
+# Source: https://www.footyheadlines.com/league/Scottish%20Premiership
+# Source: https://www.scotsman.com/sport/football/rangers/scottish-premiership-202627-all-12-home-kits-ranked-on-cost-including-rangers-celtic-hearts-and-hibs-8875297
+# S: Aberdeen home (red, white trim, Macron). T: other homes. All aways U.
+Aberdeen|home|plain|#C8102E|#FFFFFF|#FFFFFF|#C8102E
+#U Aberdeen|away|released (Macron); colours not confirmed
+Celtic|home|hoops|#018749|#FFFFFF|#FFFFFF|#018749
+#U Celtic|away|released (adidas); colours not confirmed
+Dundee|home|plain|#1B2A48|#FFFFFF|#FFFFFF|#1B2A48
+#U Dundee|away|released; colours not confirmed
+Dundee United|home|plain|#F58025|#000000|#000000|#F58025
+#U Dundee United|away|released (Errea); colours not confirmed
+Falkirk|home|plain|#1B2A48|#FFFFFF|#FFFFFF|#1B2A48
+#U Falkirk|away|released (O'Neills); colours not confirmed
+Heart of Midlothian|home|plain|#7A1E2E|#FFFFFF|#FFFFFF|#7A1E2E
+#U Heart of Midlothian|away|released; colours not confirmed
+Hibernian|home|plain|#006B3F|#FFFFFF|#FFFFFF|#FFFFFF
+#U Hibernian|away|released; colours not confirmed
+Kilmarnock|home|plain|#1B3F8F|#FFFFFF|#FFFFFF|#1B3F8F
+#U Kilmarnock|away|released (hummel); colours not confirmed
+Motherwell|home|plain|#F5A800|#7A1E2E|#7A1E2E|#F5A800
+#U Motherwell|away|released (Macron); colours not confirmed
+Rangers|home|plain|#1B458F|#FFFFFF|#E2001A|#1B458F
+#U Rangers|away|released; colours not confirmed
+St Johnstone|home|plain|#1F4E9C|#FFFFFF|#FFFFFF|#1F4E9C
+#U St Johnstone|away|released (PUMA); colours not confirmed
+St Mirren|home|stripes|#000000|#FFFFFF|#FFFFFF|#000000
+#U St Mirren|away|released (Macron); colours not confirmed
+
+########## TURKEY - SUPER LIG 2026/27 ##########
+# Clubs: 18 incl. promoted Erzurumspor, Amedspor, Corum FK; Antalyaspor, Kayserispor,
+#   Fatih Karagumruk relegated.
+# Source: https://en.wikipedia.org/wiki/2026%E2%80%9327_S%C3%BCper_Lig
+# Source: https://www.footballkitarchive.com/besiktas-2026-27-home-kit-491238/
+# Source: https://www.haberturk.com/spor/foto/galatasaray-da-2026-2027-sezonu-formalari-tanitildi-3896165
+# S (Football Kit Archive / Footy Headlines listings): most lines below.
+# Flags: Alanyaspor home T (unconfirmed); Amedspor home has two conflicting listings
+#   (green-red stripes used); Erzurumspor home Umbro blue-white stripes used over an
+#   "ErhamForma" listing; Konyaspor home pattern (checkers) unreliable, set to plain.
+# Galatasaray away: dark grey base with purple collar and sleeves (Haberturk; Sporx, PUMA
+#   launch 4 Jul 2026). Alternate is white with yellow-red trim, so a tracker's grey/plum "third" is wrong.
+Alanyaspor|home|plain|#F47920|#00843D|#00843D|#F47920
+Alanyaspor|away|plain|#FFFFFF|#F47920|#00843D|#FFFFFF
+Amedspor|home|stripes|#00843D|#E30613|#C9A646|#00843D
+#U Amedspor|away|released (Nike); colours not confirmed
+Besiktas|home|plain|#FFFFFF|#000000|#000000|#FFFFFF
+Besiktas|away|stripes|#000000|#FFFFFF|#FFFFFF|#000000
+Corum FK|home|stripes|#E30613|#000000|#000000|#E30613
+Corum FK|away|plain|#FFFFFF|#E30613|#8C8C8C|#FFFFFF
+Erzurumspor|home|stripes|#1F4E9C|#FFFFFF|#000000|#1F4E9C
+#U Erzurumspor|away|released (Umbro); colours not confirmed
+Eyupspor|home|stripes|#5B2C83|#FFD200|#FFD200|#5B2C83
+Eyupspor|away|plain|#FFD200|#5B2C83|#5B2C83|#FFD200
+Fenerbahce|home|stripes|#FFED00|#00205B|#00205B|#00205B
+Fenerbahce|away|stripes|#F3EFE0|#F5E6A1|#F5E6A1|#F3EFE0
+Galatasaray|home|halves|#F57F29|#A6192E|#A6192E|#F57F29
+Galatasaray|away|plain|#3A3A3D|#6B2C6E|#6B2C6E|#6B2C6E
+Gaziantep FK|home|stripes|#E30613|#000000|#FFFFFF|#E30613
+Gaziantep FK|away|chevron|#FFFFFF|#E30613|#000000|#FFFFFF
+Genclerbirligi|home|stripes|#E30613|#000000|#E30613|#E30613
+Genclerbirligi|away|plain|#000000|#E30613|#E30613|#000000
+Goztepe|home|quarters|#E30613|#FFD200|#000000|#E30613
+Goztepe|away|plain|#E30613|#C9A646|#C9A646|#E30613
+Istanbul Basaksehir|home|plain|#F47920|#1B2A48|#FFFFFF|#F47920
+Istanbul Basaksehir|away|plain|#1B2A48|#F47920|#F47920|#1B2A48
+Kasimpasa|home|pinstripe|#FFFFFF|#000000|#000000|#FFFFFF
+Kasimpasa|away|plain|#1B2A48|#FFFFFF|#FFFFFF|#1B2A48
+Kocaelispor|home|stripes|#00843D|#000000|#FFFFFF|#00843D
+Kocaelispor|away|plain|#FFFFFF|#00843D|#00843D|#FFFFFF
+Konyaspor|home|plain|#00843D|#FFFFFF|#FFFFFF|#00843D
+Konyaspor|away|plain|#FFFFFF|#00843D|#000000|#FFFFFF
+Caykur Rizespor|home|stripes|#1F4E9C|#00843D|#FFFFFF|#1F4E9C
+#U Caykur Rizespor|away|released (adidas); colours not confirmed
+Samsunspor|home|stripes|#FFFFFF|#E30613|#E30613|#FFFFFF
+#U Samsunspor|away|released (hummel); colours not confirmed
+Trabzonspor|home|stripes|#7A1E3A|#6CB4E4|#C9A646|#6CB4E4
+Trabzonspor|away|plain|#6CB4E4|#7A1E3A|#FFFFFF|#6CB4E4
+
+########## BELGIUM - PRO LEAGUE 2026/27 ##########
+# League expanded to 18 clubs for 2026/27.
+# Source: https://commons.wikimedia.org/wiki/2026%E2%80%9327_Belgian_Pro_League_kits
+# Source: https://www.footballkitarchive.com/standard-liege-2026-27-home-kit-490280/
+# S: Standard Liege home (red pinstripes, white collar) and away (black, red + gold
+#    pinstripes); Lommel away (cream pinstripes, peach trim); KV Mechelen home (red,
+#    central yellow stripe); Royal Antwerp home (red, white collar). T: other homes.
+RSC Anderlecht|home|plain|#4B2582|#FFFFFF|#FFFFFF|#4B2582
+#U RSC Anderlecht|away|released; colours not confirmed
+Royal Antwerp|home|plain|#E30613|#FFFFFF|#000000|#E30613
+#U Royal Antwerp|away|released (Stanno); colours not confirmed
+SK Beveren|home|plain|#FFD200|#1F3F8F|#1F3F8F|#FFD200
+#U SK Beveren|away|released; colours not confirmed
+Cercle Brugge|home|stripes|#00843D|#000000|#000000|#00843D
+#U Cercle Brugge|away|released; colours not confirmed
+Sporting Charleroi|home|stripes|#000000|#FFFFFF|#FFFFFF|#000000
+#U Sporting Charleroi|away|released; colours not confirmed
+Club Brugge|home|stripes|#0071BC|#000000|#000000|#0071BC
+#U Club Brugge|away|released; colours not confirmed
+KRC Genk|home|plain|#1F3F8F|#FFFFFF|#FFFFFF|#1F3F8F
+#U KRC Genk|away|released; colours not confirmed
+KAA Gent|home|plain|#1F3F8F|#FFFFFF|#FFFFFF|#1F3F8F
+#U KAA Gent|away|released; colours not confirmed
+KV Kortrijk|home|plain|#E30613|#FFFFFF|#FFFFFF|#E30613
+#U KV Kortrijk|away|released; colours not confirmed
+RAAL La Louviere|home|plain|#00843D|#FFFFFF|#FFFFFF|#00843D
+#U RAAL La Louviere|away|released; colours not confirmed
+Lommel SK|home|plain|#00843D|#FFFFFF|#FFFFFF|#00843D
+Lommel SK|away|pinstripe|#F2EBDC|#F5C6A5|#F5C6A5|#F2EBDC
+KV Mechelen|home|stripes|#E30613|#FFD200|#FFD200|#E30613
+#U KV Mechelen|away|released (Errea); colours not confirmed
+OH Leuven|home|plain|#FFFFFF|#00843D|#E30613|#FFFFFF
+#U OH Leuven|away|released; colours not confirmed
+Standard Liege|home|pinstripe|#D7141A|#FFFFFF|#FFFFFF|#D7141A
+Standard Liege|away|pinstripe|#000000|#D7141A|#C9A646|#000000
+Sint-Truidense VV|home|plain|#FFD200|#1F3F8F|#1F3F8F|#FFD200
+#U Sint-Truidense VV|away|released; colours not confirmed
+KVC Westerlo|home|plain|#FFD200|#1F3F8F|#1F3F8F|#FFD200
+#U KVC Westerlo|away|released; colours not confirmed
+Union Saint-Gilloise|home|plain|#FFD200|#1F3F8F|#1F3F8F|#FFD200
+#U Union Saint-Gilloise|away|released; colours not confirmed
+SV Zulte Waregem|home|plain|#E30613|#FFFFFF|#FFFFFF|#E30613
+#U SV Zulte Waregem|away|released; colours not confirmed
+
+########## BRAZIL - SERIE A 2026 (calendar season) ##########
+# Season used: 2026 kits (league runs Jan-Dec 2026; 2027 kits NOT RELEASED YET).
+# Source: https://www.footballkitarchive.com/brasileiro-serie-a-kits-2026-l29/
+# Source: https://onefootball.com/pt-br/noticias/qual-o-mais-lindo-confira-os-uniformes-dos-clubes-para-o-brasileirao-26-42292363
+# All lines T: Brazilian camisa 1 / camisa 2 follow fixed traditional colourways;
+#   individual 2026 designs not verified. Early-2026 coverage said Chapecoense,
+#   Cruzeiro and Flamengo had no camisa 2 yet; trackers now list 2026 aways.
+Athletico Paranaense|home|stripes|#C8102E|#000000|#000000|#C8102E
+Athletico Paranaense|away|plain|#FFFFFF|#C8102E|#000000|#FFFFFF
+Atletico Mineiro|home|stripes|#000000|#FFFFFF|#FFFFFF|#000000
+Atletico Mineiro|away|plain|#FFFFFF|#000000|#000000|#FFFFFF
+Bahia|home|plain|#FFFFFF|#0055A4|#E30613|#FFFFFF
+Bahia|away|stripes|#0055A4|#E30613|#FFFFFF|#0055A4
+Botafogo|home|stripes|#000000|#FFFFFF|#FFFFFF|#000000
+Botafogo|away|plain|#000000|#FFFFFF|#FFFFFF|#000000
+Red Bull Bragantino|home|plain|#FFFFFF|#E30613|#E30613|#FFFFFF
+Red Bull Bragantino|away|plain|#1B2A48|#E30613|#E30613|#1B2A48
+Chapecoense|home|plain|#00843D|#FFFFFF|#FFFFFF|#00843D
+Chapecoense|away|plain|#FFFFFF|#00843D|#00843D|#FFFFFF
+Corinthians|home|plain|#FFFFFF|#000000|#000000|#FFFFFF
+Corinthians|away|plain|#000000|#FFFFFF|#FFFFFF|#000000
+Coritiba|home|plain|#FFFFFF|#00543C|#00543C|#FFFFFF
+Coritiba|away|plain|#00543C|#FFFFFF|#FFFFFF|#00543C
+Cruzeiro|home|plain|#0033A0|#FFFFFF|#FFFFFF|#0033A0
+Cruzeiro|away|plain|#FFFFFF|#0033A0|#0033A0|#FFFFFF
+Flamengo|home|hoops|#C8102E|#000000|#FFFFFF|#C8102E
+Flamengo|away|plain|#FFFFFF|#C8102E|#000000|#FFFFFF
+Fluminense|home|stripes|#7A1E2E|#00613A|#FFFFFF|#7A1E2E
+Fluminense|away|plain|#FFFFFF|#7A1E2E|#00613A|#FFFFFF
+Gremio|home|stripes|#0D80BF|#000000|#FFFFFF|#0D80BF
+Gremio|away|plain|#FFFFFF|#0D80BF|#000000|#FFFFFF
+Internacional|home|plain|#E30613|#FFFFFF|#FFFFFF|#E30613
+Internacional|away|plain|#FFFFFF|#E30613|#E30613|#FFFFFF
+Mirassol|home|plain|#FFD200|#00843D|#00843D|#FFD200
+Mirassol|away|plain|#00843D|#FFD200|#FFD200|#00843D
+Palmeiras|home|plain|#006437|#FFFFFF|#FFFFFF|#006437
+Palmeiras|away|plain|#FFFFFF|#006437|#006437|#FFFFFF
+Remo|home|plain|#1B2A6B|#FFFFFF|#FFFFFF|#1B2A6B
+Remo|away|plain|#FFFFFF|#1B2A6B|#1B2A6B|#FFFFFF
+Santos|home|plain|#FFFFFF|#000000|#000000|#FFFFFF
+Santos|away|stripes|#000000|#FFFFFF|#FFFFFF|#000000
+Sao Paulo|home|plain|#FFFFFF|#E30613|#000000|#FFFFFF
+Sao Paulo|away|stripes|#E30613|#000000|#FFFFFF|#E30613
+Vasco da Gama|home|sash|#000000|#FFFFFF|#E30613|#000000
+Vasco da Gama|away|sash|#FFFFFF|#000000|#E30613|#FFFFFF
+Vitoria|home|stripes|#E30613|#000000|#000000|#E30613
+Vitoria|away|plain|#FFFFFF|#E30613|#000000|#FFFFFF
+
+########## ARGENTINA - LIGA PROFESIONAL 2026 (calendar season) ##########
+# Clubs: 30 incl. promoted Gimnasia y Esgrima (Mendoza), Estudiantes (Rio Cuarto);
+#   Godoy Cruz and San Martin (San Juan) relegated.
+# Season used: 2026 / current "26-27" kits (calendar-year league; River, Boca,
+#   Independiente and Tigre launched 26-27 kits mid-2026, which are the ones in use).
+# Source: https://www.espn.com.ar/futbol/argentina/nota/_/id/16067782/los-grupos-para-la-liga-profesional-2026-torneo-apertura-y-clausura
+# Source: https://www.footyheadlines.com/league/Superliga%20Argentina
+# All home lines T (traditional titular colourways). Suplente colours vary by year and
+#   were not verified for any club, so every away line is U.
+Aldosivi|home|stripes|#00843D|#FFD200|#FFD200|#00843D
+Argentinos Juniors|home|plain|#E30613|#FFFFFF|#FFFFFF|#E30613
+Atletico Tucuman|home|stripes|#7FC6E9|#FFFFFF|#FFFFFF|#7FC6E9
+Banfield|home|stripes|#00843D|#FFFFFF|#FFFFFF|#00843D
+Barracas Central|home|stripes|#E30613|#FFFFFF|#FFFFFF|#E30613
+Belgrano|home|plain|#7FC6E9|#FFFFFF|#FFFFFF|#7FC6E9
+Boca Juniors|home|hoops|#0B2A6F|#FFD200|#FFD200|#0B2A6F
+Central Cordoba (SdE)|home|stripes|#000000|#FFFFFF|#FFFFFF|#000000
+Defensa y Justicia|home|plain|#FFD200|#00843D|#00843D|#FFD200
+Deportivo Riestra|home|plain|#000000|#FFFFFF|#FFFFFF|#000000
+Estudiantes de La Plata|home|stripes|#E30613|#FFFFFF|#FFFFFF|#E30613
+Estudiantes de Rio Cuarto|home|stripes|#0055A4|#FFFFFF|#FFFFFF|#0055A4
+Gimnasia y Esgrima La Plata|home|hoops|#FFFFFF|#0B2A6F|#0B2A6F|#FFFFFF
+Gimnasia y Esgrima Mendoza|home|stripes|#000000|#FFFFFF|#FFFFFF|#000000
+Huracan|home|plain|#FFFFFF|#E30613|#E30613|#FFFFFF
+Independiente|home|plain|#E30613|#FFFFFF|#FFFFFF|#E30613
+Independiente Rivadavia|home|plain|#0055A4|#FFFFFF|#FFFFFF|#0055A4
+Instituto|home|stripes|#E30613|#FFFFFF|#FFFFFF|#E30613
+Lanus|home|plain|#7A1E3A|#FFFFFF|#FFFFFF|#7A1E3A
+Newell's Old Boys|home|halves|#E30613|#000000|#000000|#E30613
+Platense|home|hoops|#FFFFFF|#5C3A21|#5C3A21|#FFFFFF
+Racing Club|home|stripes|#7FC6E9|#FFFFFF|#FFFFFF|#7FC6E9
+River Plate|home|sash|#FFFFFF|#E30613|#E30613|#FFFFFF
+Rosario Central|home|stripes|#0055A4|#FFD200|#FFD200|#0055A4
+San Lorenzo|home|stripes|#0B2A6F|#E30613|#E30613|#0B2A6F
+Sarmiento|home|plain|#00843D|#FFFFFF|#FFFFFF|#00843D
+Talleres|home|stripes|#0B2A6F|#FFFFFF|#FFFFFF|#0B2A6F
+Tigre|home|hoops|#0B2A6F|#E30613|#E30613|#0B2A6F
+Union de Santa Fe|home|stripes|#E30613|#FFFFFF|#FFFFFF|#E30613
+Velez Sarsfield|home|chevron|#FFFFFF|#0055A4|#0055A4|#FFFFFF
+#U ALL 30 CLUBS|away|suplente colours not verified; add per club before shipping
+
+########## USA - MLS 2026 (calendar season) ##########
+# Season used: 2026 (Feb-Dec 2026). 2027 kits NOT RELEASED YET.
+# home = primary jersey, away = secondary jersey (one new kit per club per year).
+# Source: https://www.mlssoccer.com/news/mls-jersey-week-see-every-new-kit-for-the-2026-season
+# Source: https://news.sportslogos.net/2026/02/10/massive-drop-of-17-mls-kits-kicks-off-countdown-to-regular-season/soccer/
+# S: Chicago primary (red), Colorado primary (multi-era colours; burgundy base used),
+#    Seattle primary (green), Nashville primary (yellow), D.C. United primary (black/red),
+#    LAFC primary (black/gold), Orlando secondary (gold, "Sunken Treasure"),
+#    NYCFC secondary (navy, "All Nations"). T: other primaries. Other secondaries U.
+Atlanta United|home|stripes|#000000|#80000A|#A19060|#000000
+#U Atlanta United|away|2026 secondary "Spirit of '96"; colours not confirmed
+Austin FC|home|plain|#00B140|#000000|#000000|#00B140
+#U Austin FC|away|2026 secondary "Rooted"; colours not confirmed
+Charlotte FC|home|plain|#1A85C8|#000000|#FFFFFF|#1A85C8
+#U Charlotte FC|away|carry-over secondary; colours not confirmed
+Chicago Fire|home|plain|#C8102E|#FFFFFF|#FFFFFF|#C8102E
+#U Chicago Fire|away|carry-over secondary; colours not confirmed
+FC Cincinnati|home|plain|#263B80|#F05323|#F05323|#263B80
+#U FC Cincinnati|away|2026 secondary "Seven Hills"; colours not confirmed
+Colorado Rapids|home|plain|#862633|#8BB8E8|#8BB8E8|#862633
+#U Colorado Rapids|away|carry-over secondary; colours not confirmed
+Columbus Crew|home|plain|#FEDD00|#000000|#000000|#FEDD00
+#U Columbus Crew|away|carry-over secondary; colours not confirmed
+FC Dallas|home|hoops|#E81F3E|#1F3F8F|#1F3F8F|#E81F3E
+#U FC Dallas|away|carry-over secondary; colours not confirmed
+D.C. United|home|plain|#000000|#EF3E42|#EF3E42|#000000
+#U D.C. United|away|carry-over secondary; colours not confirmed
+Houston Dynamo|home|plain|#FF6B00|#101820|#101820|#FF6B00
+#U Houston Dynamo|away|2026 secondary "Mission Control"; colours not confirmed
+Sporting Kansas City|home|plain|#93B1D7|#002F65|#002F65|#93B1D7
+#U Sporting Kansas City|away|2026 secondary; colours not confirmed
+LA Galaxy|home|plain|#FFFFFF|#00245D|#FFD200|#FFFFFF
+#U LA Galaxy|away|carry-over secondary; colours not confirmed
+Los Angeles FC|home|plain|#000000|#C39E6D|#C39E6D|#000000
+#U Los Angeles FC|away|carry-over secondary; colours not confirmed
+Inter Miami|home|plain|#F7B5CD|#231F20|#231F20|#F7B5CD
+#U Inter Miami|away|2026 secondary; colours not confirmed
+Minnesota United|home|plain|#585958|#8CD2F4|#E4E5E6|#585958
+#U Minnesota United|away|carry-over secondary; colours not confirmed
+CF Montreal|home|plain|#0033A1|#000000|#000000|#0033A1
+#U CF Montreal|away|2026 secondary "Procure"; colours not confirmed
+Nashville SC|home|plain|#ECE83A|#1F1646|#1F1646|#ECE83A
+#U Nashville SC|away|carry-over secondary; colours not confirmed
+New England Revolution|home|plain|#0A2240|#CE0E2D|#CE0E2D|#0A2240
+#U New England Revolution|away|carry-over secondary; colours not confirmed
+New York City FC|home|plain|#6CACE4|#041E42|#041E42|#6CACE4
+New York City FC|away|plain|#0B1F3F|#6CACE4|#F15524|#0B1F3F
+New York Red Bulls|home|plain|#FFFFFF|#ED1E36|#ED1E36|#FFFFFF
+#U New York Red Bulls|away|carry-over secondary; colours not confirmed
+Orlando City|home|plain|#633492|#FDE192|#FDE192|#633492
+Orlando City|away|plain|#C9A646|#633492|#633492|#C9A646
+Philadelphia Union|home|plain|#071B2C|#B19B69|#B19B69|#071B2C
+#U Philadelphia Union|away|carry-over secondary; colours not confirmed
+Portland Timbers|home|plain|#00482B|#D69A00|#D69A00|#00482B
+#U Portland Timbers|away|2026 secondary; colours not confirmed
+Real Salt Lake|home|plain|#B30838|#013A81|#DAA900|#B30838
+#U Real Salt Lake|away|carry-over secondary; colours not confirmed
+San Diego FC|home|plain|#0A1A3A|#C9A646|#C9A646|#0A1A3A
+#U San Diego FC|away|2026 secondary "Unprecedented Unity"; colours not confirmed
+San Jose Earthquakes|home|plain|#0067B1|#000000|#000000|#0067B1
+#U San Jose Earthquakes|away|2026 secondary; colours not confirmed
+Seattle Sounders|home|plain|#5D9741|#005595|#005595|#5D9741
+#U Seattle Sounders|away|carry-over secondary; colours not confirmed
+St. Louis City SC|home|plain|#DD004A|#0A1E2C|#0A1E2C|#DD004A
+#U St. Louis City SC|away|2026 secondary "Tina Turner"; colours not confirmed
+Toronto FC|home|plain|#B81137|#455560|#455560|#B81137
+#U Toronto FC|away|2026 secondary "Winter"; colours not confirmed
+Vancouver Whitecaps|home|plain|#00245E|#9DC2EA|#9DC2EA|#00245E
+#U Vancouver Whitecaps|away|2026 secondary "Coastal"; colours not confirmed
+
+########## SAUDI ARABIA - PRO LEAGUE 2026/27 ##########
+# Clubs: 18 incl. promoted Abha, Al-Faisaly, Al-Diriyah; Al-Najma, Al-Okhdood, Damac relegated.
+# Source: https://www.footyheadlines.com/league/Saudi%20Pro%20League
+# Source: https://www.footyheadlines.com/0596276445/al-ittihad-26-27-away-kit-released.html
+# Source: https://en.wikipedia.org/wiki/2026%E2%80%9327_Saudi_Pro_League
+# S: Al-Ittihad away (light grey, black trim, gold accents), Al-Nassr away (deep navy,
+#    pale yellow trim). T: listed homes. All 18 clubs' home and away kits are listed as
+#    released on Footy Headlines; colours for the U lines were not confirmed.
+Al-Hilal|home|plain|#0047AB|#FFFFFF|#FFFFFF|#0047AB
+#U Al-Hilal|away|released (PUMA); colours not confirmed
+Al-Nassr|home|plain|#FFE600|#0033A0|#0033A0|#FFE600
+Al-Nassr|away|plain|#1B2A48|#F5E6A1|#F5E6A1|#1B2A48
+Al-Ittihad|home|stripes|#FFD200|#000000|#000000|#FFD200
+Al-Ittihad|away|plain|#C8C9CC|#000000|#C9A646|#C8C9CC
+Al-Ahli|home|plain|#00843D|#FFFFFF|#FFFFFF|#00843D
+#U Al-Ahli|away|released; colours not confirmed
+Al-Qadsiah|home|plain|#E30613|#C9A646|#C9A646|#E30613
+#U Al-Qadsiah|away|released; colours not confirmed
+Al-Shabab|home|plain|#FFFFFF|#00843D|#00843D|#FFFFFF
+#U Al-Shabab|away|released; colours not confirmed
+Al-Ettifaq|home|plain|#00843D|#E30613|#E30613|#00843D
+#U Al-Ettifaq|away|released; colours not confirmed
+Al-Fateh|home|plain|#0055A4|#FFFFFF|#FFFFFF|#0055A4
+#U Al-Fateh|away|released; colours not confirmed
+Al-Taawoun|home|plain|#FFD200|#1F3F8F|#1F3F8F|#FFD200
+#U Al-Taawoun|away|released; colours not confirmed
+Al-Fayha|home|plain|#F47920|#0055A4|#0055A4|#F47920
+#U Al-Fayha|away|released; colours not confirmed
+Al-Khaleej|home|plain|#FFD200|#00843D|#00843D|#FFD200
+#U Al-Khaleej|away|released; colours not confirmed
+#U Al-Hazem|home|released; colours not confirmed
+#U Al-Hazem|away|released; colours not confirmed
+#U Al-Riyadh|home|released; colours not confirmed
+#U Al-Riyadh|away|released; colours not confirmed
+#U Al-Kholood|home|released; colours not confirmed
+#U Al-Kholood|away|released; colours not confirmed
+#U NEOM SC|home|released; colours not confirmed
+#U NEOM SC|away|released; colours not confirmed
+#U Abha|home|released; colours not confirmed
+#U Abha|away|released; colours not confirmed
+#U Al-Faisaly|home|released; colours not confirmed
+#U Al-Faisaly|away|released; colours not confirmed
+#U Al-Diriyah|home|released; colours not confirmed
+#U Al-Diriyah|away|released; colours not confirmed
+
+# END OF FILE

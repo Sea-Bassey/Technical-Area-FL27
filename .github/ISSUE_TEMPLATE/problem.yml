@@ -1,0 +1,53 @@
+name: Bug
+description: Something does not work, looks wrong, or the game crashed or froze
+title: "[Bug] "
+labels: ["bug", "beta"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for testing. The fastest way to fill this in: in the game, open Technical Area, Settings, and press **Report a problem**.
+        It copies the details below and saves them as a file in `SiderAddons\modules\technical_area\reports\`.
+  - type: input
+    id: version
+    attributes:
+      label: Technical Area version
+      description: Shown in Settings, and at the top of the report file
+      placeholder: "0.99.54"
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where it happened
+      options: [Office, Inbox, Club, Squad, Finances, Staff, Transfers, World, Career, Settings, Calendar and skipping days, Controller or mouse, Installing or uninstalling, The game crashed or froze, Somewhere else]
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, what you expected, and what you got instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How to make it happen again
+      description: The steps, if you know them. "It happened once" is fine too.
+  - type: dropdown
+    id: often
+    attributes:
+      label: How often
+      options: [Every time, Sometimes, Once so far]
+  - type: textarea
+    id: report
+    attributes:
+      label: The report
+      description: Paste what Report a problem copied, or drag the report file from `modules\technical_area\reports\` here. Screenshots help a lot.
+      render: text
+  - type: input
+    id: setup
+    attributes:
+      label: Your setup
+      description: Patches or packs on top of FL27, other Sider modules, controller, mouse or keyboard
