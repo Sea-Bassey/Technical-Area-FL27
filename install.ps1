@@ -129,6 +129,9 @@ if (-not $Check) {
 $CHAIN = @("fl27_write_guard.lua", "fl27_ai_transfers.lua", "fl27_budget.lua", "technical_area.lua", "fl27_ml_home.lua", "ML_FastForward.lua")
 # Settings files the user may have changed: an existing one is never replaced.
 $KEEP_IF_THERE = @("fl27_ai_transfers.ini", "fl27_ai_transfers_advanced.ini", "fl27_budget.ini", "settings.txt", "ta.ini")
+# Other career mods that change the same things in the running game: the module, its name, what overlaps.
+$OVERLAP = @(@("GafferLive.lua", "The Gaffer", "(transfers)"), @("GafferNative.lua", "The Gaffer", "(transfers)"), @("GrowthBridge.lua", "The Gaffer", "(player growth)"),
+             @("MLManagerSacking.lua", "Touchline", "(the manager's dismissal)"), @("MLForcedTransfers.lua", "Touchline", "(transfers)"), @("BudgetSetter.lua", "BudgetSetter", "(budgets)"))
 $manifestPath = Join-Path $script:taDir "install_manifest.txt"     # what the installer added: "file|<path under SiderAddons>" or "line|<module>"
 
 function ModuleLineAt($lines, $name) {
@@ -188,8 +191,8 @@ Good ("release " + $Version)
 
 function TransfersVersion($file) {
     if (-not (Test-Path $file)) { return 0 }
-    $ver = $file + ".ver"                                   # plaintext sidecar: compiled modules carry no readable version line
-    if (Test-Path $ver) { $t = (Get-Content $ver -TotalCount 1).Trim(); if ($t -match '^\d+$') { return [int]$t } }
+    $ver = $file + ".ver"                                   # a compiled module carries no readable version line: it is in this file
+    if (Test-Path $ver) { return [int](Get-Content $ver -TotalCount 1) }
     $m = Select-String -Path $file -Pattern 'VERSION\s*=\s*"v(\d+)"' | Select-Object -First 1
     if ($m) { return [int]$m.Matches[0].Groups[1].Value } else { return 0 }
 }
@@ -211,12 +214,15 @@ $tBundled = Join-Path $rel "fl27_ai_transfers.lua"
 $tHave = TransfersVersion $tFile; $tShip = TransfersVersion $tBundled
 $skipFiles = @()
 if ($tShip -gt 0) {
-    if ($tHave -gt $tShip) { Warn ("AI transfers module v" + $tHave + " is newer than the one in this download (v" + $tShip + "): it stays."); $skipFiles += "modules\fl27_ai_transfers.lua" }
+    if ($tHave -gt $tShip) { Warn ("AI transfers module v" + $tHave + " is newer than the one in this download (v" + $tShip + "): it stays."); $skipFiles += @("modules\fl27_ai_transfers.lua", "modules\fl27_ai_transfers.lua.ver") }
     elseif ($tHave -gt 0) { Good ("AI transfers module v" + $tHave + " -> v" + $tShip) }
     else { Good ("AI transfers module v" + $tShip + " (from this download)") }
-} elseif ($tHave -eq 0) { Bad "The FL27 AI transfers module (modules\fl27_ai_transfers.lua) is not installed. Technical Area reads the game through it. Install it first." }
+} elseif ($tHave -eq 0) { Bad "The FL27 AI transfers module (modules\fl27_ai_transfers.lua) is missing from this download. Get TechnicalArea-<version>.zip from the Releases page; the green Code button on GitHub does not have everything." }
 elseif ($tHave -lt $NEED_TRANSFERS) { Bad ("The AI transfers module is v" + $tHave + "; Technical Area " + $Version + " needs v" + $NEED_TRANSFERS + " or later. Update it first.") }
 else { Good ("AI transfers module v" + $tHave) }
+foreach ($o in $OVERLAP) {
+    if ((ModuleLineAt $ini.lines $o[0]) -ge 0) { Warn ($o[1] + " is on in sider.ini (" + $o[0] + "). It does the same job as Technical Area " + $o[2] + ", so use one of the two in a career. The installer leaves it on.") }
+}
 if (-not (Test-Path (Join-Path $rel "ML_FastForward.lua")) -and -not (Test-Path (Join-Path $modules "ML_FastForward.lua"))) { Warn "not installed, optional: ML_FastForward (Continue and sim to a date)" }
 
 if ($script:problems -gt 0 -and -not $Force) {

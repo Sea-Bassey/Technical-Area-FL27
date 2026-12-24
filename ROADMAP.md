@@ -1,30 +1,28 @@
 # Technical Area roadmap
 
-What is planned after the 0.99 beta. Everything in [FEATURES.md](FEATURES.md) is already built. Testers' reports
-can move things up or down this list: use the **Bug** and **Suggestion** forms under Issues.
+What is planned after the 0.9 beta. Everything in [FEATURES.md](FEATURES.md) is already built. Testers' reports can move things up
+or down this list: use the **Bug** and **Suggestion** forms under Issues. There are no dates here on purpose.
 
-## 1.0: the beta, finished
+## The rest of the beta, up to 1.0
 
-- Fixes from testers' reports, and a clean install checked on a fresh PC.
-- Speed: Technical Area logs how long each part of a look at the game takes, and the slowest part gets fixed first.
-- A two-season run on a fresh save, start to finish.
+- Fixes from testers' reports come first, above everything below.
+- A clean install checked on more PCs than one, and more kinds of save: other leagues, small clubs, long careers.
+- Academy levels: better club academies bring through better young players.
 
 ## 1.1: next up
 
-- **Technical Area's own match overlay**: the match from the dugout. Live ratings, fitness and the assistant's notes during the game, with changes made from the same pad.
-- **Scout world map**: send scouts by picking countries on a map, and see where every scout is and what each one has found.
-- **More on the World page**: more records and history for each league, and more content for the cups.
-- **All-star logo and kits** for the end-of-season all-star team.
-- **Date format** setting (day first, month first or ISO).
-- **Free agents in talks**: an option to keep the other clubs away from a free agent while you are talking to him.
+- **The match from the dugout**: Technical Area's own match overlay, with live ratings, fitness and the assistant's notes, used from the same pad.
+- **More on the World page**: more records and history for each league, and more for the cups.
+- **All-star logo and kits** for the summer tour.
 
-## Later (1.2 and on)
+## Later
 
-- **International management**: take a national team alongside your club, with call-ups, friendlies and tournaments.
-- **Become a Legend**: a player career mode inside Technical Area, where you manage one player's career instead of a club.
+- **International management**: a national team beside your club, with call-ups, friendlies and tournaments.
+- **Become a Legend**: one player's career instead of a club's.
 
-## Done since the roadmap began
+## Done on the way to 0.9
 
-Youth coach post · scouts reporting other clubs' under-21s · more player roles · gold names for 85+ · shirt-number
-demands · player, club, league and manager comparisons · awards pages · board requests and meetings · press room
-walk-outs · hidden ratings · delegating renewals to the assistant.
+A second look at every page at small sizes and large text · job offers and full club changes · club challenges · the season review in
+chapters · team of the season for every league · the league centre, past tables and the forecast · past cup winners · match figures
+read from the game · loans with a playing-time clause and recall · would he join · deadline day on the game's clock · scout world map ·
+the All-Star Tour · date formats · one theme for Technical Area and the game's menus · records kept for each save slot.

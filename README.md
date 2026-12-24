@@ -1,67 +1,84 @@
 # Technical Area
 
-An in-game manager app for **SP Football Life 2027** (the PES 2021 based community game). It opens over the Master League
-with Alt+T or by pressing both sticks, and is used with mouse, keyboard or controller.
+**A manager's office inside the Master League of SP Football Life 2027.** Press Alt+T, or push both sticks in, and the club
+opens up over the game: the inbox, the board, the dressing room, transfer talks, scouts, money and the rest of the football
+world. Close it and you are back in Master League, with your decisions already in the game.
 
-Status: public test (beta). Back up your saves before you try it.
-
-## What it does
-
-The full list, page by page with pictures: [FEATURES.md](FEATURES.md). What comes next: [ROADMAP.md](ROADMAP.md).
+Status: **0.9 beta**, a public test. Back up your saves before you try it.
 
 ![Office](docs/images/office.jpg)
 
-- **Office:** the Hub with a news desk, the next match, the calendar (pick a day and sim to it), and the media room.
-- **Inbox:** match reports, injuries (with setbacks and early returns), contracts, board meetings, player talks, scout
-  reports, the assistant manager's notes and the chairman's season review; in sections, each with buttons to act on it.
-- **Squad:** simple, extended and portrait views (the game's minifaces, drawn faces or the crest), under 21s, and the
-  dressing room: mood, personality, key notes and team talks that change form for real.
-- **Player cards:** scout report, abilities, season (keepers' clean sheets from our results), contract.
-- **Club:** board objectives and the tactics editor: shapes, styles, levels, positions, who joins the attack and the captain.
-- **Finances:** budgets, wage bill and player values from the game; income and spending modelled on real clubs of the
-  same size and league; month by month, wages against revenue, the most valuable players, seasons before.
-- **Staff:** an assistant manager with six abilities and an adherence to orders, who can take the press, player talks,
-  squad meetings and the scouts; named scouts sent to countries for weeks at a time, with costs, stages and reports.
-- **World:** every league and cup, knockout brackets, a full-screen view. **Career:** every season and the trophy cabinet.
-- Sidebar or top tabs, themes, HDR screens, Xbox or PlayStation button names.
+**[Download](https://github.com/Sea-Bassey/Technical-Area-FL27/releases)** · [Install](INSTALL.md) ·
+[Every page, with pictures](FEATURES.md) · [What comes next](ROADMAP.md) · [Credits](CREDITS.md)
 
-## What you need
+## A week in the job
 
-SP Football Life 2027 (game version 27.1.2) started through Sider. The download carries Technical Area and the modules
-it works with (AI transfers v125, budget, write guard, ML Home, ML_FastForward); see [INSTALL.md](INSTALL.md).
-Optional: minifaces in your livecpk folders (`common\render\symbol\player\<id>.dds`) for player pictures; ReShade
-6.x (its effects pause while Technical Area is open).
+It is Monday. The physio writes that your left back is out for three weeks. Your scout in Portugal has a name. The striker
+you left out on Saturday wants a word, and he remembers what you promised him in August. You open talks with a club, they
+want more, you offer part of it later, and the agent asks for a release clause. The press want ten minutes. Then you press
+Continue, the days run in the game itself, and you play your match.
+
+That is the idea: Master League between the matches, without leaving the game or putting the controller down.
+
+- **An inbox that acts.** Match reports, injuries, contracts, agents, scouts, the board and the press write to you. The buttons on a letter do what it asks.
+- **Real talks.** Fee, instalments, part exchange, loans, wages, years, role, bonuses and release clauses, with clubs and agents who counter, lose patience and say no. Deadline day runs hour by hour.
+- **People who remember.** Moods, personalities, promises and team talks that change form in the game.
+- **A board that judges you** on the targets you agreed, with money modelled on real clubs of your size.
+- **Staff worth hiring.** An assistant who takes jobs off your hands, scouts you send around a map, coaches, a physio and a doctor.
+- **A world that goes on.** Every league and cup, how the season could end, awards, transfer news and records.
+- **A career.** Job offers, club changes, sackings, challenges with a catch, and a review of every season you finish.
+
+## How it differs from the other career mods
+
+There are several good ways to get more out of a career in Football Life now, and they start from different ideas.
+
+| | Where you use it | The idea |
+|---|---|---|
+| **Technical Area** | Over the game, on the same screen and with the same controller | The Master League you already play, with a club around it. It works on the running game and never writes the save file |
+| [CalcioM](https://github.com/FabianZettl/calciom) | Its own program | A manager game of its own that uses Football Life to play the matches |
+| [Touchline](https://github.com/ahmadsk-cell/Touchline) | Its own window beside the game | A desk next to Master League that reads the save, and writes a deal into it when you ask, after a backup |
+| [The Gaffer](https://github.com/RicksTheGaffer/the-gaffer) | Its own window beside the game | A companion app for Master League in the style of Football Manager |
+
+If you like a second screen or want to manage without the game open, one of the others may suit you better. If you want it all on
+the television with a pad in your hands, that is what this one is for. Use one at a time in a career: they change the same things.
+This was written in December 2026 from what each project says about itself, and they all move fast. Corrections are welcome.
 
 ## Install
 
-Step by step for players: [INSTALL.md](INSTALL.md). Problems and ideas: the two forms under Issues.
+1. Copy your saves somewhere safe: `Documents\SPGAME\Football Life\2027\save`.
+2. Close the game, download `TechnicalArea-<version>.zip` from [Releases](https://github.com/Sea-Bassey/Technical-Area-FL27/releases) and unzip it.
+3. Double-click `install.bat`. Start the game through Sider, load a Master League career and press **Alt+T**.
 
-Back up your saves (`Documents\SPGAME\Football Life\2027\save`), close the game, download the zip from Releases, unzip it
-and double-click `install.bat`. `uninstall.bat` takes it all out again.
+`uninstall.bat` takes it out again. Every step, updates and the usual problems: [INSTALL.md](INSTALL.md).
 
-Settings are kept in `modules\technical_area\ta.ini`, a log in `ta.log`, and per-career data (inbox, moods, staff,
-accounts, history) in text files beside them. Technical Area never writes the save file on disk.
+You need SP Football Life 2027, game version 27.1.2, started through Sider. Everything else is in the download. Take the zip from
+Releases, not the green Code button: only the zip has the pictures and the modules Technical Area works with. The app is in English.
 
-## Controllers
+## Help test it
 
-Technical Area reads Xbox-type controllers (XInput). A DualShock 4 or DualSense works through Steam Input or DS4Windows;
-choose "PlayStation" under Settings, Controls to see its button names in the help line.
+Play a week of your career and say how it went, also when nothing broke. The
+[tester form](https://github.com/Sea-Bassey/Technical-Area-FL27/issues/new?template=tester.yml) tells us what you play and what you would like to try.
 
-Alt+T or both sticks: open and close. Left stick, D-pad or arrows: move to the nearest item that way. A / Enter: select.
-B / Esc: back. Menu button / F1: sidebar, then the Hub. LB / RB: pages. LT / RT: previous and next (month, league,
-player, section). X / Y: the views of a page. Right stick: scroll (both ways), sliders, card tabs, news stories, and
-players on the tactics pitch. View button: full view on World. Hold the right stick down for the full list.
+## Good to know
 
-## Source and layout
+- **Your save file is never written.** What you decide goes into the running game, and the game saves it when you save. Technical Area's own records are text files beside the module, kept for each save slot.
+- **It is a beta.** One long career has been played on it, on one PC. Yours is different, and that is why it is out for testing.
+- **Found a problem?** Settings, Inbox, saving and help, **Report a problem** collects the details and opens the form.
 
-The Lua module and `ta.dll` both ship as compiled binaries: the Lua as LuaJIT bytecode, the window/drawing/input layer
-as `ta.dll`. The source of neither is published. The binary is covered by the same licence, and the libraries built into it
-are listed in [CREDITS.md](CREDITS.md).
+## Controls
 
-    src/technical_area.lua    the Sider module, as compiled LuaJIT bytecode
-    release/<version>/        ready-to-copy build: the Lua, ta.dll and the data files
+Alt+T or both sticks: open and close. Left stick, D-pad or arrows: move. A or Enter: select. B or Esc: back. LB and RB:
+pages. LT and RT: previous and next. X and Y: the views of a page. Right stick: scroll. Hold the right stick down, or press
+F2, for the full list. PlayStation controllers work through Steam Input or DS4Windows, and Settings has their button names.
 
-## Credits and licences
+## What is in this repository
 
-Technical Area is under the [PolyForm Noncommercial License 1.0.0](LICENSE): free to use, change and share, not for
-commercial use. What it uses and who made it: [CREDITS.md](CREDITS.md).
+The installer, the documents and the newest build. The Lua is shipped compiled and the window is `ta.dll`; the source of the two
+is not published. `install.ps1` is plain text, so you can read what it does before you run it.
+
+## Licence and credits
+
+[PolyForm Noncommercial 1.0.0](LICENSE): free to use and share, not for commercial use. Technical Area stands on other
+people's work and ideas, and [CREDITS.md](CREDITS.md) says whose.
+
+Fan-made. Not connected to Konami, SmokePatch or the Football Life team. Club names, crests and players belong to their owners.

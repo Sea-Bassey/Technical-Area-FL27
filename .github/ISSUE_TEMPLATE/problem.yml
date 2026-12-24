@@ -6,21 +6,21 @@ body:
   - type: markdown
     attributes:
       value: |
-        Thanks for testing. The fastest way to fill this in: in the game, open Technical Area, Settings, and press **Report a problem**.
+        Thanks for testing. The fastest way to fill this in: in the game, open Technical Area, Settings, Inbox, saving and help, and press **Report a problem**.
         It copies the details below and saves them as a file in `SiderAddons\modules\technical_area\reports\`.
   - type: input
     id: version
     attributes:
       label: Technical Area version
       description: Shown in Settings, and at the top of the report file
-      placeholder: "0.99.54"
+      placeholder: "0.99.162"
     validations:
       required: true
   - type: dropdown
     id: where
     attributes:
       label: Where it happened
-      options: [Office, Inbox, Club, Squad, Finances, Staff, Transfers, World, Career, Settings, Calendar and skipping days, Controller or mouse, Installing or uninstalling, The game crashed or froze, Somewhere else]
+      options: [Office, Inbox, Club, Squad, Finances, Staff, Transfers, World, Media (press and papers), Career, Settings, Calendar and skipping days, Controller or mouse, Installing or uninstalling, The game crashed or froze, Somewhere else]
     validations:
       required: true
   - type: textarea
@@ -50,4 +50,4 @@ body:
     id: setup
     attributes:
       label: Your setup
-      description: Patches or packs on top of FL27, other Sider modules, controller, mouse or keyboard
+      description: Patches or packs on top of FL27, other Sider modules, other career mods (Touchline, The Gaffer), controller, mouse or keyboard

@@ -5,12 +5,12 @@ from inside the game, with a controller, a mouse or a keyboard: no second screen
 game through Sider and its companion modules, and what you decide goes back into the game: signings, contracts, line-ups,
 training, squad numbers, budgets.
 
-This page lists what is in the 0.99 beta, page by page. The pictures come from the offline screenshot rig with sample
-data, so names and numbers will differ from your career.
+This page lists what is in the 0.9 beta, page by page. The pictures were taken in the game, in a Liverpool career and after a
+move to Brighton. The two with dark bars, the talks and the papers, are sample data.
 
 **Contents:** [At a glance](#at-a-glance) · [Office](#office) · [Inbox](#inbox) · [Club](#club) · [Squad](#squad) ·
 [Finances](#finances) · [Staff](#staff) · [Transfers](#transfers) · [World](#world) · [Media](#media) ·
-[Career](#career) · [Calendar and time](#calendar-and-time) · [Settings and controls](#settings-and-controls) ·
+[Career](#career) · [Challenges](#challenges) · [Matches](#matches) · [Calendar and time](#calendar-and-time) · [Settings and controls](#settings-and-controls) ·
 [Difficulty](#difficulty) · [Reporting a problem](#reporting-a-problem)
 
 ## At a glance
@@ -22,15 +22,16 @@ data, so names and numbers will differ from your career.
 - **People with memory**: player moods, personalities and promises, a board that judges you, a press pack that remembers, and an assistant who can take jobs off your hands.
 - **Money modelled on real clubs** of the same size and league: income, spending, the wage bill and the board's objectives.
 - **Staff you hire and fire**: assistant manager, scouts, five coaches, a youth coach, a head physio and a club doctor. Their stars change what happens.
-- **The world around you**: every league and cup, a league centre, transfer news, awards and comparisons.
-- It never writes your save file on disk. Its own records sit in text files beside the module, one set per career.
+- **The world around you**: every league and cup, a forecast of how the season could end, transfer news, awards and comparisons.
+- **A whole career**: job offers, club changes, sackings, challenges and a review of every season.
+- It never writes your save file on disk. Its own records sit in text files beside the module, one set for each save, so an older save brings back the letters and moods of its day.
 
 ## Office
 
 ![Office](docs/images/office.jpg)
 
+- **Two layouts**: News view, with the news desk and a ticker, and Match view, built around the next match and your eleven.
 - **Since you were last here**: what happened while you were away, with links into each letter.
-- **The news desk**: the latest story, with more on a ticker.
 - **To do**: the letters waiting on an answer, talks waiting on you, the board meeting, the rumour desk.
 - **Next match**: the opponent, the competition, the days left and a scouting report.
 - The league table, best XI rating, average age, board confidence, supporters, the dressing room's mood and the squad's fitness today.
@@ -62,9 +63,14 @@ data, so names and numbers will differ from your career.
 ![Squad](docs/images/squad.jpg)
 
 - **First team** and **Under 21s** in simple, extended and portrait views, sortable by any column. Players rated 85 or more have gold names.
+- **Scout's verdict** on any player: would he start for you, can you get him, what he offers and what he lacks, and whether he would join (Likely, Maybe or No hope).
 - **Player cards**: abilities, season, contract, the scout's report, a single-player scouting tab for other clubs' players, and squad numbers chosen from a 1 to 99 sheet.
+![Scout report](docs/images/scout-report.jpg)
+
 - **Compare** up to three players, clubs, leagues or managers side by side.
-- **Season review** after each July: every player's rating before and after, and why it changed. It keeps every season you play.
+- **Season review**: every player's rating before and after the summer, and why it changed. It keeps every season you play.
+
+![Compare](docs/images/compare.jpg)
 
 ![Dressing room](docs/images/dressing-room.jpg)
 
@@ -88,7 +94,7 @@ data, so names and numbers will differ from your career.
 - Month by month, the season's forecast to the summer, and the ratios the board watches (wages against revenue, and more).
 - **The boardroom**: board mood, objectives, what has been built, and payments still to come in from sales paid in instalments.
 
-![Ask the board](docs/images/board-request.jpg)
+![The boardroom](docs/images/boardroom.jpg)
 
 - **Ask the board** for transfer money or a bigger wage budget. You choose how much (modest, the usual, nearly double), what it is for and by when. The size and the reason change the odds and the amount. You can also ask for a better stadium, training ground, youth facilities, club shop or ticket prices.
 - **Board meetings** once a season: you agree the season's targets on paper. A meeting left alone is chased after 7 days and signed without you after 14.
@@ -106,11 +112,13 @@ data, so names and numbers will differ from your career.
 
 - **Scouts** with an eye for ability and an eye for potential, each knowing a region best. They are hired by negotiation, and their wages and posts depend on the club.
 - **Send a scout** to a country for 4, 8 or 12 weeks with a brief: position group, age limit, first team, young prospects or bargains. Each trip has stages, a cost and a written report. A weaker eye misses players and guesses ratings less accurately.
+- **The map** shows where they are, and each report says who would come: Likely, Maybe or No hope.
+- **Expiring contracts**: once a month a good scout writes about players at other clubs whose deals run out.
 - **Watch one player**: a 7-day look at a single player, with more depth from better scouts (comparison with your own man, what a deal would cost, a growth chart, character, fit).
 - **Your league's under-21s**: once a month, your scout with the best eye for potential writes about the best young players at your rivals.
 - **The shortlist**, with value, wage, style, form and release clause on each card.
 
-![Coaching](docs/images/coaching.jpg)
+![Medical](docs/images/medical.jpg)
 
 - **Five coaches** (fitness, attacking, defending, technical, goalkeeping) and a **youth coach**. A monthly market has nine candidates, and the best ones choose their clubs.
 - What a session is worth, how your staff compare with the market, and the coaches' wage bill.
@@ -124,8 +132,8 @@ data, so names and numbers will differ from your career.
 - **With clubs**: fee, how it is paid (all now or in instalments) and part exchange. Clubs counter, lose patience and can end talks. A club that ended talks can be asked again two to four times a window, at a higher price each time.
 - **With agents**: wage, years, signing-on fee, release clause, role and bonuses. Agents counter, and a player who has just signed will not talk again for a year.
 - **Release clauses**: pay the clause and the club cannot refuse, though it may try to keep the player with a new contract.
-- **Loans** in and out, **free agents** (with a search), **listing** a player for sale, and **offers from clubs** for your players. The game's own offers are switched off, so only Technical Area's arrive.
-- **Deadline day**, hour by hour, until the window shuts.
+- **Loans** in and out, with a playing-time clause and the right to call a player back, **free agents** (with a search), **listing** a player for sale, and **offers from clubs** for your players. The game's own offers are switched off, so only Technical Area's arrive.
+- **Deadline day** runs for twelve hours, hour by hour with the game's own clock, until the window shuts.
 - **Arrivals**: a new signing needs a medical, paperwork and travel before he joins the squad.
 - A new signing rated 78 or more may **ask for a shirt number**.
 - **Done deals** and the shortlist, three cards to a row.
@@ -138,7 +146,13 @@ data, so names and numbers will differ from your career.
 
 ![League centre](docs/images/league-centre.jpg)
 
-- **League centre**: the race, attack against defence, last and next round, the squads in detail and a written reading of the league.
+- **League centre**: the race, attack against defence, the season round by round, home and away, the squads in detail, and a written reading of the league.
+- **How it could end**: the rest of the season played a thousand times on the real fixtures, with each club's chance of the title, the top places and the drop.
+- **Roll of honour**: past champions, records and final tables, from the first season Technical Area sees to its end.
+
+![How it could end](docs/images/forecast.jpg)
+
+- **Cups and European competitions**: groups, bracket and leaders, and the past winners with the final they won.
 
 ![Transfer news](docs/images/transfer-news.jpg)
 
@@ -146,8 +160,13 @@ data, so names and numbers will differ from your career.
 
 ![Awards](docs/images/awards.jpg)
 
-- **Awards**: the races (Golden Boot, assists, best rating), the league's prizes, team of the week and manager of the month.
+- **Awards**: the races (Golden Boot, assists, best rating), the league's prizes, team of the week, manager of the month and the Ballon d'Or.
+- **Team of the season** for every league.
 - **Compare** players, clubs, leagues or managers. **Cups** are shown with their knockout brackets.
+
+![All-Star Tour](docs/images/all-star-tour.jpg)
+
+- **The All-Star Tour**: last season's best eleven travels Europe in the summer, champion to champion, and you may be their last stop. Beat them and a placard goes in your trophy cabinet. It needs the optional friendlies module from [FL27-Toolkit](https://github.com/Sea-Bassey/FL27-Toolkit), and a second summer.
 
 ## Media
 
@@ -166,7 +185,33 @@ data, so names and numbers will differ from your career.
 - **The job**: seasons, matches, results, trophies and your standing.
 - **History and trophies**: the trophy cabinet, your league position by season, head-to-head against other managers, and every past season.
 - **Awards**: your own players' prizes, your players in the team of the week, and your manager of the month wins.
-- Dismissal, job offers and moving clubs are all followed. Records and letters carry over.
+- **Job offers and moves**: ask to be considered, talk terms and leave. The game's own offers list shows the same offer. Records and reputation go with you.
+
+![First day at a new club](docs/images/new-club.jpg)
+
+- **The first days at a new club**: what the board expects, who works there, an assistant to keep or replace, and the first tasks.
+- **The season review**: when a season ends, it is told in chapters. The season, the squad, teams of the season, the board and the money, and the other leagues. Every review is kept under Past seasons.
+
+![Season review](docs/images/season-review.jpg)
+
+## Challenges
+
+![A challenge refuses a signing on the game's own screen](docs/images/challenge.jpg)
+
+- Set yourself a **goal** (the title, a cup, the top four, or a place above what the board expects) and a **catch**: nobody in, no transfer fees, only players from your league's country, or nobody over 21.
+- The catch is real. It holds in Technical Area and on the game's own transfer screens.
+- Stars show how hard it is, the board and the press take notice, and the record is kept. Settings has a switch if you want none of it.
+
+## Matches
+
+![Match facts](docs/images/match-facts.jpg)
+
+- **The match as the game counted it**: possession, shots, passes, tackles and saves are read from the match you played, for both teams and for each player. They stay with the match on the Calendar and on the player's card.
+
+![The same match on the game's own full-time screen](docs/images/full-time.jpg)
+
+- **Did the plan show?** After three matches under the same tactics, your assistant sets your style, build up and pressing beside what happened on the pitch.
+- Matches you simulate have no such figures, and the pages say which is which.
 
 ## Calendar and time
 
@@ -178,24 +223,22 @@ data, so names and numbers will differ from your career.
 
 ## Settings and controls
 
-![Settings](docs/images/settings.jpg)
-
-- **Look**: layout with a sidebar or top tabs, themes, size, HDR screens, and player pictures (game minifaces, drawn faces, or a crest and shirt number).
+- **Look**: layout with a sidebar or top tabs, themes that can cover the game's own menus too, size, HDR screens, and player pictures (game minifaces, drawn faces, or a crest and shirt number).
 - **Controls**: Xbox or PlayStation button names, an on-screen keyboard for the pad, and mouse or stick pointer.
-- **Money, club and world**: currency, units, the tables and countries you follow.
+- **Money, club and world**: currency, units, five date formats, the tables and countries you follow.
 - **Inbox, saving and help**: letter style, signatures, save copies and the walk-through.
 - **Controls**: left stick, D-pad or arrows move between items. A or Enter selects, and B or Esc goes back. LB and RB change pages, LT and RT go to the previous or next item, X and Y switch views, and the right stick scrolls. Hold the right stick down (or press F2) for the full list.
 - Text from other scripts (Chinese, Japanese, Korean, Arabic, Thai) is drawn with a fallback font.
 
 ## Difficulty
 
-- **Hide ratings**: other clubs' players show "??" for their overall and abilities until one of your scouts has seen them.
-- **Random events** on or off. Moods, the board, the press and promises keep going whatever you choose.
+- **Hide ratings**: other clubs' players show ??? for their rating and ranges for their abilities until your scouts have seen them. It holds on every page and in every letter.
+- **How much happens**: Off, Realistic, More or Full drama, from a bug or a knock in training now and then to fallings-out, long injuries and swings in form. Moods, the board, the press and promises keep going whatever you choose.
 
 ## Reporting a problem
 
 Settings has a **Report a problem** button. It writes one file to `modules\technical_area\reports\` with the version, the
-page you were on, the game date and the recent log lines. It also copies that text and opens the **Bug** form on GitHub.
+page you were on, the game date and the recent log lines. You see it before you send anything. It also copies that text and opens the **Bug** form on GitHub.
 **Send a suggestion** opens the **Suggestion** form.
 
 ## What is next

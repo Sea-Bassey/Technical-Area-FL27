@@ -1,0 +1,39 @@
+name: I want to test
+description: Join the beta and say what you play, so the right things get tested
+title: "[Tester] "
+labels: ["tester", "beta"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping. You don't need to wait for an answer: [download it](https://github.com/Sea-Bassey/Technical-Area-FL27/releases), back up your saves and play.
+        This page is public, so leave out anything personal.
+  - type: input
+    id: career
+    attributes:
+      label: Your career
+      description: Club, league and how many seasons in
+      placeholder: "Wrexham, League Two, third season"
+    validations:
+      required: true
+  - type: dropdown
+    id: play
+    attributes:
+      label: How you play
+      multiple: true
+      options: [Xbox controller, PlayStation controller, Mouse and keyboard, On a TV, On a handheld or small screen]
+    validations:
+      required: true
+  - type: dropdown
+    id: job
+    attributes:
+      label: What you would like to test
+      multiple: true
+      options: [The first hour, A transfer window, An old save, Changing clubs, A challenge, Controller only, Anything]
+    validations:
+      required: true
+  - type: textarea
+    id: mods
+    attributes:
+      label: Other mods you use
+      description: Patches, gameplay mods, other career mods

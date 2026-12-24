@@ -2,55 +2,110 @@
 
 About five minutes. Technical Area never writes your save files or the game's own files.
 
+[Install](#install) · [Check that it works](#check-that-it-works) · [Update](#update) · [Remove](#remove) ·
+[Other career mods](#other-career-mods) · [Controllers](#controllers) · [Problems](#problems)
+
 ## Before you start
 
-1. **Back up your Master League saves.** This is a test build. Copy the folder
-   `Documents\SPGAME\Football Life\2027\save` somewhere safe before your first session.
-2. You need **SP Football Life 2027**, game version 27.1.2, started through **Sider** (it comes with the game), with
-   `lua.enabled = 1`, `luajit.ext.enabled = 1` and `livecpk.enabled = 1` in `SiderAddons\sider.ini` (the defaults).
-
-Everything else comes in the download:
-
-| Module | What it does for Technical Area |
-|---|---|
-| `technical_area.lua` + `technical_area\` | the app itself, with crests, league logos, trophies, staff portraits and the world map |
-| `fl27_ai_transfers.lua` (v125) | CPU clubs buy, sell and loan; Technical Area reads the league, squads and fixtures through it |
-| `fl27_budget.lua` | board budgets, wage ceiling, the board's expectation |
-| `fl27_write_guard.lua` | stops a game crash that memory-writing modules can trigger |
-| `fl27_ml_home.lua` | a "Technical Area" item on the Master League home screen |
-| `ML_FastForward.lua` | Continue and sim-to-a-date (the game runs its own days) |
+1. **Back up your Master League saves.** This is a test build. Copy the folder `Documents\SPGAME\Football Life\2027\save`
+   somewhere safe before your first session.
+2. You need **SP Football Life 2027**, game version 27.1.2, started through **Sider** (it comes with the game). `sider.ini` must
+   have `lua.enabled = 1`, `luajit.ext.enabled = 1` and `livecpk.enabled = 1`, which is how it comes.
+3. About 200 MB of free space.
 
 ## Install
 
 1. **Close the game.**
-2. Download `TechnicalArea-<version>.zip` from the **Releases** page and unzip it anywhere.
-3. Double-click **`install.bat`**. It finds the game (or asks for its folder) and copies everything into `SiderAddons`.
-   Before it replaces a file it keeps a copy in `SiderAddons\modules\technical_area\backup\<date>`. It never
-   replaces a settings file you already have (`.ini`, `settings.txt`). If you already have a newer transfers module, it
-   keeps yours. It adds the module lines to `sider.ini` in the right order and sets `jit.enabled = 0` (the LuaJIT
-   compiler in Sider miscounts some loops). The old `sider.ini` stays as `sider.ini.before-technical-area`.
-4. Start the game through Sider, load a Master League career, and press **Alt+T** (or press both sticks in).
+2. Download **`TechnicalArea-<version>.zip`** from [Releases](https://github.com/Sea-Bassey/Technical-Area-FL27/releases). The green
+   Code button gives you a different file that lacks the pictures and modules.
+3. **Unzip the whole folder**, anywhere you like. Do not run anything from inside the zip.
+4. Double-click **`install.bat`**. It finds the game, or asks for its folder.
+   If Windows says it protected your PC, choose **More info**, then **Run anyway**. The installer is a readable script
+   (`install.ps1`), and Windows shows that notice for downloads it has not seen often.
+5. Start the game through Sider, load a Master League career, and press **Alt+T** or push **both sticks** in.
 
-To look first without changing anything, run `install.bat -Check`. Everything the installer did is written to
-`SiderAddons\modules\technical_area\install.log`.
+To look first without changing anything, open a command window in the folder and run `install.bat -Check`.
+
+### What the installer does
+
+- Copies everything into `SiderAddons`. A file it replaces is kept in `SiderAddons\modules\technical_area\backup\<date>`.
+- Leaves your own settings files alone (`.ini`, `settings.txt`), and keeps your transfers module if it is newer.
+- Adds the module lines to `sider.ini` in the right order and sets `jit.enabled = 0`, because the LuaJIT compiler in Sider
+  miscounts some loops. The old file stays as `sider.ini.before-technical-area`.
+- Tells you when another career mod that changes the same things is on. It does not touch that mod.
+- Writes what it did to `SiderAddons\modules\technical_area\install.log`.
+
+### What comes in the download
+
+| Module | What it does |
+|---|---|
+| `technical_area.lua` and `technical_area\` | the app, with crests, league logos, trophies, staff portraits, scene pictures and the maps |
+| `fl27_ai_transfers.lua` | CPU clubs buy, sell and loan; Technical Area makes its deals and reads the leagues through it |
+| `fl27_budget.lua` | board budgets and the wage ceiling |
+| `fl27_write_guard.lua` | stops a game crash that modules writing to memory can trigger |
+| `fl27_ml_home.lua` | a "Technical Area" item on the Master League home screen |
+| `ML_FastForward.lua` | Continue and sim to a date (the game runs its own days) |
+
+Optional, from [FL27-Toolkit](https://github.com/Sea-Bassey/FL27-Toolkit): `fl27_friendlies.lua` for summer tours and the All-Star
+Tour, and `fl27_regens.lua` for new identities for regenerated players. Player pictures come from the minifaces in your own
+livecpk folders; without them you get drawn faces.
+
+### By hand
+
+Copy the contents of `release\<version>\` into `SiderAddons`, then add these lines to `sider.ini`, in this order and after your
+other `lua.module` lines, and set `jit.enabled = 0`:
+
+    lua.module = "fl27_write_guard.lua"
+    lua.module = "fl27_ai_transfers.lua"
+    lua.module = "fl27_budget.lua"
+    lua.module = "technical_area.lua"
+    lua.module = "fl27_ml_home.lua"
+    lua.module = "ML_FastForward.lua"
 
 ## Check that it works
 
-- Alt+T opens the app over the Master League menu. The first screen is the Office.
-- If nothing opens, look in `<game>\SiderAddons\sider.log` for lines that start with `[technical_area.lua]`. The first
-  one names the version, and a line with "needs" or "not found" says what is missing.
+- The first screen is the Office, with your club, the next match and the league table.
+- You can start it in a new career or in one you have played for years. In an old career the history begins the day you install it.
+- The first days have a short walk-through. Settings, Inbox, saving and help, plays it again.
 
 ## Update
 
-Close the game and run `install.bat` from the new download. Your settings and career data stay.
+Close the game and run `install.bat` from the new download. Your settings and career records stay.
 
 ## Remove
 
-Close the game and double-click **`uninstall.bat`**. It takes out the module lines and every module and file the
-installer added; modules you had before stay. Your Technical Area settings and career data stay in
-`SiderAddons\modules\technical_area` unless you run `install.bat -Remove -Purge`.
+Close the game and double-click **`uninstall.bat`**. It takes out the module lines and every file the installer added. Modules you
+had before stay. Your settings and career records stay in `SiderAddons\modules\technical_area`; to delete those too, run
+`uninstall.bat -Purge` from a command window. `jit.enabled` stays at 0, which is safe. Your career plays on without Technical Area,
+and the signings and contracts you made stay, because they are in the game.
 
-## Something is wrong
+## Other career mods
 
-In the app: Settings, Diagnostics, **Report a problem** copies what is needed and opens the form. Or open an issue with the **Problem** form (Issues, New issue). It asks for the version, what you did and the log lines,
-which is what is needed to find it. Ideas go in the **Idea** form.
+Use one manager mod in a career. Touchline and The Gaffer change transfers, player growth or the sack as well, and two mods
+changing the same thing will argue. The installer names the ones it finds; to turn a module off, put a `;` in front of its line in
+`sider.ini`. CalcioM runs careers of its own, so it does not get in the way.
+
+Face packs, kits, stadiums, gameplay and camera mods are fine.
+
+## Controllers
+
+Technical Area reads Xbox-type controllers. A DualShock 4 or DualSense works through Steam Input or DS4Windows; choose PlayStation
+under Settings, Controls and screens to see its button names.
+
+## Problems
+
+| What you see | What to do |
+|---|---|
+| Alt+T does nothing | Start the game through Sider, and load a Master League career first. Then look in `SiderAddons\sider.log` for lines that start with `[technical_area.lua]`: the first names the version, and one with "needs" or "not found" says what is missing |
+| The installer says the game is running | Close the game. If it is closed, end `FL_2027.exe` in Task Manager |
+| The installer does not find the game | Choose the main folder of the game, the one that holds `SiderAddons` |
+| "The release files are not beside this installer" | The zip was not unzipped, or only partly. Unzip all of it and run `install.bat` from the new folder |
+| The installer asks for administrator rights | The game is in a protected folder such as Program Files. Windows asks once |
+| Antivirus removes `ta.dll` | It draws over the game, which some scanners dislike. Restore the file, allow it, and install again. The Release page has the checksum of the zip |
+| "This is a different build of the game" | It installs and runs. The parts that reach into the game switch themselves off and say so |
+| A notice that the transfer module is not running | You loaded a save that is older than its files. The notice has a button that starts it again |
+| Text too small or too large | Settings, Look, Size |
+
+Still stuck, or it crashed? In the app: Settings, Inbox, saving and help, **Report a problem**. It saves a file in
+`SiderAddons\modules\technical_area\reports\`, copies its text and opens the form. If the app does not open, use the **Bug** form
+under [Issues](https://github.com/Sea-Bassey/Technical-Area-FL27/issues/new/choose) and add `sider.log`. Ideas go in the **Suggestion** form.
