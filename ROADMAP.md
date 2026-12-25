@@ -7,7 +7,10 @@ or down this list: use the **Bug** and **Suggestion** forms under Issues. There 
 
 - Fixes from testers' reports come first, above everything below.
 - A clean install checked on more PCs than one, and more kinds of save: other leagues, small clubs, long careers.
-- Academy levels: better club academies bring through better young players.
+- **Seasons with their own story**: a theme that runs through a season, owners with a plan of their own, and decisions with consequences later.
+- **A deeper academy**: boys with their own characters and paths, plans for them, mentors, training with the first team and loans, with a director who runs the daily work.
+- **SP Football Life 2026 and PES 2021**: the installer takes them, but they are untested. Reports from people who try them decide what is fixed first.
+- **Promotion from the Under 21s on the standard FL27.** It needs the GigaPack today.
 
 ## 1.1: next up
 

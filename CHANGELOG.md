@@ -1,5 +1,451 @@
 # Changelog
 
+## 0.99.231 (2026-12-25)
+Seen in the game:
+- **Days without a save** showed "Unsaved: 5 game days" right after the game had saved by itself, when Technical Area was shut while the days passed. The day of a save is the game's day now, in the count and in the list of saves.
+
+## 0.99.230 (2026-12-25)
+Seen in the game:
+- **Days without a save** counted a run of a week as one day. They are counted from the date of the save to today.
+
+## 0.99.229 (2026-12-25)
+Seen in the game:
+- **Days without a save** counted two too many when another career was loaded in the same session: the date of the one before was still on the page.
+- The foot of the Office says when the save that was loaded or written last was made, not the newest of any career.
+
+## 0.99.228 (2026-12-25)
+Seen in the game:
+- **The game's own auto-save** does not come after every match, nor on leaving Master League, as Technical Area said it does. The save window and the mark at the top say so now.
+- The foot of the Office read "Saved just now" with a match played since that was in no save. It reads "Unsaved: 1 game day" as soon as a day has passed since the game last wrote a save.
+
+## 0.99.227 (2026-12-25)
+Found by the tests of the next update:
+- **The manager's reputation** moved again with every load of a save made on the day of the weekly look at the job, by up to half a point each time. The look counts once.
+
+## 0.99.226 (2026-12-25)
+Seen in the game on 0.99.224:
+- **"Move on a day: the game saves" did not save**: the day passed and the game wrote nothing, with its auto-save on or off. The save window opens the game's own save screen now.
+- **The count of unsaved days** starts again when a save is loaded; it went on from the save before.
+- The save window says "The newest save" for what is the newest of all slots, not "Last saved", which read as this career's.
+
+## 0.99.225 (2026-12-25)
+Seen in the game on 0.99.224:
+- **Another career loaded in the same session**, at the same club: the season before the manager came was filed as his, with a review and the board's verdict, because his years at the clubs were still those of the career before. They are read first now.
+
+## 0.99.224 (2026-12-25)
+Seen in the game on 0.99.222, on the Office:
+- **The row of facts** is there at larger text too, as long as the page is high enough for it (120% at 1920x1080). At 1280x720 with 120%, and at TV size, the height belongs to the match and the cards.
+- **Names over names on the pitch**: two men who stand close together step apart, so nobody's name or face is covered.
+- **The foot of "Original"**: recent results, what is coming up and the league's best side by side. The next match and, in Match view, the letters are no longer shown twice, and the dates are in words.
+- **Controller**: up from Play the match is the row over it (the clubs, Go to game, Save the game), not the tabs.
+
+## 0.99.223 (2026-12-25)
+Seen in the game on 0.99.222:
+- **The up and down arrows in the league table** compared with the last time Technical Area had looked, which could be many rounds ago: places 1 to 9 all pointed up. They compare with the matchday before now, worked out from the results.
+- **Move on a day: the game saves**, on the day of our match: the run was started although the app said it could not be, and the game was left in its Forward Time menu. It says so and starts nothing.
+- **The save window** put slots of another career at the same club under "This career". It goes by the career now. A slot saved before this version stands under "The other slots" until the game saves it again.
+
+## 0.99.222 (2026-12-25)
+- **The Office as it was before the redesign is back**, as the layout "Original" in the new look. News: the row of small facts (next match, place, last five, our job, the press), "Since you were last here", the headline over the whole width with the **ticker** of the other headlines at its foot, then next match and to do, the league table, and the tiles, board, squad and best in the league. Match: the wide band with both clubs, shirts, form and the days to go, "Go to game", our eleven, to do, table and Inbox. The eight tiles of the old Match view stay out.
+- **More on the other Offices**: one row with the last result, the last meeting with the next opponent, the match after that, the money, the squad and the top scorer. It is left out at TV size and on small screens.
+- **League tables on the Office** show who went up and down since the last round.
+- The transfer window's dates read "1 Jan to 31 Jan".
+- Two long club names on a match card no longer run out of it.
+- With the controller, reading on past the last button of a long page no longer jumps to the footer.
+
+## 0.99.221 (2026-12-25)
+Seen in the game on 0.99.219:
+- **History after a change of club** said "Last season we finished 13th", which was the new club's season before we came. The comparison with last season starts with the first one that is ours.
+
+## 0.99.220 (2026-12-25)
+Seen in the game on 0.99.218:
+- **A move on 1 July**: the first save at the new club filed that club's last season as ours, with a review, and hid the season at the old club. A season belongs to the club where the manager was on 1 May.
+- **Match reports** from a playing before an older save was loaded stayed in the Inbox, also for a match still to come. They go, the match is written up as the game now holds it, and the record against the opponent follows.
+- **Match facts** could show shots and xG of another playing of the match: 3 goals from 2 shots. Shots that cannot belong to the score are left out.
+
+## 0.99.219 (2026-12-25)
+Seen in the game on 0.99.218:
+- **Match day with the game's press conference still open**: the match buttons were grey and nothing said why. To do and "Do this first" say now that the game waits on a screen of its own, and lead back to it.
+- **Continue on deadline day**: the second press counts while the warning is up, not for the rest of the day.
+- With ML_FastForward 2.9: after No to the game's question its Forward Time menu is closed, the run ends, and the note about it comes up.
+
+## 0.99.218 (2026-12-25)
+Seen in the game on 0.99.216 and 0.99.217:
+- **Past seasons** listed players twice when a season had been finished, an older save loaded and the season finished again. A season is filed once now, the later one counts, and files that already hold both are read right.
+- With ML_FastForward 2.8: **No to a question the game asks during a run** ends the run and opens the app with a note. The run stayed on, also through a save loaded after it.
+- With fl27_ai_transfers v141: **players from Serbia, Montenegro, Kosovo and Taiwan** had a wrong nation and flag on their page.
+
+## 0.99.217 (2026-12-25)
+Seen in the game on 0.99.216:
+- **Continue on the Office** still shut the page on deadline day to ask for the second press, and the cursor went to the Office tab. The page and the cursor stay now, as with the Continue at the top.
+
+## 0.99.216 (2026-12-25)
+Seen in the game with the controller at 145% text, card by card:
+- **A long letter read to its end** could not be read back up when its only link stood in its first lines.
+- **While a letter is read**, the cursor waited on Archive, where one press of A put the letter away. It waits on the flag now.
+- The help line says how to get from the list into the letter card by card.
+
+Seen in the game on 0.99.215:
+- **Straight to a date** still stopped after our last match on the way: the home screen also opened the app on the match days, and it lay over the last leg. It stays shut for the whole run.
+- **Continue on deadline day** no longer shuts the page to ask for the second press, and the cursor stays on it.
+- A warning stays up for twelve seconds instead of six, and a run that cannot start opens the app with the reason.
+
+## 0.99.215 (2026-12-25)
+Seen in the game on the GigaPack:
+- **Straight to a date over a cup match** stopped at the cup's tree, which nothing answered. Technical Area answers that screen now, and notes in sider.log when a screen of that family is up that it does not know. When a run is given up, the page says so. (0.99.213 and 0.99.214 were test builds.)
+- **Back at a club managed before**, a Lua error stopped the change of desk: the board's mood, talks and letters of the earlier spell stayed. It used `os.rename`, which Sider's Lua does not have. Since 0.99.154.
+- **Continue on deadline day with a deal still open** asks for a second press, but Technical Area shut at the first one and nobody saw the question. An order that is not carried out now leaves it open, with the reason.
+- **Straight to a date after the last match on the way**: the home screen opened Technical Area just as Fast Forward began to press on, and the run ended days short. The app stays shut from the order on, and says so when a run stops before its day.
+- **A save without a copy of its own** gets one as soon as it is loaded. Loaded again after more days of play, it went back to an older copy and lost a month of letters.
+
+## 0.99.212 (2026-12-25)
+Seen in the game on 0.99.208: **a later save could lose its records after an early one was looked at.** A save from before Technical Area kept a copy for each (before 0.99.157), saved last by an older version, has no copy of its own. Loading a save from before the installation starts afresh and keeps the records aside; loading the later save again then went on with the early save's letters, moods and training. Those records now come back from where they were kept, and the save gets its own copy.
+
+## 0.99.211 (2026-12-25)
+Seen in the game on 0.99.208: **the first load of a save could stop that day's moods halfway**, with "One part of Technical Area hit an error (the day's letters)" on the screen. It happened when the save's letters were written already, the moods were not, and a player had something to tell the papers. The facts of the day are now gathered before the moods, not only with the letters.
+
+## 0.99.210 (2026-12-25)
+**The first Continue of a new career** opened the game's empty match menu (a goalkeeper against a goalkeeper), seen in the game. Technical Area no longer presses the match button on a day without a match of ours, and ML_FastForward 2.7 waits for the home screen instead of giving the start up.
+
+From a check that reads every page in every theme and walks it with the controller.
+
+- **Staff, Scouting at TV size**: the controller could not get to the scouts for hire. A panel wholly out of sight is not laid out, so nothing knew what was in it; while the controller has the cursor, it is.
+- **Compare players**: "Have a scout watch" was at the foot of a text the controller cannot scroll to. It stands under that player's result now.
+- **The Original office**: "Got it" stood in a corner the controller passed by. It is under the messages.
+- **A letter taller than its card** (TV size): the name in its first lines can be selected before the letter is read on.
+- **Under 21s**: right from a player is the panel beside the list. It went up to the filters.
+- **Words that could not be read**: good and bad in the papers, on white; "Our answer" in a letter on the light sheet; "Refuse" on its button; the studio's verdict on light themes; the blue for "delighted" and marks over 90 on dark themes; the training week's match day; the months to come in the season so far; the season review's examples; initials where a picture or a club badge is missing.
+- **Season's end at TV size**: the home and away card was too low for its text.
+
+## 0.99.209 (2026-12-25)
+**A new career begun from another one**, a fault seen in the game: the first letters at the new club were the old club's under 21 result and academy report, and the welcome was addressed to the old club. The new club's own under 21 letters then stayed away for weeks.
+
+## 0.99.208 (2026-12-25)
+**Under 21s after an older save**, a fault seen in the game: a save of August opened after one of October had a result of round 8 in its inbox, and boys with eight games. Rounds after the loaded day are taken back now. The scores of our own matches up to that day stand; the table and the boys' figures are made again from them. Two more of the kind: the letter about the under 21s' latest match did not come in a second season until they had played more rounds than in the first, and right after a load it could be about the save before. Closes issue 326.
+
+**Continue and Sim to a date** go on when the game itself stops before the chosen day (seen on the standard game: aimed at 22 August, it stopped on the 21st and the app said "Running" without end). ML_FastForward 2.6 presses on after three seconds, up to three times, then ends the run. Technical Area no longer opens over the home screen in between.
+
+**The board's objectives** no longer say "Behind, we are 11th today" in August before the first match.
+
+## 0.99.207 (2026-12-25)
+**Last season's place** was read from the wrong column of our records: it was the number of clubs in the league, 20th for everybody. The press never asked a champion about the title, or anybody about a better or worse season than the last. Found by playing careers in the simulation.
+
+## 0.99.206 (2026-12-25)
+Found by living a career twice from the same save in the test rig.
+
+- **A save from before you installed Technical Area** starts afresh, as on its first day. Until now only part of what later days had written was taken back: training was given to the players a second time, a trophy or a met ultimatum counted twice for the reputation, and Past seasons could show one that had not been played. The records are kept aside, and your later saves keep theirs.
+- **A save whose own copy of our records is gone** takes the last ones written before it, from whichever save they are.
+- **A bad day with the board** counts once. Every load of the same save counted it again, so an ultimatum could come days early.
+- An awards file cut short by a crash stopped the day's work, every day.
+
+## 0.99.205 (2026-12-25)
+**The world's top scorers and assists** had the same fault as the results in 0.99.204: an empty first answer after a load stayed for the whole day. They are asked for again now until they are there.
+
+## 0.99.204 (2026-12-25)
+**Results, form and scorers** no longer stay empty after a save is loaded, a fault seen in the game. Technical Area kept the first answer for the whole day, also when the matches were not read yet. It asks again now until the matches the table counts are there, and forgets the answer when a save is loaded. Goes with version 140 of the transfer module.
+
+## 0.99.203 (2026-12-25)
+Loading an older save without a copy of our records.
+
+- **Money**: the board could take money out of the transfer budget a second time for the same month, a wage bill over the limit was counted a month too many (from the third the board takes money), and a sponsor paid again for a season already paid, with a year gone from the deal.
+- **Contract warnings** that are taken back with the later days are written again when their day comes. They never came again.
+
+## 0.99.202 (2026-12-25)
+Two faults seen in the game.
+
+- **Formations** have the name the game's Game Plan gives them. It goes by positions alone: defenders; DMF and CMF; LMF, RMF and AMF; wingers and strikers. A 4-3-3 could read 4-1-2-3 here.
+- **The letter "Sponsor offers are in"** had stray ">>" and "!!" in its text.
+
+## 0.99.201 (2026-12-25)
+- **Club badges and country flags on a standard game**: every club was a circle with initials, because Technical Area only looked for loose files in Sider's folders and a standard game has its badges inside `Data\dt15_x64.cpk`. They are now read from the game's own archives, the way players' faces already were. Loose files still come first, and nothing is added to the download.
+
+## 0.99.200 (2026-12-25)
+A read through everything since 0.99.187. Each fault shown by a failing test first.
+
+- **An older save without a copy of our records**: its first letters were written before the inbox had gone back to that day. In December came "The transfer window has closed", the board's papers of the summer a second time, a man fit again who had not been hurt yet, and a second academy report. The week's news stopped until the calendar had caught up, and warnings about contracts running down never came again.
+- **Sim to a date over a match day**: leaving for the main menu ends a run that waits for the skipped match. It could have started in another save of the same career.
+
+## 0.99.199 (2026-12-25)
+From the look at 0.99.187 to 0.99.193 in the game.
+
+- **League centre at TV size**: a long club name ran into its gap to the top. When the room is short the bars give way first, then the last five. The figures at the top have the room the league's name leaves, a club name there is no longer tiny or cut in half, and "Round 22" comes before the country. "The big leagues and our country's" goes onto a second line.
+- **Calendar at TV size**: a week without a match was so low that what is on that day lay over the next week.
+- **Calendar**: "Y: sim to it" is only shown once a day to come is picked, when it does something.
+- **Card by card with the pad**: right at the end of a row stays there. In Settings it went from TV to a colour theme, and from Top tabs to HDR screen.
+
+## 0.99.198 (2026-12-25)
+**The press office's news comes once.** A story could stand in the inbox several times when a save was loaded a day after its day, and Deadline day and the day's transfer news came again at every start of the game that day.
+
+## 0.99.197 (2026-12-25)
+Four faults the game showed in the long-running careers.
+
+- **Continue to a date with a match day on the way**: after a match is skipped the game goes on by itself, sometimes as far as your next match. The run to the date was dropped there. It goes on now, skips that match too, and the game's own days end on the date you picked.
+- **The academy report** comes once a month. It came again at every start of the game.
+- **Managers of the month**: loading an earlier save no longer lists a month twice, and an award from after the loaded day is taken back. A list that already has doubles is put right.
+- **The head physio** of a new career is at most a level above the club. A small club could begin with a five-star one it could not pay.
+
+## 0.99.196 (2026-12-25)
+
+- **The save window in FL26 and PES 2021** looked in the folder of Football Life 2027: it showed that game's saves or none, could copy one of them over another, and Technical Area's own copies never followed a save. Each game has its own folder now, and its own backups. When that folder is not found, no saves are shown and nothing can be copied.
+- **The installer and PES 2021**: Sider there is usually a folder of its own, and the installer refused it. Choose the folder of `sider.exe`.
+
+## 0.99.195 (2026-12-25)
+With the pad, right along the row of a page's views (Squad, Transfers, Finances) goes from one view to the next, then to the button at its end that opens the game's own screen. It went straight from the first view to that button.
+
+## 0.99.194 (2026-12-25)
+From walking the everyday tasks press by press in the test rig.
+
+- **Letters that need our answer** stay in their block, and in the count on To action, until they are answered or their date has passed. Opening one was enough to lose it.
+- **Letters with the pad**: right from the list is the letter's answer, and left goes back to that letter. They were the flag and the archive button, and whichever letter stood beside the button.
+- **Talks**: down from the figures is Send the offer. It was Walk away. At TV size what has been said so far stands under the terms, not beside them one word wide.
+- **Matchday**: the page starts on Go to the match, The game plan, Team talk and The press. Down from Back went past them.
+
+## 0.99.193 (2026-12-25)
+Two more faults the game showed in a long-running career.
+
+- **Club records** hold every match since you took over. When Technical Area first saw a career some days into the job, the matches of those days were missing. They are added at the next change of day. The runs without defeat are counted in the order of the matches.
+- **Dates**: letter titles say December 2026 and no longer 2026-12, and Continue, a running calendar and a promoted player's card show dates in the format you chose.
+
+## 0.99.192 (2026-12-25)
+
+- **Long letters with the pad**: up and down read the open letter and stop at the player, club or picture it is about. At TV size he could not be reached, and moving on from him went to the list. Right from the list goes into the letter, no longer to the News page button over it.
+
+## 0.99.191 (2026-12-25)
+
+- **Letters after a crash**: when the game was shut at the very moment the story file of a career was being written, the half line it left stopped the day's letters for good. It is taken out when the career is opened.
+- **Install check**: ML Home and ML_FastForward in another place in sider.ini are only noted. They work wherever they stand.
+
+## 0.99.190 (2026-12-25)
+
+- **Install check**: Technical Area looks for its modules, their order in sider.ini, the settings it needs, every folder of the download, the content bank and the game version each time it opens. What is missing or in the wrong place is named on the Office and in Settings, Inbox, saving and help, with what to do about it. It changes nothing.
+- **Copy the install check** gives a short text for a comment or a message, without any name or folder of yours. The same text is in `modules\technical_area\install_check.txt`, also when the app cannot open.
+- **Report a problem** begins with that text, and your Windows user name is taken out of the log lines.
+- The installer refuses a transfers module older than v131: this version needs the career addresses that came with it.
+
+## 0.99.189 (2026-12-25)
+
+- **Light themes**: everything that was pale gold, silver or white on a light card can be read: the awards, the leading scorers, the board's target in The season, the corners of Attack and defence. The head of a league table is white on the competition's colour.
+- **Board objectives**: a tile is as tall as its words need. At TV size the longest one lost its last line.
+- **Medical**: the weeks under Back in the coming weeks no longer run into each other.
+- **Matchday**: the dates of our last meetings are written out.
+
+## 0.99.188 (2026-12-25)
+
+- **Good news about a player** could lower the form of a man who was already excellent, and bad news could lift one who was very poor. Now good news never makes him worse and bad news never makes him better.
+
+## 0.99.187 (2026-12-25)
+A read through everything since 0.99.163. Each fault shown by a failing test first.
+
+- **Pages after loading a save again**: with the same day loaded a second time, staff, finances, transfers and more than twenty other parts of the app stayed empty until the next day. Needs fl27_budget 6.20 for the budgets themselves.
+- **Sim to a date over a match day**: when the skipped match was not finished within two minutes, the rest of the run stayed waiting and could start after a later match, or in another career. It is for that career and that match only.
+- **A content bank copied in part** (one of its two files missing or from another version) stopped the inbox and most pages. It now counts as missing, and a note in the app says to install again.
+
+## 0.99.186 (2026-12-25)
+
+- **Light themes**: the gold names of players rated 85 and more are dark enough to read, and so is the player type on a player card.
+
+## 0.99.185 (2026-12-25)
+
+- **Controller, card by card**: down from a card taller than two screens goes to the next card (it jumped up to the search), and a card entered with A is read to its own end and not left.
+- **Controller**: a column that has more below is read on before down leaps into the column beside it (Past winners on a cup's page).
+- **Season road**: the board's target stands on the scale at the left, and its name never sits on a result: where the full name has no room it is shortened or left out.
+
+## 0.99.184 (2026-12-25)
+Faults the game showed in a long-running career.
+
+- **Injuries** change once. When a save from the day of a setback was loaded, the same setback was drawn again on top of the saved days: a man with 11 days left had 16, and two letters about it. The same held for an early return.
+- **Club records**: loading an older save takes out the matches played after it. A save from December showed a match from February.
+- **Formation**: the Office, the Club page and the Game plan give the same name for the same shape. The defenders are one line, as in the game's own Game Plan. A 5-2-2-1 read 7-2-1 in the Office and 3-2-2-2-1 on the Game plan page.
+
+## 0.99.183 (2026-12-25)
+What the first round in the game showed about the new look (0.99.172 on a standard FL27: all six Offices, the themes and the pages opened without errors).
+
+- **TV size**: Play the match is back in the bar at the top. The search box makes room for it; with the sections across the top it reads Play.
+- **Long pages with the controller**: where a long table or text has nothing to select, down reads on instead of stopping. At TV size the League centre ended a quarter of the way down.
+
+## 0.99.182 (2026-12-25)
+
+- **Letters** from the assistant, the fitness coach and the under 21s coach are signed by the people on the Staff page. They carried invented names.
+- **Our eleven** on the match page marks an injured man and says that the game picks somebody else before kick-off. The plan still showed him, and the game's own line-up did not.
+
+## 0.99.181 (2026-12-25)
+Loading an older save that has no copy of our records, for example one from before Technical Area kept copies (issue 99).
+
+- **Finances**: the days between the older save and the later one were paid twice. The season's accounts are worked out again up to the day of the save. Prize money already paid for the league stays.
+- **Career**: a season that had ended in the later save is open again, so it gets its review, its verdict and its place in the history when it really ends.
+- **The papers**: rumours, headlines and interviews dated after the save are gone, and so are later lines under Board and supporters, Why.
+- **The assistant** no longer waits for an answer to something he asked after the save.
+- **Large text on a small screen**: the hints at the bottom leave out the last ones when there is no room, and the Inbox search says "Search". They were cut off (issue 96).
+
+## 0.99.180 (2026-12-25)
+- **Speed**: our squad, a club, a table and a Game Plan are read once in a look at the game, not four to ten times. In the test rig that is a fifth less time spent reading the game.
+
+## 0.99.179 (2026-12-25)
+Two finds from ten simulated seasons with a big, a mid-table and a small club.
+
+- **One Ballon d'Or winner.** Every May the letter named one player, and the award and the higher rating went to another. The letter had an older sum of its own. Now all three are the winner of the race on World, Awards.
+- **Lighter days**: the inbox file is written once at the end of a look at the game, not after every letter of the day. That was a third of the longest look of a day. No letter waits longer than the frame it came in.
+
+## 0.99.178 (2026-12-25)
+Faults found by playing on a standard FL27.
+
+- **Finances**: a new career's income is worked out once the board's target is known. Before, it could be fitted to the club's place in a table nobody had played in yet, and stay there. Careers from before keep the fit they have.
+- **Sim to a date**, straight to it, from a day we play: today's match is skipped first and the days run on after it. The match screen opened and the run ended there.
+- **The board's letter** is called "The board's objectives, signed without us" (or "signed"), so it is not taken for the sponsors.
+- The advanced instruction **Wing Back** has its name.
+
+## 0.99.177 (2026-12-25)
+Staff cost what a club our size can pay.
+
+- **Small clubs**: a club whose squad earns less than 50M a year in all now pays that much less for its assistant, scouts, coaches, scouting trips, scout files, the assistant's course and his staff request. An assistant at a League Two club asked for 65,000 a week, twice what the whole squad earned; now he earns about 2,300.
+- **Big clubs**: nothing changes.
+- **Careers under way**: contracts and candidates at a small club are brought down once, on the first day after the update. An offer or pay talk that was open then starts again. Money already spent stays spent.
+- The pay sliders for staff move in smaller steps when the wage is small.
+
+## 0.99.176 (2026-12-25)
+The pictures over letters and in the papers. **This version needs the new `scenes` folder**: its pictures are JPEG files now.
+
+- **No picture comes back before the others had their turn.** A letter used to take one of five by chance. Now up to nineteen pictures suit a subject, the career remembers which it has shown, and the season decides too: Christmas lights in December, autumn leaves in November. In a simulated season of 323 letters 114 pictures were seen instead of 75, the most frequent one 7 times instead of 21, and never twice within ten letters (76 times before).
+- Training letters and reminders have a picture too. The week's news shows the league, a reminder about an agent shows the agent.
+- **A smaller download**: the scene pictures take 25 MB instead of 93, with better colours. Three of them had a white frame and are cut clean.
+- **Less memory**: only the picture on show is loaded, not all of its kind, and it is let go when it has not been drawn for a while.
+
+## 0.99.175 (2026-12-25)
+The whole update gone through as a new user would: a small club, the first day of a career, two seasons played through, an update from 0.99.163, TV size, and the controller alone.
+
+- **The bar at the top**: Settings and Do this first no longer touch the search button.
+- **League table on World**: at TV size the club names are readable again. The form column gives way when there is no room for both. The league in numbers is only shown where its tiles fit.
+- **Front page**: two clubs with long names stand on two lines instead of being cut, and so does the note when no match is known.
+- **Season road**: the board's target is written where no match is in its way.
+- **Season page**: the chapters are numbered without gaps, the two labels of the points graph keep clear of the lines and of each other, a table that is not finished is called The table so far, and the managers of the month go on to a second row.
+- **Finances**: the months under The season so far no longer run into each other.
+- **Training**: down goes from the filters straight to the players, without A first.
+- **Staff**: the form for a match instruction stands above the list, on the first screen, and an interim assistant keeps his name at TV size.
+- **Head to head**: the goals are no longer cut at TV size.
+- **Fixed**: the letter about the window named it "summer-2026". On the first day at a new club the season's own card could show for a moment.
+
+## 0.99.174 (2026-12-25)
+Every button within reach of the controller. A new check presses every direction from every button of a page and names what no press reaches; it went over all pages, the six Offices and the pop-ups, with cards as one page and card by card.
+
+- **Down** from a card is the card under it, not a taller one beside it, and it goes on to what is further down the page before it goes to another column.
+- **Left and right** reach a panel beside even when its buttons are further down than its first screen (the scout's reports), and run along a row of the training table to the player's name.
+- **Up** from the first cards of a page is the Back button or the row over them, before the bar.
+- **The Dugout**: every man on the pitch can be selected. **The Original**: the coming matches too.
+- **The accounts in full** scroll with up and down. The cursor went onto the table's headings and was not seen.
+
+## 0.99.173 (2026-12-25)
+A new walk-through (issue 278).
+
+- **Five cards at the side of the screen**: the button names, the text size (at a desk or on the TV), the colours with our club's own among them, and the Office layout. The page beside the panel changes as you move from one choice to the next. Hold LT (F3) to see the whole page. B takes a choice back.
+- **Show me round** at the end goes through the nine pages, each with one thing to try.
+- **Once for everybody**, not in every new career. If you come from an older version, one card says what is new, and your theme and text size stay as they are.
+- **Shut half-way**, it opens at the same card next time. Settings, Inbox, saving and help, plays the walk-through or What's new again.
+- **Fixed: the pad lost the card.** After the first change of page the cursor was on the page behind, and A pressed things there. The panel keeps the pad now, in both ways of moving.
+- **Fixed: two welcomes at once.** The new club's welcome and the other pop-ups wait until the walk-through is over.
+- The Club colours tile in Settings shows our kit's colours before it is chosen.
+
+## 0.99.172 (2026-12-25)
+The new look on every other page (third part of issue 280).
+
+- **Readable text**: nothing on the pages is smaller than 18 pixels on a 1080p screen at 100% now (about ninety labels were).
+- **Tables** keep a margin at both ends, and names that are too long end in "..." where they ran into the next figure.
+- **Letters at TV size**: the picture gets lower, or goes, so that the words are on the first screen. A letter from the board showed only its picture.
+- **Finances**: the cards at the top say what fits, the rings and their lists stand clear of each other, and the season's card is short to read.
+- **Calendar**: months of six weeks fit on the page.
+- **Light themes**: paper names, tags in the Inbox and the club names over Matchday can be read.
+- **The pad**: left and right stay on the page; the bar over it is up. Right at the end of a row went up to the bar, and one press further into the clock's menu. Up from the first row of that menu goes back to the clock. Transfers starts on the open page and not on the first name of a list.
+
+## 0.99.171 (2026-12-25)
+The standard FL27, and the other games on the same engine. Seen working in the game on a new career.
+
+- **Standard FL27** (without the GigaPack): Technical Area said that the transfers module was not running and then stopped updating, because that module knew the tables of a career for the GigaPack only. It knows them for the standard game now. This needs `fl27_game.lua`, which comes in the download and loads before the transfers module.
+- **Continue and Sim to a date** work on a new installation. The folder that they work through (`content\ml-immersion\bridge`) was missing.
+- **A career that cannot be read** shows empty pages. One of them raised an error, and Technical Area stopped updating.
+- **SP Football Life 2026 and PES 2021**: the installer takes them too. Nobody has tested them, and the installer and Technical Area both say so. Where the game's own code is not the one we know, Technical Area only shows the career and changes nothing in it.
+
+## 0.99.170 (2026-12-25)
+Six Offices to choose from (second part of issue 280).
+
+- **Matchday** is the standard one: the next match across the top with Play, Simulate, the scouting report and the game plan, and under it what waits for you, the table, the Inbox and where we stand.
+- **Control room**: every number at once, for a big monitor. **Dugout**: our eleven on the pitch, with the plan and the injured under it. **Front page**: the story of the club as a newspaper front. **Season road**: the way behind us and the way ahead, with the forecast. **Original**: the Office as it was, in the new look, with its News and Match views.
+- **Choose it** in Settings, Look and screen, The Office, or press Y (F3) on the Office to go to the next one. It is remembered.
+- **Play first**: the cursor starts on the button that takes you to the match, on every one of them. Up and down stay in their column.
+- **The foot of the Office** shows the last save, the transfer window and the media room.
+- Before the club's figures are there (the budget module off, or the first day after loading) the Office shows what it does know. It was an empty page with one sentence.
+- **The pad**: down reads a page to its end before it goes to the line at the foot, right goes along a row before it goes up to the bar, and A shows where the cursor stands if you have not moved it yet.
+
+## 0.99.169 (2026-12-25)
+Letters, papers and commentary that do not repeat themselves (issue 284).
+
+- **Match reports**: about 160 verdicts by the kind of result, new lines on the run we are on and the week ahead, and their own lines for derbies. After a jump of the calendar each report talks about its own match.
+- **The commentary**: about 170 lines, where it had 15.
+- **The league round-up** knows what changed since last week: a new leader, how many weeks a club has been on top, and how many places we moved.
+- **Press room and papers**: about 160 headlines, and new words for the verdict, the room, the stands and the boardroom.
+- **Players' interviews**: 90, chosen for the player (his age, his goals, how much he plays, what is on his mind), where there were nine.
+- **Match previews, contracts, agents, injuries, the assistant, the fitness coach and the lighter side of club life** have several times more wording.
+
+## 0.99.168 (2026-12-25)
+Seasons that do not repeat themselves (issue 284).
+
+- **The press room** has more than 800 questions, where it had about 60, and more than 1,000 answers. What you have heard is not asked again for three seasons, as long as there is something new to ask. The reporters pick what fits: the score, the last meeting with the next opponent, their manager, last season's finish, the time of year.
+- **They remember what you said.** A bold or an honest answer can come back months later, when it has turned out right, or wrong.
+- **Players who left** come back. When we meet a club with a former player of ours, the room and the papers know what he did here, when he went and for how much. The papers also follow how the ones who left are doing. It works for careers already under way.
+- **New rivals.** Heavy results, cup ties and players who changed sides can turn an ordinary opponent into a rival. It fades again when nothing happens.
+- **Something happens at training**: more than 80 stories instead of 18, chosen for the player: his age, his position, new here or not, on the bench or worn out. The same player is left alone for two months, and a story is not told twice in four seasons.
+- **The board's wish for the year** shows how it stands and is judged in the summer (issue 277). Only two of the styles signed with the board counted before; a fortress at home, developing a player, points off the clubs around us, a young player brought through and a quiet dressing room never did.
+
+## 0.99.167 (2026-12-25)
+One look for every page (first part of issue 280).
+
+- **New letters**: Sofia Sans, with Sofia Sans Extra Condensed for page titles and big figures. They come with Technical Area, so it looks the same on every PC. Text is larger: 20 px at 1080p.
+- **Nine colour themes** in place of the fourteen: Technical Area (standard), Broadcast, Floodlight, Cup final, Pitchside, Claret and sky, Programme, Away kit and Club colours. If you had one of the old ones, you are on the nearest new one.
+- **Settings, Look and screen**: the themes as small screens in their own colours, Monitor or TV, text size from 80% to 150%, and good and bad in blue and orange if green and red look alike to you. "Layout" is now called "Menu".
+- **Cards** stand out from the page, with a plain title in ordinary letters instead of a coloured band in capitals.
+- **One kind of button**: the one that does the thing is in the theme's colour, the others are plain, and a refusal has its word in red.
+- **Names that lead somewhere** are plain until the cursor is on them. They were all underlined.
+- **The buttons of the pad** stand in small keys in the line at the foot and beside the views.
+- **Pop-ups** darken the page behind them. The page turned pale grey.
+- **The whole screen** is used. It was 97% each way.
+- **New installs start with the top tabs.** Your own choice stays.
+
+## 0.99.166 (2026-12-25)
+Faults of the academy (issue 279).
+
+- **Names from everywhere**: the academy of a Belgian, Danish or Japanese club has boys with names from there. Only nine countries had names before, and every other club was filled with foreigners.
+- **What you invest shows**: the pull with young players fades by a quarter each season and is topped up by the league place, the academy budget, the youth facilities and the assistant's youth work. It used to fill up in a few years whatever the club spent.
+- **A promoted boy keeps his own potential**. He went into the game with the top of the coaches' guess, about four points too high.
+- **Boys too old for the under 21s** no longer vanish. The academy report in May names those in their last weeks at this level, and the letter of intake day says who left and what became of him.
+- **Other clubs' under 21s** are the same boys next season, a year older and further on, with new ones for those who left. They were all replaced every summer.
+- **The youth coach** brings the under 21s on as well: his stars change how fast they improve.
+- **The board's own gift to the academy** can reach stages six and seven.
+- **Settings**: "Where young players come from" is gone. It never did anything.
+
+## 0.99.165 (2026-12-24)
+Faults found in the game on 0.99.163.
+
+- **Career, The job**: the pad reaches "Call the move off" after "Take the job". When the item under the cursor goes away, the cursor goes to the nearest one in the same panel.
+- **Agreeing a move** costs nothing at the club we are at. Calling it off costs 15 points of the board's confidence, 12 of the supporters' and 3 of our reputation, and the button says so before it is pressed. A move that falls through by itself costs nothing.
+- **Buttons that ask twice** on The job say "Press again" the second time.
+- **One chairman**: the letters are signed by the same chairman and finance director who sit in the boardroom. A club that writes to us is signed for by its own board, and those people are there if we take the job.
+- **Board confidence**: no league position before the league has started.
+- **End of season review** opened after 1 July showed the empty figures of the new season. It is put together from the final table, our results and the squad's last figures, and kept under Career, Past seasons. What was not kept is said to be missing.
+- **The game's Negotiations** can be opened from Transfers at any time, and from Settings, The game's own screens.
+- **Finances, The boardroom**: the board's mood opens its reasons with the pad.
+- **World, The squads**: down from a heading is the first row. It went to the club with the longest name.
+- **B after LB or RB**: leafing through the pages is one step back, to where it began.
+- **Transfers, Shortlist**: with nobody on it, the page shows where our squad is thin.
+- **The new season box** is as high as what is in it, and also shows how old the squad is, the supporters and the seasons before the last one.
+
+## 0.99.164 (2026-12-24)
+Ways of the pad and empty space, found in the game on 0.99.163.
+
+- **Office, News view**: the row under the club's name (the next match, our place, the job, the media room, Match view, Saved) could be used with the mouse only. The pad reaches it now, down from the club's name.
+- **Finances, The boardroom**: down on a card taller than the page reads it to its end. It jumped up to the row of sub-pages, and down again went back.
+- **Going up a scrolled page** passes what is scrolled out at its top before it leaves for the sub-pages or the bar, and the page is then shown from its top. Match view also starts at its top after LB or RB.
+- **Right and left** on a list of headlines no longer go to a line above or below.
+- **Media**: a room with little in it has the other rooms under it, each with its newest headlines, and the press pack beside them. The doors of the press room show their newest headlines too.
+- **The papers, How the press has us**: the names of the papers are whole at large text sizes.
+
 ## 0.99.163 (2026-12-24)
 Old saves keep their own records. Checked in the test rig.
 

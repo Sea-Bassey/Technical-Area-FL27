@@ -1,0 +1,165 @@
+club/fun|0|13945|never
+club/mile|13945|1680|never
+comm/end|15625|4285|season
+comm/ours|19910|4282|season
+comm/theirs|24192|2733|season
+deal/agent|26925|2248|season
+deal/ends|29173|1624|season
+deal/runs|30797|598|season
+deal/wait|31395|1368|season
+deal/wants|32763|1431|season
+event/day|34194|26553|4 seasons
+head/broadsheet|60747|1806|3 seasons
+head/finance|62553|1527|3 seasons
+head/local|64080|1510|3 seasons
+head/radio|65590|1731|3 seasons
+head/tabloid|67321|1848|3 seasons
+head/tv|69169|1614|3 seasons
+iv/again|70783|878|3 seasons
+iv/bad|71661|7312|3 seasons
+iv/goes|78973|1092|3 seasons
+iv/good|80065|7641|3 seasons
+iv/vowed|87706|916|3 seasons
+letter/derbydrew|88622|613|3 seasons
+letter/derbylost|89235|922|3 seasons
+letter/derbywon|90157|1132|3 seasons
+letter/drew|91289|3218|season
+letter/lost|94507|3802|season
+letter/next|98309|1898|60 days
+letter/run|100207|3950|season
+letter/won|104157|5738|season
+medical/long|109895|2262|3 seasons
+medical/mid|112157|2587|season
+medical/short|114744|2422|season
+news/bottom|117166|4515|season
+news/chase|121681|2076|season
+news/goals|123757|2864|season
+news/lead|126621|5750|season
+news/us|132371|3753|season
+paper/again|136124|892|season
+paper/elsewhere|137016|727|season
+paper/happy|137743|1225|season
+paper/noharm|138968|799|season
+paper/oldboy|139767|3924|3 seasons
+paper/oldboyhurt|143691|2552|3 seasons
+paper/oldboynews|146243|3871|3 seasons
+paper/rival|150114|1985|never
+paper/stays|152099|624|3 seasons
+paper/unhappy|152723|1203|season
+pic/scene|153926|16477|season
+press/ahead|170403|1616|3 seasons
+press/behind|172019|1810|3 seasons
+press/boardq|173829|732|3 seasons
+press/cold|174561|872|3 seasons
+press/contract|175433|865|3 seasons
+press/defence|176298|778|3 seasons
+press/derby|177076|3108|3 seasons
+press/drew|180184|4187|3 seasons
+press/drought|184371|1034|3 seasons
+press/exclub|185405|972|3 seasons
+press/fanshigh|186377|945|3 seasons
+press/fanslow|187322|899|3 seasons
+press/fixtures|188221|794|3 seasons
+press/follow|189015|8121|3 seasons
+press/ground|197136|843|never
+press/home|197979|975|3 seasons
+press/injuries|198954|1229|3 seasons
+press/light|200183|16901|never
+press/losing|217084|1117|3 seasons
+press/lost|218201|6543|3 seasons
+press/money|224744|777|3 seasons
+press/newboy|225521|801|3 seasons
+press/newseason|226322|1650|never
+press/nextm|227972|9906|3 seasons
+press/none|237878|983|3 seasons
+press/oldboy|238861|2760|3 seasons
+press/oldboyhurt|241621|1072|3 seasons
+press/quote|242693|3171|2 seasons
+press/race|245864|1262|3 seasons
+press/scorer|247126|1138|3 seasons
+press/star|248264|1327|3 seasons
+press/table|249591|1523|3 seasons
+press/target|251114|911|3 seasons
+press/unbeaten|252025|1150|3 seasons
+press/unhappy|253175|709|3 seasons
+press/unveil|253884|1050|never
+press/veteran|254934|617|3 seasons
+press/window|255551|1336|3 seasons
+press/winless|256887|1141|3 seasons
+press/winning|258028|915|3 seasons
+press/won|258943|7376|3 seasons
+press/youth|266319|1022|3 seasons
+preview/formation|267341|833|60 days
+preview/friendly|268174|625|60 days
+preview/leaky|268799|905|60 days
+preview/level|269704|4665|season
+preview/plan|274369|609|60 days
+preview/shape|274978|2848|season
+preview/sharp|277826|876|60 days
+preview/watch|278702|3419|season
+room/boardroom|282121|1899|season
+room/glad|284020|990|season
+room/mood|285010|2361|season
+room/pass|287371|651|season
+room/row|288022|1089|season
+room/sour|289111|962|season
+room/stand|290073|807|season
+room/temper|290880|1268|season
+room/terraces|292148|2169|season
+room/tonight|294317|1392|season
+room/verdict|295709|3391|season
+room/why|299100|3470|60 days
+say/ahead|302570|1370|2 seasons
+say/behind|303940|1641|2 seasons
+say/boardq|305581|1397|2 seasons
+say/cold|306978|1520|2 seasons
+say/contract|308498|1368|2 seasons
+say/defence|309866|1482|2 seasons
+say/derby|311348|2663|2 seasons
+say/drew|314011|2542|2 seasons
+say/drought|316553|1514|2 seasons
+say/exclub|318067|1443|2 seasons
+say/fanshigh|319510|1380|2 seasons
+say/fanslow|320890|1394|2 seasons
+say/fixtures|322284|1386|2 seasons
+say/ground|323670|1572|2 seasons
+say/home|325242|1500|2 seasons
+say/injuries|326742|1464|2 seasons
+say/losing|328206|1521|2 seasons
+say/lost|329727|2752|2 seasons
+say/money|332479|1448|2 seasons
+say/newboy|333927|1389|2 seasons
+say/newseason|335316|1495|2 seasons
+say/nextm|336811|2656|2 seasons
+say/none|339467|1444|2 seasons
+say/oldboy|340911|1489|2 seasons
+say/oldboyhurt|342400|1394|2 seasons
+say/quote|343794|1419|2 seasons
+say/race|345213|1448|2 seasons
+say/scorer|346661|1442|2 seasons
+say/star|348103|1474|2 seasons
+say/table|349577|1896|2 seasons
+say/target|351473|1351|2 seasons
+say/unbeaten|352824|1556|2 seasons
+say/unhappy|354380|1472|2 seasons
+say/unveil|355852|1505|2 seasons
+say/veteran|357357|1392|2 seasons
+say/window|358749|1501|2 seasons
+say/winless|360250|1567|2 seasons
+say/winning|361817|1540|2 seasons
+say/won|363357|2531|2 seasons
+say/youth|365888|1561|2 seasons
+staff/ignored|367449|806|season
+staff/ignorednext|368255|763|season
+staff/late|369018|778|60 days
+staff/reminder|369796|631|60 days
+staff/stood|370427|1664|60 days
+staff/week|372091|1024|60 days
+staff/worth|373115|966|60 days
+train/fine|374081|668|season
+train/nostep|374749|957|season
+train/open|375706|757|season
+train/room|376463|1313|season
+train/step|377776|945|season
+train/tired|378721|1200|season
+train/unhurt|379921|628|season

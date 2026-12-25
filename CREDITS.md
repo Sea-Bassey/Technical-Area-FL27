@@ -28,6 +28,7 @@ Technical Area is under the PolyForm Noncommercial License 1.0.0 (see `LICENSE`)
 | World map: club grounds (`geo/clubs.txt`) | Wikidata, https://www.wikidata.org (club, home venue, coordinates) | CC0 |
 | World map: towns (`geo/towns.txt`) | GeoNames cities15000, https://www.geonames.org | CC BY 4.0 |
 | World map idea and the three data sets as prepared | CalcioM 1.3 (`assets/geo`, `tools/geo_bauen.py`), Fabian Zettl, https://github.com/FabianZettl/pesm | MIT. `tools/geo/build_geo.py` turns its files into the ones TA reads; the drawing in `ta.cpp` is written anew. |
+| Letters: Sofia Sans and Sofia Sans Extra Condensed (`src/ta_fonts.h`) | The Sofia Sans Project Authors, https://github.com/lettersoup/Sofia-Sans | SIL Open Font License 1.1. Cut to the weights and letters TA draws by `tools/make_fonts.py`. |
 | zig (build toolchain) | https://ziglang.org | MIT |
 
 Player names, club names and crests belong to their owners and are read from the user's own game at runtime.

@@ -11,7 +11,12 @@ About five minutes. Technical Area never writes your save files or the game's ow
    somewhere safe before your first session.
 2. You need **SP Football Life 2027**, game version 27.1.2, started through **Sider** (it comes with the game). `sider.ini` must
    have `lua.enabled = 1`, `luajit.ext.enabled = 1` and `livecpk.enabled = 1`, which is how it comes.
+   The GigaPack is optional. Without it, nobody can be promoted from the Under 21s yet.
 3. About 200 MB of free space.
+
+**SP Football Life 2026 or PES 2021?** The installer takes them too, but nobody has tested them yet, so back up your saves first and
+tell us what you see. Technical Area checks the game's own code before it changes anything: where the code differs it shows your
+career and leaves transfers, budgets and the game's screens alone.
 
 ## Install
 
@@ -43,6 +48,7 @@ To look first without changing anything, open a command window in the folder and
 | `fl27_ai_transfers.lua` | CPU clubs buy, sell and loan; Technical Area makes its deals and reads the leagues through it |
 | `fl27_budget.lua` | board budgets and the wage ceiling |
 | `fl27_write_guard.lua` | stops a game crash that modules writing to memory can trigger |
+| `fl27_game.lua` | tells the other modules which game is running and where its career data is |
 | `fl27_ml_home.lua` | a "Technical Area" item on the Master League home screen |
 | `ML_FastForward.lua` | Continue and sim to a date (the game runs its own days) |
 
@@ -56,6 +62,7 @@ Copy the contents of `release\<version>\` into `SiderAddons`, then add these lin
 other `lua.module` lines, and set `jit.enabled = 0`:
 
     lua.module = "fl27_write_guard.lua"
+    lua.module = "fl27_game.lua"
     lua.module = "fl27_ai_transfers.lua"
     lua.module = "fl27_budget.lua"
     lua.module = "technical_area.lua"
@@ -65,8 +72,9 @@ other `lua.module` lines, and set `jit.enabled = 0`:
 ## Check that it works
 
 - The first screen is the Office, with your club, the next match and the league table.
+- Settings, Inbox, saving and help, says "Everything Technical Area needs is in its place" under Install check.
 - You can start it in a new career or in one you have played for years. In an old career the history begins the day you install it.
-- The first days have a short walk-through. Settings, Inbox, saving and help, plays it again.
+- The first time a career is open, a short walk-through sets up the text size, the colours and the Office, and goes round the pages if you like. After an update a card says what is new. Settings, Inbox, saving and help, plays either again.
 
 ## Update
 
@@ -96,7 +104,8 @@ under Settings, Controls and screens to see its button names.
 
 | What you see | What to do |
 |---|---|
-| Alt+T does nothing | Start the game through Sider, and load a Master League career first. Then look in `SiderAddons\sider.log` for lines that start with `[technical_area.lua]`: the first names the version, and one with "needs" or "not found" says what is missing |
+| Alt+T does nothing | Start the game through Sider, and load a Master League career first. Then open `SiderAddons\modules\technical_area\install_check.txt`: it says what is missing and what to do. No such file means Sider did not load Technical Area: run `install.bat` again |
+| Something is empty or a module is not running | Settings, Inbox, saving and help, **Install check** names what is missing or in the wrong place and what to do. **Copy the install check** gives a text to paste into a comment; it holds no name or folder of yours |
 | The installer says the game is running | Close the game. If it is closed, end `FL_2027.exe` in Task Manager |
 | The installer does not find the game | Choose the main folder of the game, the one that holds `SiderAddons` |
 | "The release files are not beside this installer" | The zip was not unzipped, or only partly. Unzip all of it and run `install.bat` from the new folder |
