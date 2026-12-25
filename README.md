@@ -22,8 +22,7 @@ That is the idea: Master League between the matches, without leaving the game or
 
 - **An inbox that acts.** Match reports, injuries, contracts, agents, scouts, the board and the press write to you. The buttons on a letter do what it asks.
 - **Real talks.** Fee, instalments, part exchange, loans, wages, years, role, bonuses and release clauses, with clubs and agents who counter, lose patience and say no. Deadline day runs hour by hour.
-- **People who remember.** Moods, personalities, promises and team talks that change form in the game. Reporters recall what you said, and players who left come back to face you.
-- **An Office your way.** Six layouts, from the next match to a newspaper front page, nine colour themes, and text you can read from the sofa.
+- **People who remember.** Moods, personalities, promises and team talks that change form in the game.
 - **A board that judges you** on the targets you agreed, with money modelled on real clubs of your size.
 - **Staff worth hiring.** An assistant who takes jobs off your hands, scouts you send around a map, coaches, a physio and a doctor.
 - **A world that goes on.** Every league and cup, how the season could end, awards, transfer news and records.
@@ -52,8 +51,7 @@ This was written in December 2026 from what each project says about itself, and 
 
 `uninstall.bat` takes it out again. Every step, updates and the usual problems: [INSTALL.md](INSTALL.md).
 
-You need SP Football Life 2027, game version 27.1.2, started through Sider, with or without the GigaPack. The installer also takes
-SP Football Life 2026 and PES 2021, but nobody has tested those yet and they may not work. Everything else is in the download. Take the zip from
+You need SP Football Life 2027, game version 27.1.2, started through Sider. Everything else is in the download. Take the zip from
 Releases, not the green Code button: only the zip has the pictures and the modules Technical Area works with. The app is in English.
 
 ## Help test it
