@@ -4,12 +4,12 @@
 opens up over the game: the inbox, the board, the dressing room, transfer talks, scouts, money and the rest of the football
 world. Close it and you are back in Master League, with your decisions already in the game.
 
-Status: **0.9 beta**, a public test. Back up your saves before you try it.
+Status: **1.0**. Back up your saves before you try it.
 
 ![Office](docs/images/office.jpg)
 
 **[Download](https://github.com/Sea-Bassey/Technical-Area-FL27/releases)** · [Install](INSTALL.md) ·
-[Every page, with pictures](FEATURES.md) · [What comes next](ROADMAP.md) · [Credits](CREDITS.md)
+[Every page, with pictures](FEATURES.md) · [How the systems work](docs/systems/README.md) · [What comes next](ROADMAP.md) · [Credits](CREDITS.md)
 
 ## A week in the job
 
@@ -21,10 +21,15 @@ Continue, the days run in the game itself, and you play your match.
 That is the idea: Master League between the matches, without leaving the game or putting the controller down.
 
 - **An inbox that acts.** Match reports, injuries, contracts, agents, scouts, the board and the press write to you. The buttons on a letter do what it asks.
-- **Real talks.** Fee, instalments, part exchange, loans, wages, years, role, bonuses and release clauses, with clubs and agents who counter, lose patience and say no. Deadline day runs hour by hour.
-- **People who remember.** Moods, personalities, promises and team talks that change form in the game.
+- **Real talks.** Fee, instalments, part exchange, loans, wages, years, role, bonuses and release clauses, with clubs and agents who counter, lose patience and say no, and rivals who bid for the same man. Deadline day runs hour by hour.
+- **People who remember.** Moods, personalities, promises and team talks that change form in the game. Reporters recall what you said, players who left come back to face you, and a manager you keep meeting becomes a rival.
+- **No two seasons alike.** Each has its own conditions. Now and then something big happens, from an embargo to a broken roof, and the papers follow it to the end. Clubs get rich or have to save, and the league votes on new rules.
+- **Players with a name.** One to five stars of reputation that grow and fade, and a card that shows what moved them.
+- **A team that knows each other.** Players who start side by side become a pair, new signings begin as strangers, and Squad, Chemistry shows who is who.
+- **An academy.** Youths with their own characters, a director, mentors, loans and trial days, and coaches who can be wrong about them.
+- **An Office your way.** Six layouts, from the next match to a newspaper front page, twelve colour themes, and text you can read from the sofa.
 - **A board that judges you** on the targets you agreed, with money modelled on real clubs of your size.
-- **Staff worth hiring.** An assistant who takes jobs off your hands, scouts you send around a map, coaches, a physio and a doctor.
+- **Staff worth hiring.** An assistant who takes jobs off your hands, scouts you send around a map, coaches, a physio and a doctor, each with a page of their own and a job you can give them.
 - **A world that goes on.** Every league and cup, how the season could end, awards, transfer news and records.
 - **A career.** Job offers, club changes, sackings, challenges with a catch, and a review of every season you finish.
 
@@ -51,7 +56,8 @@ This was written in December 2026 from what each project says about itself, and 
 
 `uninstall.bat` takes it out again. Every step, updates and the usual problems: [INSTALL.md](INSTALL.md).
 
-You need SP Football Life 2027, game version 27.1.2, started through Sider. Everything else is in the download. Take the zip from
+You need SP Football Life 2027, game version 27.1.2, started through Sider, with or without the GigaPack. The installer also takes
+SP Football Life 2026 and PES 2021, but nobody has tested those yet and they may not work. Everything else is in the download. Take the zip from
 Releases, not the green Code button: only the zip has the pictures and the modules Technical Area works with. The app is in English.
 
 ## Help test it
@@ -62,7 +68,7 @@ Play a week of your career and say how it went, also when nothing broke. The
 ## Good to know
 
 - **Your save file is never written.** What you decide goes into the running game, and the game saves it when you save. Technical Area's own records are text files beside the module, kept for each save slot.
-- **It is a beta.** One long career has been played on it, on one PC. Yours is different, and that is why it is out for testing.
+- **It has been tested on few PCs.** Your career is different, so tell us when something looks wrong.
 - **Found a problem?** Settings, Inbox, saving and help, **Report a problem** collects the details and opens the form.
 
 ## Controls

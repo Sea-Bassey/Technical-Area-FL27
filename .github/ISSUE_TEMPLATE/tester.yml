@@ -1,5 +1,5 @@
 name: I want to test
-description: Join the beta and say what you play, so the right things get tested
+description: Say what you play, so the right things get tested
 title: "[Tester] "
 labels: ["tester", "beta"]
 body:

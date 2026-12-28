@@ -22,12 +22,14 @@ Technical Area is under the PolyForm Noncommercial License 1.0.0 (see `LICENSE`)
 | ReShade add-on headers (`vendor/reshade`) | Patrick Mours, https://github.com/crosire/reshade | BSD 3-Clause |
 | Sider | juce and nesa24, https://github.com/juce/sider | used at runtime, not shipped |
 | PES M / CalcioM | Fabian Zettl, https://github.com/FabianZettl/pesm | MIT. The half-time rule table idea and the layout of the game's live match statistics come from it; Its direct-match module (calling the game's routines from a Sider module, flow files) showed the way for the home screen buttons of 0.56; no code of it is used there. |
+| CalcioM 2.2 (`assets/regeln/arbeitserlaubnis.toml`) | Fabian Zettl, https://github.com/FabianZettl/calciom | MIT. The tables of the work permits for England (`TA_PERMIT`) are his, taken from the FA's rules for 2026/27; the code is written anew. The ideas for the rest plan, next season's squad, notes on the shortlist and talks with a wish come from the same version. |
 | PESM Coaching Zone | Fabian Zettl, https://github.com/FabianZettl/pesm-coaching-zone | MIT. What the fields of the game's match statistics mean (`src/match_stats.h`; written anew). |
 | Touchline (`MLManagerSacking.lua` 0.1.0) | ahmadsk-cell, https://github.com/ahmadsk-cell/Touchline | PolyForm Noncommercial 1.0.0, https://polyformproject.org/licenses/noncommercial/1.0.0. The code cave, the two hook sites and the guards that call the game's own manager dismissal (the `TA_SACK` block in `technical_area.lua`) are taken from it. Technical Area as a whole is under the same licence. |
 | World map: country outlines (`modules/technical_area/geo/countries.txt`) | Natural Earth 1:50m Admin 0, https://www.naturalearthdata.com | public domain |
 | World map: club grounds (`geo/clubs.txt`) | Wikidata, https://www.wikidata.org (club, home venue, coordinates) | CC0 |
 | World map: towns (`geo/towns.txt`) | GeoNames cities15000, https://www.geonames.org | CC BY 4.0 |
 | World map idea and the three data sets as prepared | CalcioM 1.3 (`assets/geo`, `tools/geo_bauen.py`), Fabian Zettl, https://github.com/FabianZettl/pesm | MIT. `tools/geo/build_geo.py` turns its files into the ones TA reads; the drawing in `ta.cpp` is written anew. |
+| Letters: Sofia Sans and Sofia Sans Extra Condensed (`src/ta_fonts.h`) | The Sofia Sans Project Authors, https://github.com/lettersoup/Sofia-Sans | SIL Open Font License 1.1. Cut to the weights and letters TA draws by `tools/make_fonts.py`. |
 | zig (build toolchain) | https://ziglang.org | MIT |
 
 Player names, club names and crests belong to their owners and are read from the user's own game at runtime.

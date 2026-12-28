@@ -1,5 +1,1111 @@
 # Changelog
 
+## 1.0.0 (2026-12-28)
+
+The first big update after the beta. What was not tried in the game is named in the release notes.
+
+### Names that belong to one career, and the day at TV size
+Regens 1.56, transfers v167.
+
+- **Continue** brings you back to the page you left, not to the Office.
+- **Transfer talks**: when a club accepted the fee while his page was open, the clauses of the player looked at before stood in the new man's terms, and went out with the offer. After another career or an older save was loaded without closing the game, a deal or a sponsor's offer with the same number could show and send the figures of the one before.
+- **Taking Technical Area out** leaves your settings files in place, also those of the transfers, budget, regens and ML Home modules. It deleted them and said it kept them. `-Purge` still takes everything.
+- **Standard FL27, saves from about February on**: after loading one the matches were not known, so there was no Continue and no next match. Needs the AI transfers module v167, which is in the download.
+- **A reminder on the shortlist for a day you picked**: Continue stops on that day. A run past it says which day it was.
+- **After a dismissal**: Simulate lets it happen at the next match. It played on for match after match, and only the game's own To Next Match ended the job.
+- **A national team beside your club**: on a day it plays, Continue goes to its match and leaves the game's match screen free. When you come back without playing, the Office offers that match and Simulate. The app lay over the match screen and Continue led nowhere.
+- **Between clubs** the old club writes no more letters, its talks and tasks leave To do and stop no run, and Game plan is not offered. Continue is always there: with nothing on the calendar it moves a week on, and when the game asks for a new club it stops and says so (needs ML_FastForward 2.11, in the download). The Office no longer offers the old club's next match.
+- **The note on a shortlisted player**: with the controller, left from + goes to -. It went to Not now.
+- **Inbox**: the letter about the pre-season tour could come again every second in the new year, until it had pushed every other letter out. It comes in its own summer only. Earlier versions have this fault too.
+- **More and bigger clubs come for good players**: offers, bidding wars, rivals for a target and loan offers came only from our own league and the first six countries of the alphabet. For a man rated 78 or more they now come from our league and the strong leagues of the world, for others from every league. A club still has to be of the right size for him.
+- **A job offer made by the game itself** brings a letter, once a season for each club. When Continue stops at the game's question about it, or about a national team, the message says so.
+- **New players' names**: two careers with the same club shared them, so the second one's new players kept the names of the men who had retired. Each career has its own from its first day, also a new one begun after an update in the middle of another. They keep their names and abilities when you change clubs.
+- **New players keep what they have grown.** After every load they went back to the abilities, value and skills of their first day. Earlier versions have this fault too.
+- **To do counts the men hurt in today's match** at once. It kept to the injured of the morning until the next day or a restart.
+- **The hint of Continue** no longer lies over To do or the button itself while the controller's cursor stands there: it is in the line at the foot. Other hints stand under their button, or over it near the foot of the page, and never on it.
+- **White league badges** (the Eredivisie) can be seen on the light themes: they stand on a dark plate there.
+- **Office "Original"**: after another career is loaded the cursor stands on a button at once. **News page** and the last round in League centre: the dates are in words.
+- **A learned playing style stays**: a youth promoted from the Under 21s, and any new player who learned a style in training, had the one of his first day again after a load. The search also finds a promoted youth on the same day.
+- **A career from an earlier version** keeps the names of its new players: they are taken over from the club's old list, also where that list holds several careers.
+- **New players' cards** no longer show the photo and last season's rating of the retired man whose number they have. Until now every new player and every promoted Under 21 did.
+- **One career at two clubs**: a save from the first club and one from the second each keep the new players' names of their own club's old list.
+- **Two saves of one career, loaded one after the other** without closing the game: the second no longer gets the first one's new players' names.
+- **Rest plan**: your own eleven comes back the day after the match also when a starter was hurt. The game had put another man in, and that counted as a change by hand. A man hurt in training no longer stays in the team sheet of the plan. Needs AI transfers v165.
+- **Rest plan**: a man who is to rest himself no longer comes in for another who rests.
+- **The card of a free agent nobody has watched** no longer gives his rating away: it says "Not seen yet", as for other clubs' players.
+- **Presets 2 and 3**: "Put mine back" leaves nothing of the assistant's plan behind; the value beside one advanced instruction had stayed.
+- **Talks** that end because he has joined a third club name that club.
+- **Under 21 promotion** no longer waits for the first July in a new career. In a save from before a promotion the youth is in the Under 21s only.
+- **The day of the career at TV size** stands at the top again, in place of the time of day when there is no room for both. The full date and the time are in its tip.
+- **To do**, "talk waiting for our answer", opens the talk that waits, not the one looked at last.
+
+### For people on the standard game
+
+- **Under 21 promotion** works from the download: the regens module comes with it. It also gives the 16-year-olds who take retired players' places a new name, nationality and abilities. Where Mod Studio's own regens are on, the installer leaves ours out and says so.
+- **Pre-season tours**: Settings says when the friendlies module only looks at this version of the game.
+
+### Plans that are put back whole, and the first day
+
+- **Opponents by strength, tactical fashions**: the other club gets all three presets of its Game Plan back. Only the first was kept, and it was put into all three.
+- **Rest plan**: a man who joins the attack still does when he is back in the side. Two men who change places by hand stay where they are, and a change made by hand is no longer undone on the day of the match.
+- **Club records, Career**: the match on the day Technical Area is first opened counts. After a move to another club, its last match before we came no longer does.
+- **Release clauses** (AI transfers v164): a clause far under a man's value today is renewed by most clubs in the next transfer window.
+
+### Smaller things left from the test rounds
+
+- **Money**: a half thousand is rounded the same way everywhere. A counter of 14,500 was "14K" in the history of a talk and "15,000" on its page.
+- **Saves**: a save without records of its own no longer takes transfer records of a day after it, left from days that were played and then taken back.
+- **Deadline day, controller, card by card**: down from the last talk stays there. It went sideways to "Wait an hour". The same holds for every card with columns beside each other.
+
+### Skills, rival bids, opponents that prepare, two plans, new faces
+
+- **Training**: a player can learn one of the game's own skills. He needs the ability for it, and the technical coach teaches as many men at a time as he has stars, and one more.
+- **Transfers**: another club can bid for the man you are talking about on any day of the window. The price goes up, and it really signs him if you do not agree a fee in time.
+- **Opponents**: three days before a match the other club looks at both elevens and changes its plan for you. The day after, it plays its own way again. Settings, Difficulty switches it off.
+- **Matchday**: the assistant says what he would change if we go behind and if we are ahead late. A button puts both plans into presets 2 and 3, and another brings yours back.
+- **New players**: "New face" on the card of a player the game made up, from faces the game draws itself. You see it from the next start.
+
+### Five additions for squad and transfers
+
+- **Squad, Next season**: who leaves, who comes and what is open, position by position.
+- **Squad, Rest plan**: the next five matches, how fresh every man should be for each, and who rests. The team sheet is changed the day before, and our own eleven is back the day after.
+- **Shortlist**: a note of our own on a player, with a reminder on a day, for his contract or for the window. A scouting brief can be kept and sent again.
+- **Transfer talks**: with a counter, the player names one wish and what he gives up for it, and the club another way to be paid. What stands there is what is signed. After a no they come back once, a little cheaper.
+- **Transfer talks**: the contract sheet showed Regular starter, Hot prospect and Back-up as Rotation.
+- **Work permits in England**: the FA's points on the card, in the scouting and in the talks, and on the game's own transfer screens. Settings, Difficulty; off until it is turned on.
+
+### Player chemistry
+
+- **Squad, Chemistry** (new view): the eleven of our Game Plan on the pitch, with a line between every two neighbours: strangers, getting used to each other, know each other, in tune. A figure for the side, the back, the midfield and the front.
+- Two men learn each other by playing side by side: about halfway after six matches. A shared country or language, age and character count as well. It fades when they no longer play together, and a new signing begins as a stranger.
+- **What we can do**: extra work together after training for two pairs at a time, and a talk with two who don't get on. The page says who else could play there and how well he would know the others.
+- **What it changes**: after a match, a man among team-mates he knows gains a step of form a little more often, and a man among strangers loses one. Settings, Inbox and events, "Chemistry shows in form" turns that off.
+- **Match preview**: the assistant says when two men start side by side who hardly know each other.
+- **Letters**: when two neighbours have become a pair (six weeks apart at least), and when two men had words at training (as often as "How much happens" allows).
+- **Player card**: who he plays well with, or for a man elsewhere, who here shares his country or language.
+- **Dressing room**: the squad web says the same about two men as the Chemistry page.
+- docs/systems/chemistry.md has all the numbers.
+
+### Tactics write from the start
+
+- **Tactics**: "Tactics dry run" is off unless it is switched on. It was on in every new install, so a swap or "Assistant's pick" changed nothing in the match. The public beta saved it as on for everyone; that saved value no longer counts.
+- **Tactics**: the hint on "Assistant's pick" says that it is for the next match only.
+- **Tactics**: "Undo: my team back" shows only when the assistant's pick was really written.
+
+### The cursor in the Deal center, and smaller things from the second season
+
+- **Deal center, controller**: when his terms are accepted, the contract opens on "Sign him". The cursor was left on "Walk away", which stands where "Accept their figure" stood. Down onto the answers is always the first of them.
+- **Transfers**: "Salary budget after" counts the wages of signings that wait for the window.
+- **Transfers**: the asking price on a player's card is never over his release clause.
+- **Transfers**: "Pay his clause" while a loan is being talked about says why it cannot be done. It did nothing.
+- **Saves**: a save without records of its own says so, and from which day they are. It said they matched.
+- **Team of the week**: once a matchday, when everybody has played it. It was picked by the calendar week, twice in one matchday and once in a week without a match.
+
+### A part exchange, its letters and its sums
+
+- **Transfers**: when the money is not there on the day we sign, the contract stays ready to sign and the letter says who is still ours. It sent us to the game's own screen, where the money was missing too.
+- **Transfers**: "Salary budget after" counts the wage of our man who goes the other way, and the "Signed" letter names him.
+- **Transfers**: a club never asks more than the man's release clause.
+- **Transfers**: the contract page takes off what is promised to signings that wait for the window.
+- **Squad**: matches, goals and average of the season are this season's, for every man (AI transfers v160). Last season's stayed on some men and others showed none.
+
+### Part exchanges, two moves on one day, matches missed through injury
+
+- **Part exchange**: our player goes only when the other one can come. With the budget spent on somebody else in the meantime he was moved first, the purchase was refused, and we had neither. The letter now says why a move could not be done, and the one that closes the file no longer says that nothing was paid when a player of ours has gone.
+- **Two moves on the same day**, such as two that waited for the window: the second waits for the first and then goes through. It was refused and left to be done by hand.
+- **Moods**: matches a player missed through injury no longer count as matches he was left out of. It counts from the first day with this version.
+
+### One move after the other
+
+- **Transfers**: a loan stood as "going through" for ever, and every later deal was refused. A move of ours and a move between other clubs waited for each other. Ours now waits its turn and is made.
+- **Transfers**: a deal agreed while another is going through waits for it and is made after it. One that was cut off by a load or a restart is asked for again.
+- **Tactics**: the positions on the pitch can be read in the light themes.
+- **Office**: "Leading the way" is empty until our first match of the season; it showed an average rating of the season before.
+
+### A larger window
+- Technical Area takes 99% of the screen each way, instead of 98%.
+- Finances, Budgets and the plan: at TV size the Fair Play result stood on its side at the edge of its card, and the new wage room was broken over two lines.
+
+### A summer played in the game
+
+- **Finances**: the transfer budget, the wage bill and the room left are right on the day of a signing or a sale. A sale in July is booked as a sale; it passed for the board's grant.
+- **Finances**: "Month by month" holds the months of this season only.
+- **Board**: July's money was missing when another career with the same club had been played, or when the summer was played again from an older save.
+- **Speed**: from the end of June to a club's first match its squad was read again at every question. It is read once a day.
+- **Saves**: with a save that has no copy, a deal dated later than the save stands only when the game has it too.
+- **Letters**: "accept" from a club we buy from speaks to the buyer, and "Signed" for a loan names the loan.
+- **Transfer talks**: a man who was sold or lent reads "He has gone", without the panel on where he stands with us.
+- **Transfer news**: "The window in figures" and the cards count one window, the newest.
+- **Players' stories**: in August a man's matches of last season no longer count twice (a hundredth match came too early).
+- **Club records**: the best scorer includes the season being played.
+- **Calendar**: a day picked in another career is forgotten.
+
+### The last faults of the test round
+
+- **Match day**: today's match no longer stands as already played after a save without a copy is loaded. The first attempt looked before the game's calendar had been read.
+- **Contracts and moves**: with such a save, a deal closed on the day of the save itself stands only when the game has it too.
+- **Career**: the top scorer of a past season is the one Past seasons shows. A squad kept from another way the career went no longer counts for the season being played.
+- **Finances**: the wage bill and the wage budget left are right on the day a contract is signed.
+- **Free agents**: during a transfer embargo the page says that nobody can sign.
+
+### A save loaded without a copy
+
+- **Saves**: a contract the assistant signed right after a load got into Technical Area's copy of that save, though the game's save did not have it. Whatever is signed or registered by itself now waits until the copy is made.
+- **Match day**: with a save that had no copy, today's match no longer stands as already played ("Last meeting" named it before kick-off).
+- **Sponsors**: the Guaranteed package leaves out the bonuses it does not pay.
+
+### The players and the records of a loaded save
+
+- **Simulate**: the game's closing step after our match, with its auto-save, is left to the game. We cut it short: a save loaded afterwards, in the same run of the game, kept the wages, contracts and injuries of the days played, and saving wrote them into it. The auto-save now runs after a simulated match too.
+- **Saves**: records that named a later day than the loaded save passed for an older save at the next day, and a copy from long before was put over them. Such records are no longer taken for the save's own.
+
+### More faults from the game
+
+- **Saves**: what is done by hand right after a load no longer gets into Technical Area's copy of that save. A contract signed there and never saved stood as signed at every later load.
+- **Deals**: one of ours is shown with his age, rating and wage of today, and never as "not scouted yet". A renewed wage is on the Finances page the same day.
+- **Search with the controller**: A on a box that has a name in it opens the keyboard.
+- **Injuries**: a man hurt in training no longer gets a second letter from the physio the next day.
+- **The pandemic**: once some supporters may come back, "What it does" says so.
+
+### Faults from the round over every page
+
+- **Budgets and the plan**: the four shares moved in one career no longer stand on the page of the next one that is loaded.
+- **Career, History**: a season's line that came from another way the same career went is put right from the final table.
+- **One target**: the place agreed on with the board stands on every page. Some showed the one from before the meeting.
+- **World**: leagues with a star count as followed everywhere: goals and assists, rival managers, the players who would like to come, tactical fashions. Only countries from Settings did. The two lists say that they count league matches.
+- **Transfer news**: names are cut at a whole letter, and "Liverpool (England)" gives up its country first.
+- The Office no longer says "12th v The Old Boys", the shortlist knows the value of players who are ours, sponsors list no bonus of 0%, and two texts that were cut are whole.
+
+### What the big scenarios showed in the game
+
+- **Football without a crowd**: once some supporters may come back, the front page says so, and the papers no longer write about empty grounds.
+- **The Ballon d'Or race** starts when a league has played five matches. In August it was led by players who had played one or two.
+- **Tactics, "Shirts"**: the shirts are in the club's own colours. The position's colour stands on the tag above, and circles and squares keep it.
+- **Rival managers**: one whose club plays outside the leagues we follow is shown with his club.
+- **Boardroom**: the faces beside a request fit the word: who is for it and who is against it follow from the same sum as the chance. "Likely" could have four against it.
+- **Budgets and the plan** no longer shows the board's verdict of a career that was loaded before (fl27_budget).
+- **Sponsors** never ask for a place among the last three, and their packages show whole lines.
+- **Assistant, duties**: the training plan is in the count. **Dressing room**: key notes are readable to the end. The wage bill is the same figure on Squad and Finances. An offer that a rule forbids leaves us on the player's card.
+
+### Career after a save of another line
+
+- **Career counted no matches** for a club whose save belongs to another line of the career (Aston Villa and Hull City with one manager). The manager's record turned to the save's club only after the day's work, and lost the day he took over at the other club. It turns first now, and what it said at the other club is kept beside it and comes back with that club's save.
+- The first words of a letter in the inbox list no longer begin with "To: ... Re: ...".
+- **AI transfers v157**: a career loaded after another one in the same run no longer takes the first one's competitions and lists. Pre-season friendlies had vanished that way.
+
+### Faults from the last test round
+
+- **A save at a club that sacked you in another save** opened as a new job: "Welcome to ..., the first day", with that club's records set aside. The save's own club counts now, and the dismissal is taken back.
+- **Letters lost the club's crest and name at the top** and showed a raw line with "@@" instead, in the letter and in the list (since 0.99.330).
+- **"Needs our answer"** stands only on letters that ask for one. A contract already signed no longer offers "Offer a new contract".
+- **Reading the league** shows only what the squads tell before a match is played: no best attack, no title race and nobody above their weight. The date of the next round is written out.
+- **Tactics** draws shirts or squares with the numbers when that is chosen in Settings, "Players on the tactics pitch". Before, it always showed pictures.
+- Letters with an accent in the writer's name have a right address, the theme editor says how its sliders move with a controller, and a save without records no longer leaves an empty copy.
+
+### Your legacy
+
+- **What you are known for adds up over the seasons**, at one club or at several: youngsters who get their chance, trophies, attacking football, a good defence, good business, or staying in one place. Three steps each, and they fade when you stop.
+- **The players who come to you**: those who are drawn by it ask for up to 12% less, and more of them would step down for you. Once a window a real player may ask to come.
+- **The jobs that come to you**: clubs that look for somebody like you ask sooner, and say why.
+- **The money**: clubs pay more for the players of a manager who sells well, and your own ask for less when you are known for staying.
+- **The questions that come to you** in the press room, a letter when a step is reached or lost, and a part of its own on Career. New guide: docs/systems/your-legacy.md.
+
+### Rival managers
+
+- **A manager you keep meeting becomes a rival.** Big wins, big defeats and cup matches count more, and old matches fade. Up to three at a time.
+- **He stays your rival when he changes clubs, and when you do.** A letter tells you where he has gone and when you meet, one when the balance tips, and one when it has faded, each with every meeting.
+- The assistant's preview, the match report and the press room know of him. A match against him moves the supporters twice as much as the board.
+- While you have the better of him, his club asks a tenth more for its players and comes for yours sooner.
+- World lists your rival managers with the record. All of it comes from your own career: nothing is made up about a real manager. New guide: docs/systems/rival-managers.md.
+- Career, The job: "What they call us" said "since /01" as long as nobody had a name for us.
+- Tactical fashions: a club that has gone down to a league you don't follow gets its own plan back too, and a manager who is new at a club starts from his own plan.
+
+### Rules that change
+
+- **The clubs of your league vote for new rules.** A vote comes in February or March, the rule counts from July for three to five seasons, and then it is voted out. Up to two at a time.
+- **Seven rules**: a home-grown quota, a squad limit, a loan limit, a spending rule tied to income, nobody under 18 from abroad, cheaper tickets, and an even split of the television money.
+- A signing that a rule forbids is stopped in Technical Area and on the game's own transfer screens, with the reason. Too many players when a window has closed cost a fine and the board's trust.
+- The other clubs of the league feel it too: they sign fewer players or have less money.
+- World lists the rules, where you stand and until when they count. Letters when a rule is voted for, begins and ends, and questions in the press room.
+- "How often" follows "How much happens"; off means no rules. New guide: docs/systems/rules-that-change.md.
+
+### Tactical fashions
+
+- **How the league plays changes from time to time.** For two to four seasons many clubs press high, sit deep, keep the ball, kick it long, go down the wings or crowd the middle. Then it passes, and each club goes back to its own way.
+- The clubs really change: the styles and sliders of their Game Plans are rewritten in July, in our league and in those we follow. A club known for its own way of playing keeps it, and your own Game Plan is never touched.
+- Your analysts write at the end of August how many clubs do it and what helps against it. The assistant's preview, the press and World ("In fashion") know of it. Players for the positions that everybody wants cost an eighth more.
+- None in the first season of a career, and none with "How much happens" off. New guide: docs/systems/tactical-fashions.md.
+
+### 181 more pictures
+- **Every big scenario has its own front page picture**, and fourteen of them a second or third one that comes with the next story in the papers.
+- **124 more over the letters and in the papers**, in many looks: daylight, snow, black and white, ink, print, neon, from above. All the earlier ones stay.
+- A derby, a cup match, new owners, a farewell evening and a new captain have pictures of their own.
+- The `scenes` folder of the download has grown by 30 MB: it needs the new picture files.
+
+### The big scenarios in the papers
+- **A newspaper for as long as a scenario lasts.** It comes out on the day it begins, has a new front page every two or three weeks (every four to six after four months), and a last one when it is over, which stays for five days. The last six can be read as the story so far.
+- 170 stories about the 42 scenarios and 40 that fit any of them, so three years of one thing never show the same front page twice. The death of somebody has its own few, without jokes.
+
+### A world that shifts
+
+- **Something happens to another club, and it lasts for seasons.** New owners bring money to a club from the middle of its league, one of the biggest has to save, or a club has a golden generation. The transfer module plans those clubs' windows by it, so they really buy, sell and grow.
+- **For your club**: rich owners come for your players sooner and pay about a third more, a club that has to save lets its players go for a quarter less, and buys nobody from you.
+- Told in a letter when it begins, in the news every September and when it ends, by the assistant before you meet the club, and by the press. World lists the clubs that are changing.
+- At Realistic a new one begins in two seasons of five. None with "How much happens" off.
+- New guide: docs/systems/shifting-world.md.
+
+### Big scenarios are in the papers
+
+- **A newspaper for as long as it lasts**: matches without a crowd, a strike or a broken roof is a paper on every Office layout, up to three side by side, with the headline, the day it is and about how long is left. It stands in the media room and on Career, The season, too.
+- **The whole front page** opens on A or a click: the piece, what it means for the club, how much of it is over and the earlier editions. LT and RT turn to the other papers.
+- A death at the club has a black band and a greyed picture.
+- **Season road** at large text keeps the next match readable when a paper is above it.
+
+### Clubs that work together
+
+- **Partnerships between real clubs**: the same owners (Chelsea and Strasbourg, the Red Bull and City groups), an agreement, or clubs that often deal with each other. A club's page and "How this club works" name them.
+- **For your club**: a club with the same owners asks 10% less for a player and lends one more readily. It asks for your young players on loan before others do, for the under 21s too, and now and then bids for one of yours. Its letter says how the two clubs stand to each other.
+
+### Big scenarios that pile up, come back and last
+- **Up to three at once.** Scenarios that can both be true may overlap, and their effects add up. Each one makes the next less likely: at Realistic something begins in about six seasons of ten, two in one season of fifteen, three hardly ever.
+- **Ordinary ones come more often than rare ones.** A virus in the squad or a hot August is common, a pandemic is not.
+- **They can come back** after three to fifteen years, told in other words.
+- **Some last for years**, four at the most: a television contract, a wage limit, debts, weak money. They write once a year.
+- **Four new ones**: the board breaks its promise about transfer money, a payment that never comes, a hole in the accounts, and a promised stand that is not built.
+- The Office and the season page show all that are going on. On the Office they share one strip: the newest with what it does, the others by name in a line under it, so large text keeps its room. For the pages: rows `crisis`, `crisis.2` and `crisis.3`, the newest first, each as `crisis` was.
+- New guide: docs/systems/big-scenarios.md.
+
+### Words
+- "Youths" and "intakes" everywhere the pages and letters said "boys".
+- **Key notes**: now and then a player had the same note two weeks running. No longer within a month.
+
+### Youths and intakes in the written content
+- The academy's players are "youths", "youngsters" or "the intake" in every letter, decision, press answer and event. "Boys" is left only for the first team, ball boys, children in the town and a man's own childhood. Careers under way do not hear a reworded line as a new one.
+
+### Reputation in steps of its own, and fair form
+- **The stars begin at 31, 50, 71 and 85** (were 25, 45, 66 and 82). On the database: 19 world stars, 74 international names, 3,373 well known. The highest fame in a player's record is worth 96 (was 92), so that Ronaldo, Messi and Neymar still begin with five.
+- **Form is held against the others in the side**, and a better man is expected to be marked higher. It was held against 6.8 for everybody, so the best men of a good side gained every month for ever, and squad men lost.
+- The guides in docs/systems follow, and take in the finals and semi-finals of the Ballon d'Or.
+
+### Tactics reach the match
+- **What is set on the Tactics page is the team the game plays.** The game keeps a Game Plan with the manager, not with the club, and Technical Area read and changed the one of the manager who left. A swap, a style or a shape set here is now the one on the game's own Game Plan screen, and a change made there shows here. Opponents whose manager came from another club are shown with their own plan too. Needs AI transfers v149.
+- "Undo: my team back" brings back a team with an injured man in it as well.
+- The bench shows an injury's days as they are now, not as they were in the morning (AI transfers v150).
+- When another add-on makes an injury longer after the physio's letter, he writes again and says by how much.
+
+### Two faults seen in the game
+- **The cursor's frame goes along with LT and RT** on every row of pages, also with the pad set to go card by card. A page opened from the bar starts on the name of the page that is open, not on the first in the row.
+- **Medical, Back in the coming weeks**: the last two week names no longer run into each other.
+
+### Finals and semi-finals in the Ballon d'Or
+- **Reaching a final or a semi-final counts**: two fifths and one fifth of what winning that cup is worth, so 4 and 2 points in the Champions League (winning it: 10). It holds for the Europa League, the
+  Conference League and domestic cups as well, from the day a club gets there. A super cup of one match has no points for the loser.
+- Against the real votes of 2011 to 2026 nothing gets worse: the same 10 winners of 15, and 13 among the first three. In made-up seasons the winner has won the Champions League 44% of the time (54% before); in real life it was 7 of 15.
+- Fixed: a semi-final could be taken for the final while the final was not on the calendar yet, and its winner had the points for the cup.
+
+### The rare big things
+
+- **38 big scenarios** that can come over a club, one at a time and each once in a career: a virus that shuts the gates for months and then lets a few people in, a **transfer
+  embargo** because of one of the club's investors, a death at the club, wages that do not come, a roof that comes down, a broadcaster gone bust, a fire, a flood, a
+  boycott, a breakaway league, a strike, a wage cap, a town gone mad with joy, and more. All of them end.
+- **They do something**, and the letter says what: crowds and the money from the gate, television income, fees and bids, wages, sponsors, tired legs, moods, men who are ill, the academy's intake.
+- **The embargo** holds for buying, loans and free agents, in Technical Area and on the game's own transfer screens, until the date the league lifts it. Selling, renewals and promoting youths stay possible.
+- 14 of them bring a decision, and the press asks about 20. While the gates are shut, letters and answers that speak of the crowd are left out.
+- **"How much happens"** in Settings sets how often: about two in three seasons at Realistic, two a season at Full drama, never at Off. If it is turned off, one that is running ends the next day.
+- Whoever dies in them is invented: a youth from the academy, a supporter, a former captain. Never a real person.
+
+### A crisis is on the page
+- **Office**: while something goes on in the whole football world (matches without a crowd, a strike), a strip across the top of every layout says what it is, what it does and how long it should last. It is on Career, The season too.
+- The crowd at home: a match before empty stands is a thin line, not a gap.
+
+### A coach does not wait beside an injured player
+- A coach's weeks of training with one player end when he is out for seven days or more. The coach says what it was worth, the player keeps it, and the coach is free again. Before, the four weeks ran on without him and ended with "3% of a step".
+
+### The staff at work, and the boardroom
+
+- **Staff, Hiring** is a new tab, and the only place where anybody is hired: every post on the left with who holds it, a green mark where somebody better is looking for a club, and on the right what the stars are worth and who is available.
+- **Every member of the staff has a page**: what the post does, what each star is worth in figures, the players it shows in, a job to give, and a diary of what has been done. The row of faces at the top goes from one to the next.
+- **The staff can be put to work**, one job each: 26 of them, from one-to-one work with a player, a recovery plan or injury prevention to a second opinion on a long injury, new routines for set pieces and a film of the next opponent. It goes on beside the training and ends with a letter or a line.
+- **Three new posts**: set-piece coach, performance analyst and sports psychologist. They start as caretakers with one star.
+- **The assistant** can take five more jobs (workloads, the unhappy player, the coaches' time, the rumour desk, low offers), and runs errands: a word with a player, a report on the squad, a drill of the game plan, four weeks with a young player, an evening out, an interview, the rules. The board now looks at it from five jobs of ten.
+- **A scout's page** shows how far the reports can be trusted, on a scale.
+- **The boardroom has four pages.** Overview: the mood, every objective in full with where we stand, and what each director thinks. Requests: who is for it, who is against it, and how likely a yes is, with two new ones (a course for a coach, a day for the supporters). The directors: what each looks at and wants, and a word with them. Minutes: what we asked and the answer, what moved their mood, and their letters.
+
+### Reputation, one to five stars
+- **Every player has a reputation**: Little known, Known in his league, Well known, International name, World star. It begins with his name in real life (the star rating in the game's own player record) and follows his rating more with every season. Of 46,149 players with a rating 19 begin as world stars, 74 as international names.
+- **It grows and it fades.** Team of the season +3, world team of the season +6, golden boot +6, Ballon d'Or +12, +7 and +5 for the first three, +3 up to tenth and +1.5 for the other nominees, a trophy with us +3 (Champions League +5), good or poor form with us up to +1.5 or -1 a month, hardly any matches -0.3 a month. Each point is worth half after two years, and an old great's name outlives his legs for some seasons.
+- **What it does**: a big name costs up to 25% more than his rating says, for us and for clubs that want ours, and an unknown one up to 12% less; a world star asks for 12% more wage, a little known man 4% less; famous men see sooner that joining us would be a step down, take the bench worse and carry more weight in the dressing room; shirts, the commercial side and sponsors bring in up to 6% more; the supporters gain or lose 3 or 6 when an international name or a world star comes or is sold.
+- **Where**: stars on the squad's picture cards and in the last column of its extended table, and on the player card, with an arrow when it moves; a Reputation card under Season with what moved it; a row in Compare, also for a man we have not scouted. One letter a month at most when somebody gained or lost a star (three a season in the rig).
+- With the season's own conditions (the kind of year it is) both count: the fee of a man whose name is far bigger than his rating can be 40% dearer in a dear year, and never more than 25% for the name alone.
+- **How it works, with simulated careers**: docs/systems/reputation.md. The same folder explains the Ballon d'Or, the season's conditions, the academy and the clubs' policies.
+
+### The Ballon d'Or as in real life
+
+- The sum was held against the real votes of 2011 to 2026 and the numbers set by them: they name the real winner in 10 of 15, as the old numbers did, and have him among the first three in 13 (12 before). In four of the other five a World Cup,
+  a Euro or a Copa America decided, which TA cannot see. Winning the Champions League now weighs most (10 points), then what a man did: rating, goals and assists.
+- **Goals and assists in the Europa League and the Conference League count**, less than those in the Champions League. All of the best scorers in Europe are read, not only the first forty.
+- **His reputation counts a little**: up to two points. What the award itself did for his name is left out, so one win does not bring the next.
+- The jury has more of a say: up to six points either way for the season, one for the month.
+- World, Awards: point at a man's points to see his goals and assists in Europe.
+
+### Feedback on the look
+- **Card titles** stand on a strip of their own, in a colour of their own, on every page and on the player card. Headings inside a card have a fourth colour. Cards stand off the background a little more.
+- **Three new themes** (Northern lights, Terrace, Training ground) and **your own**: Settings, Look. Pick five colours, or start from any theme; what would be hard to read is moved until it is not.
+- Technical Area takes 98% of the screen each way.
+- **The season** (Career, Past seasons, and the end of season review) is told in chapters with a row of them at the top, one open at a time: the season, the squad, best elevens, board and money, beyond our club, and the summer. The squad's chapter has the whole squad's figures, the last one the managers of the month and the other leagues in cards of their own. The first says what kind of year it is, where the season has conditions of its own. Right stick left and right turns the chapter, LT / RT in the review.
+- **Squad and Under 21s**: a head above the table with the age, the best eleven, injuries, contracts and a bar by line. The portraits are new: rating, position, number, form, goals and mood, with the whole squad on one page.
+- **Matchday**: the opponent stands as their own Game Plan has them, man by man, two holding midfielders side by side and full backs level with the centre backs where that is their shape. The same on a club's page.
+- **Transfer round-up**: from and to on one line with an arrow, "Transfer fee" and "Valuation" by name, gold, silver and bronze for the first three.
+- Prizes carry the league's name: "Premier League Team of the Season", "Premier League Manager of the Month".
+- **The news ticker** runs along the foot of every Office layout. It was only on the Original one. Settings, The Office turns it off.
+- Controller: the right stick scrolls only the card you are on. LT / RT walk the leagues in League centre, in the tables and under World, Awards.
+
+### Small things from the older saves test
+- **Loading an older save with no copy of its own** finds the transfer module's files that were kept on the very day of that save.
+- The line about a save without a copy is shorter.
+- **A save whose records were a few days behind** gives the same letters and the same mood in the boardroom each time it is loaded. The days between were worked out anew at every load.
+- "Saved ... ago" speaks of the save that was loaded, not of the newest one of the career.
+- The Club page no longer shows an owner's three-year plan before there is one.
+- **Tactics with an injured man in the eleven**: every swap was refused. He may stay where he is, or make way for a fit man. Needs AI transfers v148.
+- AI transfers v148 also takes out next season's youth, training, ratings and review records when an older save is loaded.
+
+### Key notes and more variety
+
+- **Squad key notes**: 911 lines instead of 264. Three of six men now have a note about themselves: their position, age, goals and matches, contract, character,
+  the armband, being new, the next opponent, the time of the year. No line stands twice in one list, and none comes back to the same man within a month.
+- **What kind of year it is**: every season has two conditions of its own, one of the world outside and one inside the club, out of 25: a dear market, modest wages, full
+  stands, a short-tempered dressing room, a nervous board, a good crop at the academy, heavy legs. They move the numbers a little (fees, wages, sponsors, crowds, moods, scouting
+  trips, the academy's intake, recovery, how much happens). The letter that opens the season's story says which, and the press asks about them. None comes back for twelve
+  seasons. A career under way gets them from its next July. "How much happens" sets how strong they are; Off means none.
+- **The week's round-up and the match preview**: top scorer, most assists, best rating, and how the opponent played last time each have 16 to 26 wordings; they were the same sentence every week.
+
+### The transfer module's files go with the save
+Seen in play: a save of 11 April was loaded after the career had gone on into the summer, and no club bought or sold until "Start it from this save" was pressed.
+- **Loading an older save** puts the transfer module's files of that day back (plans, moves, loans, market values), as it does Technical Area's own records, and loading the later save brings the later ones back. Nothing needs to be pressed. For a save made before this update the module takes out what is dated after it. Needs AI transfers v145.
+- A file that several save points share is stored once, so they take little space.
+
+### The boardroom's request cards
+- **Finances, The boardroom**: the request cards are as tall as what is in them, so "Ask the board" is always in sight. With larger text it could sit below the edge of the card with nothing to show it was there.
+- The word beside the board's mood is whole with larger text too.
+
+### What the first test of updates 2 and 3 in the game showed (0.99.326)
+- Academy, Verdicts: "5 and 0 youths are waiting for theirs" says how many wait.
+- **Finances**: money from new owners stood under "Cash injections" and a second time as "Signing fees", so the season showed a loss it did not have. It stands once.
+- The messages at the bottom of the screen show amounts and dates as the letters do, no longer the code for them.
+- The farewell evening is answered by the end of May, as its letter says.
+- Controller: the ring round an answer can be seen on the cream letters; after a youth is promoted the cursor stays on the page.
+- Under 21s: a youth out on loan is marked in the group. A club's offer for a youth ends when he is promoted.
+- An earlier save takes the All-Star Tour of a later one back as well, with the result of our match. That result stayed in memory: the tour's letters did not come, and the match played again was not written down.
+- The end of a transfer window is one letter, also when the days ran past it, and it names the men signed and sold on the game's own screens under In and Out. The morning letter of deadline day about our talks has a title of its own.
+- "A challenge for us" no longer stands under "Needs our answer" once we have said yes or no.
+- Large text: a player's talk shows his whole letter, with the answers after it. All messages fit, and the date on a promoted youth's card has its own line.
+- Where the game cannot make a youngster into a real player, the Under 21s page, his card and the scout's letter say why in plain words.
+- The assistant no longer finishes a course on the first day of a career.
+- An older save loaded right after the update, with an academy the version before had written, no longer stops Technical Area.
+- The report of a match we played: the goals stand in the quarter of the match in which they fell, with the man who scored them. Before, the minutes were drawn and the scorers mixed.
+- Our side has the accent colour in every picture of a match, at home and away.
+- **The players' grades and places of a match we played** are shown; they were turned down because a rested man has more than 100 stamina and one who comes on at the end has no grade. The warm patches are the time the players spent there. Where the game kept nothing, the page and the pitches are left out. Under the shots it says so when the Advanced Stats Server did not mark the goals.
+- A youth sold or promoted leaves the loan offers with him; he stayed there without a name. "On loan" is no longer cut off beside a long name.
+- The Office card with our eleven is called "Our plan": it shows the plan the game keeps. On match day the game can pick another team by itself.
+
+### Pictures on the pages you use most
+A table that has a picture has a switch over it; the table stays the standard.
+
+- **Squad, On the pitch**: every position with its players, and whether we are covered, have no cover or are short, from the fit men and the places in our Game Plan. The same picture shows another club's squad on its page.
+- **Training, Who is ready**: ready, tired, short of matches or neither, with condition and sharpness for each man, and who is out for how long.
+- **Dressing room, Who plays, who is happy**: who plays little and does not mind, and who wants to play.
+- **Under 21s, The way up**: every youth on his lane, how far he could get, and the levels of our bench and our eleven.
+- **Player card, The years ahead**: his age against the best years of his position, how good he may get and when his contract ends.
+- **Academy classes, What became of them**: a ribbon from every intake year to where its youths are now.
+- **The youth cup** is a bracket.
+- Fixed: the name of a chosen tab could not be read while the controller stood on it; at TV size the controller did not get to the club and the squad number on a player card; long club names ran under the score in a cup bracket.
+
+### The club in pictures
+
+- **Analysis**, a new page of the Office section (the sidebar, a button on Club, "The money in pictures" on Finances). Seven views, LT and RT between them:
+  - **The season**: a wheel with a spoke for every match, goals for and against over the last five matches, and our results by where the other club stands.
+  - **On the pitch**: where both sides spent the match, where our players stood, our game beside that of the clubs we met, and when the shots come.
+  - **The squad**: everybody by age, ability and matches; whose contract ends when; where the wages go.
+  - **Goals**: the scorers in orbit round the ball, goals and assists by player, when the goals fall.
+  - **The climb**: the league as a mountain, the matches left as hills, and the points a match each aim still takes.
+  - **The money**: every sum from where it came to where it went, month by month, and what each hundred we spend goes on.
+  - **Our years**: a house for every season, and who played and scored most for us.
+- **Match facts** have two more views for a match the game counted: The ball (who had it when, the shots by quarter of an hour, both sides' heat maps) and The players (where everybody stood and the grade the game gave him).
+- Technical Area reads more out of a finished match: shots, passes and balls won by part of the match, the share of the ball in every five minutes, the pitch in 140 patches, and grade, place, stamina and distance of every player. Kept with the match in the career. A match that is only simulated has none of it.
+
+### Clubs buy, sell and judge as they do in real life
+75 clubs have the ways they are known for: Liverpool sign hardly anybody over 25, Chelsea build on youngsters, Athletic Club sign only Basque players. Needs the AI transfers module v143 and its file fl27_club_ways.txt.
+
+- **Other clubs follow it in the market** in who they buy, how much they ask for a young player and how they bid for ours.
+- **The board holds us to it** where the club has a rule: an objective on the Club page, a letter when a signing breaks it, and a cost in trust that grows with each one. At a club that signs only its own, the supporters mind as well.
+- **Patience differs**: some boards give a manager more time, others less.
+- **"How this club works"** on the Club page and on the page of every other club that is known for something.
+
+### A club's real way of doing things, all season
+Where a club is known for something in real life (a limit on age, its own academy, buying young and selling dear, big names, players from home, a style), it is felt all season.
+
+- **The first owner and the three-year plan fit it** in new careers. Who buys the club later brings a wish of his own.
+- **The board's papers** say how things are done here, and the verdict in summer says whether the season's signings were the club's kind.
+- **The press** asks about it, and about a signing that goes against it.
+- **Supporters, scouts and the assistant's previews** know it too: a scout says when a player is over our line, and a preview says how the other club works.
+
+Found by reading the letters of a career that changes clubs four times:
+
+- Contracts that run out are told two a day, the best players first, and no longer eight on one morning.
+- Back at a club after years away, the owner no longer judges the plan from before we left.
+
+### What the plan promised and was still missing
+Found by holding the approved plan against the code.
+
+- **A sale of the club takes months.** A rumour in the paper, a word from the chairman, visitors at the ground, and then new owners or a sale that falls through. Not in the first seasons, and seldom at a club that is doing well.
+- **An assistant who leaves finds work elsewhere.** A month or two later another club of the league has him, sometimes a rival, and the preview remembers him when we meet.
+- **Scouts come back to a player** they wrote about a year or more ago and say whether they were right.
+- **The assistant's training plan follows the year**: running in July, short work in the run-in, and in between the idea of the season, where it is one for the training ground.
+- **Building work** raises a question while it goes on, and somebody hands over the keys after four months.
+- **The league over the years**: after the last match the round-up knows a run of titles, the end of one, a rise, a fall or years of going one way. New managers of other clubs are named, with where we met them before.
+- **Job offers know what people call us**, a challenge met makes the next one harder, and a player remembers how his last talks with us ended.
+- **The twelve newer personalities** speak for themselves in contract talks. In new careers they also take form, minutes and results in their own way.
+
+### Every page brought up to the Office
+
+- **Titles**: page names stand in the Office's large letters, and the titles of cards are larger than the text in them.
+- **Tables**: rows have more air on every page. The squad and the league tables use the height of the page, so all 24 men and all 20 clubs are on it without a hole below, and a man in the squad list has his face beside his name where the game's faces are used.
+- **Fixed: the Dressing room's "Key note" and players' reactions to a team talk could show unreadable signs** instead of words. They came packed from the content bank.
+- "Matchday 21" in the calendar is no longer in capitals, the studio names the day of the next match in words, a manager whose name is not known is not followed by his club a second time, the Ballon d'Or points stand in one column, and the last meeting and the biggest win against an opponent have a line each.
+- **Found by the page check at larger text**: names in the treatment room, the board's mood, a team-talk button and the Ballon d'Or are whole again; the league's averages in "Attack and defence" stand where no crest is; what cannot be pressed now is paler but readable in every theme.
+
+### An older save without a copy
+Found by loading saves in every way with everything new going on: owners, plans, decisions, farewell evenings, offers for our youths. With a copy of Technical Area's records, which every save gets, all of it goes back exactly. Without one (the copies were deleted) these stayed behind from the days that have not happened, and are taken back now: a takeover, a challenge the chairman offered, seasons and cups in the past squads and the cabinet, match statistics, the studio, our crowds, and other clubs' new managers. What a career remembers is written down with its day, so a letter about relegation no longer comes twice.
+
+### Every page read again
+Found by the check that reads every page, with the longest names of the real leagues.
+
+- **Long names end in "..." or take the short form** where they were cut in the middle of a letter: the talks list, awards, League centre, Since you were last here, the next match, staff, clubs looking for a manager, the academy's plans and market.
+- **Under 21 table at TV size**: the clubs have room. Won, drawn and lost give way, as they do in a narrow card.
+- **Compare players at TV size**: "Not scouted" lay under the buttons. It stands under the rating now.
+- **Pale words** in the talks list, on a youth who is offered a place and on our matches in the youth cup are readable on every theme. Club badges without a picture are darker, so their letters show.
+- **Pale words, the rest.** Player positions, good and bad figures, league places, our own row in the League centre, the chosen letter and talk, the days behind us in the calendar, the small print of a letter and the papers' names were too faint on some themes. The colours are put right where they are made, so every page has them.
+- **The Office says why the match cannot be played** while the game waits for an answer or is still being read, in place of buttons that did nothing.
+- **"Saved ... ago" speaks of the open career only.** After changing careers it named the other one's save. With no save of this career it says Save the game.
+- **Accounts**: the row "Sponsors" is "Commercial". It holds the club shop and small partners too, so it was never empty while a letter said no sponsor is signed. The Staff page and its buttons no longer say "him" and "his" of a coach, a scout or an assistant who may be a woman.
+- **Seen in pictures from the game**: half a league logo and scraps of crests stuck out from behind the World table; the letters on yellow shirts and dots were white; Club said "the board expects 3" where 3rd was meant.
+
+### The same words less often
+Found by reading ten simulated seasons of a big, a mid-table and a small club.
+
+- **The weekly round-up knows the time of year**: the first three matchdays, the day the title is won, the last day with who went down, and turns between the top and the bottom in between.
+- **This season is held against earlier ones** at the same stage: more or fewer points, the best start or the worst.
+- **The match report** said the same three sentences after every match: our last five, our place, the opponents' record. They have about 140 ways of being said now.
+- Fixed: after a cup tie people talked about points and the table.
+- Fixed: a small club in a bad spell had a demand from the supporters before nearly every match. It is one in three weeks at most, cup ties aside.
+- Fixed: agents asked for 115% more where they meant 115% of the wage, and spoke of "0 months" in the last weeks of a contract.
+- Fixed: a man back from an injury in July had an average rating for a season he had not played in, and clubs that wanted to borrow a player said that he had not started yet, before the first match.
+- Fixed: "finish 1st or better".
+- Fixed: the commentator gave the result of an away match the wrong way round, and a side was called leaky after one match.
+- Fixed: an injury letter could name an ankle and then talk of the thigh, or call a broken bone a strain. Every line knows now where it hurts, and a hernia has its own.
+- Fixed: talk of Saturday's match, a home crowd or a minutes count in the weeks without football.
+- Fixed: the head physio wrote about the club doctor and gave his own name. "The week in the Premier League" has its article now.
+- Fixed: nobody knocks on the office door in the summer holiday, when the training ground is empty.
+- Three letters have many ways to say it instead of one: a bigger club asks for a player, what the window did to the budget, what is asked of a match.
+- 60 more interviews, and a defender, a midfielder and a forward each talk about their own job.
+- Your first week at a club: every coach, scout and director writes his first letter in his own words, over 300 new ones, so no two new careers begin alike.
+- Words this career has never heard come first. Only when a subject has run out of them does it go back to last season's, and then to the oldest.
+- The first sentence of an injury letter, the reasons for the board's target, a player's deadline for his contract and a deal the window shut on have their own lines.
+- More words for injuries and comebacks, press answers, demands, the last hours of the window, agents and the staff.
+
+### Careers that change course
+Found by playing careers with moves, sackings, relegation and promotion, two careers in one install and twenty seasons in one.
+
+- **Relegation and promotion are news.** Nobody at the club ever said a word about either. Now the chairman writes when we play in another division, the season's story can be about the way back or about staying up, and the owner's three-year plan is written again for the new league. A title won a division below is no longer "the title we defend".
+- **An old club knows us when we come back.** The chairman, the board and the supporters remember how it ended and how long ago. The staff do not introduce themselves a second time.
+- **The youths we left grow up while we are away**, a year for every year. They were one year older however long we had been gone.
+- Fixed: a move in the middle of a season filled the inbox with reports of matches our new club had played before we came, up to 23 on the first day.
+- Fixed: a new club could offer us a summer challenge in January, and intake day could be reported in February.
+- Fixed: the moods of the board, the supporters and the players were rounded each time the game was started, so a slow change never came for whoever plays a day or two at a time.
+- Fixed: the goal to turn a profit, or to break even, was left out of the board's papers when the game had just been started.
+
+### Fewer presses
+Found by counting the presses of the everyday tasks with the pad: the day's letters, the next match, a bid, a new contract, the finances, an academy youth.
+
+- **The Menu button (or F1) is the Office, on Continue or Play the match**, from any page. With the tabs over the page that took up to ten presses.
+- **Letters**: the Office's to-do list says how many need an answer and leads to them. The Inbox opens on the first of them, and an answer leads to the next.
+- **Transfers**: "Find a player" beside the views. A deal picked or opened puts the cursor on its first figure, and down from the last one is Send the offer. Talks that ended leave the list after two weeks, not after half a year.
+- **The cursor**: a page no longer starts on Back (B does that), up from a page is its own section in the bar, and LT / RT take the cursor along to the new view.
+- **The week's news**: every story has its title, its date and a line over it. They ran into each other.
+
+### What's new, after every update
+
+- **"What's new" comes once after each update**, also for people who saw it before. It tells the latest update in full, and names what came in the updates they skipped. Before, whoever had finished the walk-through never saw it again.
+- Who comes from 0.9 is asked about the look, as before. Who has chosen one already can carry on, or be shown round again.
+- The tour speaks of the owner's plan, the academy and the challenges. It also names the records of every league, the menu button as the way back to the Office, and Find a player.
+
+### Ten seasons in a row
+Found by playing ten simulated seasons with a big, a mid-table and a small club.
+
+- **Fewer letters that say the same.** A happy player is in the papers once a month at most. Agents ring half as often. The end of a window is one letter, not two.
+- **One letter on Friday.** With "How much happens" at Realistic or Off, the week's small things come together before the weekend: club news, the assistant's notes, friendly interviews, and an agent answered for you when it cost nothing. An ordinary league match is previewed at the end of the match report before it. Cups, rivals, long gaps, anything that needs an answer and anything that goes wrong keep their own letter. More and Full drama have them one by one, as before.
+- **Fewer setbacks.** Three injuries in four had one. It is now about one long injury in six, and as many heal early.
+- **Christmas, New Year, 1 April and five more days** had one letter each, the same every year. Each has ten now.
+- **Quicker late in a career**: a day in the tenth season takes 40% less work than it did. Letters, old results and prizes are not worked out again at every look.
+- **Smaller files**: what a career remembers is cleared of old lines when it is opened, and a season kept for Past seasons no longer carries the prizes of all seasons.
+- **No made-up family news** about real players any more. Those lines are about football now.
+- **More ways of saying it**: bidding wars, a player's word on a bid, injury letters and an assistant who leaves. One bidding war about a man at a time, and nobody speaks to the papers twice in six weeks.
+- **Seasons that differ, not only their words.** Three letters in ten still come in the same week as the season before. It was more than four. What is left is the calendar: windows, awards, the board's verdict.
+  - Decisions are about different men now, and spread over a career. They came from draws that hung together, so a career could have all of them about one man.
+  - The chapters of the season's story, an offered challenge, the trial day, the academy's loans and offers and its monthly report come on other days every year.
+  - Three of the five summer letters come each year, not all five.
+  - An owner's third plan is another one, not his first again. Agents ring on their own days, not all in the same week. A name you were given fades if you do nothing for it.
+- **A rarer star from the academy**: the best clubs get a youth of 85 or more about every third season. It was every second.
+- **How a thing works** (the manager of the month, the monthly rankings) is explained once in a career, not every month.
+- Fixed: after loading an earlier save, stories and decisions from later days were still there, and an old decision could move the budget.
+- Fixed: an offer for a youth we had promoted could still be taken, and paid every time. A youth whose club had left our league could be paid for and never came. Between two clubs his offers can no longer be answered.
+- Fixed: decisions that cost or brought money did not move the transfer budget.
+- Fixed: good news about a player could lower the form of a man who was already excellent, and bad news could lift one who was very poor.
+
+### Player journeys
+What a man has been to the club, from his first match to his farewell.
+
+- **His story with us**, on the player card under Season: how he came, first match and first goal, 50 to 500 matches, 50 to 200 goals, trophies, the armband, and the day he left. Careers that already run have their past read in.
+- **Letters for the big moments**: a youth of ours in the first team, his first goal, a hundred matches, a new captain, an old servant gone. Each takes the place of the next light club letter, so there are no more letters than before.
+- **The last season.** In autumn a player of 34 or more (a goalkeeper of 36) whose contract ends in June may tell you that it could be his last. One man a season.
+- **A farewell evening.** In April you say yes or no. In June it is held, and men who played for you come back for it. If he signs again it is called off.
+- **Afterwards** he may play on elsewhere, or ask in autumn to coach the under 18s.
+- **The academy's letters** come from the content bank now, with about 770 new pieces. After six to eight seasons a little under a third of the wording has been read before. It was more than two thirds.
+- Fixed: a player who left in July had his last season counted twice in what we remember of him.
+
+### A living academy
+The academy's third part.
+
+- **The academy has a level**, one to five stars. It starts from the club's real standing. Money, staff, youth results and the youths themselves are marked every season, and every third summer the level is looked at again. It can fall.
+- **Money helps a little less with every step**, and only while we keep paying. Three times the usual share is worth about three points of potential, after ten years.
+- **Market**, a new page: the best three youths at every club in our league, who keep their names and grow up. In a transfer window we can sign two of them for a fee, if they want to come.
+- **Offers for our youths**, in January and August: the whole fee now, or less now and 20% of his next sale. That money comes years later, with a letter.
+- **The academy**, a new page: its level and marks, how many youths reached the first team, their games and goals for us, what the academy has earned, and the best eleven it has brought through.
+- **Youths who left are heard of again.** In November we hear where two of them play now, and sometimes we were wrong. Years later one may ring and ask for a job. He is then on the coaches' market.
+
+### Your work with them
+The academy's second part.
+
+- **An academy director you appoint**, under Staff, Coaching, with the others. One loves technicians, another athletes, local youths or hard workers, and it shows in the classes. There is a coach for the under 18s too, and the youth coach is now the under 21s coach.
+- **Our work**, a new page under Squad, Under 21s: a personal plan for six youths at a time (his weak side, a new position, strength, his head), a senior who takes a youth under his wing for better or worse, and three youths who train with the first team.
+- **Loans**: in January and August real clubs of the lower leagues ask for our youths of 18 or more. The page says how likely he is to play there. His matches are in the monthly report, and in January he can be called home.
+- **The under 18s** have a league of their own, and there is a **youth cup** from December to April. The final has its own evening and its own letter.
+- **The first words** on a new youth, the loan reports and the cup letters come from the content bank and do not repeat themselves.
+
+### Real youths
+The academy in depth.
+
+- **Every youth is somebody**: foot, height, second position, playing style, what he is good at, what he has to work on, and a character. Some bloom early, some late. He can be injured, homesick or out of form, and a few give up football.
+- **The coaches can be wrong**: what he could reach is a range, and it closes in with time and good coaching.
+- **A year at the academy**: a word on the class in February, a trial day in April with about sixteen youths, verdicts in May on those of 17 and 21, first contracts in June, intake day in July.
+- **Squad, Under 21s has four pages**: the group, the trial day, the verdicts and the classes. The academy director decides unless you change it, or you decide everything.
+- **Classes**: every intake year is kept, with what became of each youth, also after he moves up or is sold. A regen who starts at our club joins his class.
+- **A youth kept waiting** for a contract can sign for a rival. It is rare.
+- **Letters**: the weekly under 21s result is part of the academy's monthly report, which changes with the time of year.
+- **Moving up**: a youth takes his height and playing style into the game with him.
+
+### A story for every season
+
+- Every season has a story: one of 24, chosen from where the club really stands, told in five chapters, asked about in the press room and followed by the board's wish of the year.
+- New careers deal their own characters: the same player is a different man in another save. Careers already running keep theirs.
+- Every owner is somebody: six kinds, each with a three-year plan and a wish of their own on the Club page, looked at every summer. An owner who stays asks for something else in the next plan.
+- In July and August somebody at the club may put a challenge to you, out of 34. Take it or leave it on Career, Challenge.
+- Decisions: 181 letters with buttons, and weeks later what came of it. No answer in a week leaves it to the club.
+- The press gives you a name for the way you work, out of 12, with a small effect of its own (Career, The job).
+- The press room, player talks, promises, transfers, loans, contracts, injuries in training, the league round-up and the previews draw on a much larger bank of wording.
+- The paper's match report, scouts' verdicts, the team of the week and letters from other clubs come from the bank too. The weekly round-up turns to something else every week: the side that has moved most, the goals, the wrong end of the lists, the middle of the table.
+- **What we decided comes back.** A year or more after a decision, a letter says what has become of it: the ball youth who is an under-12 now, the tree nobody cut down, the player who got his number. 141 of them, one in six weeks at most, and only about what this career decided.
+- **On this day.** The big wins, the heavy defeats and the wild draws of this career are remembered on their day, a year or more later, with the man who scored in them if he is still here (and if he is not).
+- **The preview remembers.** In half of them the assistant says how it went against this club before: the last result, a run for or against us, a ground where we have never won, a manager we have not met.
+- 13 more stories of a season, 37 in all: the last ten minutes, the corner man, the men who do not start, the old eleven behind the dugout, a club on an island with our name. Each has its own chapters and its own questions in the press room.
+- Fixed: an away match the board only wanted not to lose was announced with words about a win; "9 seasons here" counted one too many in May and June; an assistant who had resigned was still waiting for an answer; the monthly rankings were headed "2033-09".
+- News from the city: 202 stories that fit the time of year, one every three weeks instead of every nine days, so that they last for ten seasons. The 25 there were came back every season.
+- The studio after a match (155 lines instead of 27), what is on a player's mind (264 instead of about 130, none of them about his family or private life), his words in contract talks and his reaction to a team talk come from the bank.
+- How the press room takes an answer, whom it reached, the card on the next opponent, transfer rumours and the end of a private talk have their own wording each time.
+- The press room has 160 more questions, most of them with six answers of their own.
+- Fixed: questions about something you said earlier could read "from in October". Seventeen of them did.
+- Every question in the press room has six answers of its own now, 1,570 questions in all. Before, most shared a handful that did not always fit.
+- Fixed: what you said earlier is quoted back only when it makes sense without the question.
+- Fixed: a bold answer in the press room always counted as a promise, even when its words promised nothing. Now only an answer that says so is held against you: that we win the next match, sign somebody, keep a player or get his signature.
+- Fixed: some interviews in the papers made no sense, because the headline they lean on was left out.
+- Fixed: the papers put answers in a headline that mean nothing without their question.
+- People in the letters and in the press room talk the way people talk: about 6,100 texts read again by a second pair of eyes. Fewer jokes for their own sake, and a joking answer still answers the question.
+- The city news, headlines, transfer rumours, the weekly round-up and the academy letters were read the same way. The round-up says "1 point" in the first weeks, not "1 points".
+- Fixed: the monthly training letter could name a player twice for his form, and an owner could call his three-year plan a failure in the summer the board called the season far beyond the target.
+- Loan requests, deals that ran out of time, deadline day, expiring contracts elsewhere and an assistant who leaves or has finished a course read differently each time too.
+- A round number of matches in charge is said once, not every day until the next match; the rankings bring one letter a month, in words that change, and say so when the same man stays on top.
+- In the summer holiday, from a few days after the last match until July, nobody trains: no letters from the training ground, no decisions and no weekly press call, and every day is a rest day unless you plan one yourself.
+- Fixed: the league's weekly news came back with the same table all through June. A league that has not played is no news now.
+- Fixed: an agent whose player had a month left still warned about "the last six months".
+- Letters from other clubs and from the board begin with your whole name, not "Dear Mr". An assistant who is only standing in signs with his own name, without "Interim:" in front of it.
+- Fixed: "a 81", "a Arsenal FC side" and the like.
+- Fixed: "1 months", "1 matches" and the like, a small letter at the start of a sentence, and a sunburn or a wasp in December.
+- Letters are signed by our own assistant, fitness coach and youth coach. They carried invented names.
+- The letters of every summer, the board's papers and verdict, the assistant's requests, a player's deadline, deadline day and the opening of the window: all from the bank now. They came back word for word every year.
+- Fixed: loading a save again after its day no longer writes that day's city news and transfer news once more, deadline day's news does not come back with every start of the game, and it has its own letter on the day instead of a part in Friday's.
+- Fixed: going back to an earlier save in the same week took the whole week's letter away, also what had come before that day.
+
+### Records and history, and the last pages
+**World: records and history of leagues and cups**.
+
+- **A season's marks**: the widest win, the match with the most goals, the longest runs of wins, without defeat, without a win and without conceding, for a league and for each cup, with the best of all the seasons followed beside them. The game forgets its results every summer; these are written down.
+- **The table of all seasons**: every club's titles, best place, matches, goals and points added up.
+- **More records of a league**: titles in a row, the champion with the fewest points, the most points without a title, the biggest climb.
+- **Cups**: who has been in the finals and how they ended, and our own matches in the cup with the best win.
+
+**The new pages in the new look**.
+
+- **Our work, Market and Loans**: every column fits at TV size. The last one with its buttons was cut off, and the rows of Out on loan did not line up.
+- **The academy's pitch** is as tall as the page has room for, and the coaches' notes go onto a second line instead of shrinking.
+- **A challenge for us** no longer shows an empty card when there is none.
+
+## 0.99.231 (2026-12-25)
+Seen in the game:
+- **Days without a save** showed "Unsaved: 5 game days" right after the game had saved by itself, when Technical Area was shut while the days passed. The day of a save is the game's day now, in the count and in the list of saves.
+
+## 0.99.230 (2026-12-25)
+Seen in the game:
+- **Days without a save** counted a run of a week as one day. They are counted from the date of the save to today.
+
+## 0.99.229 (2026-12-25)
+Seen in the game:
+- **Days without a save** counted two too many when another career was loaded in the same session: the date of the one before was still on the page.
+- The foot of the Office says when the save that was loaded or written last was made, not the newest of any career.
+
+## 0.99.228 (2026-12-25)
+Seen in the game:
+- **The game's own auto-save** does not come after every match, nor on leaving Master League, as Technical Area said it does. The save window and the mark at the top say so now.
+- The foot of the Office read "Saved just now" with a match played since that was in no save. It reads "Unsaved: 1 game day" as soon as a day has passed since the game last wrote a save.
+
+## 0.99.227 (2026-12-25)
+Found by the tests of the next update:
+- **The manager's reputation** moved again with every load of a save made on the day of the weekly look at the job, by up to half a point each time. The look counts once.
+
+## 0.99.226 (2026-12-25)
+Seen in the game on 0.99.224:
+- **"Move on a day: the game saves" did not save**: the day passed and the game wrote nothing, with its auto-save on or off. The save window opens the game's own save screen now.
+- **The count of unsaved days** starts again when a save is loaded; it went on from the save before.
+- The save window says "The newest save" for what is the newest of all slots, not "Last saved", which read as this career's.
+
+## 0.99.225 (2026-12-25)
+Seen in the game on 0.99.224:
+- **Another career loaded in the same session**, at the same club: the season before the manager came was filed as his, with a review and the board's verdict, because his years at the clubs were still those of the career before. They are read first now.
+
+## 0.99.224 (2026-12-25)
+Seen in the game on 0.99.222, on the Office:
+- **The row of facts** is there at larger text too, as long as the page is high enough for it (120% at 1920x1080). At 1280x720 with 120%, and at TV size, the height belongs to the match and the cards.
+- **Names over names on the pitch**: two men who stand close together step apart, so nobody's name or face is covered.
+- **The foot of "Original"**: recent results, what is coming up and the league's best side by side. The next match and, in Match view, the letters are no longer shown twice, and the dates are in words.
+- **Controller**: up from Play the match is the row over it (the clubs, Go to game, Save the game), not the tabs.
+
+## 0.99.223 (2026-12-25)
+Seen in the game on 0.99.222:
+- **The up and down arrows in the league table** compared with the last time Technical Area had looked, which could be many rounds ago: places 1 to 9 all pointed up. They compare with the matchday before now, worked out from the results.
+- **Move on a day: the game saves**, on the day of our match: the run was started although the app said it could not be, and the game was left in its Forward Time menu. It says so and starts nothing.
+- **The save window** put slots of another career at the same club under "This career". It goes by the career now. A slot saved before this version stands under "The other slots" until the game saves it again.
+
+## 0.99.222 (2026-12-25)
+- **The Office as it was before the redesign is back**, as the layout "Original" in the new look. News: the row of small facts (next match, place, last five, our job, the press), "Since you were last here", the headline over the whole width with the **ticker** of the other headlines at its foot, then next match and to do, the league table, and the tiles, board, squad and best in the league. Match: the wide band with both clubs, shirts, form and the days to go, "Go to game", our eleven, to do, table and Inbox. The eight tiles of the old Match view stay out.
+- **More on the other Offices**: one row with the last result, the last meeting with the next opponent, the match after that, the money, the squad and the top scorer. It is left out at TV size and on small screens.
+- **League tables on the Office** show who went up and down since the last round.
+- The transfer window's dates read "1 Jan to 31 Jan".
+- Two long club names on a match card no longer run out of it.
+- With the controller, reading on past the last button of a long page no longer jumps to the footer.
+
+## 0.99.221 (2026-12-25)
+Seen in the game on 0.99.219:
+- **History after a change of club** said "Last season we finished 13th", which was the new club's season before we came. The comparison with last season starts with the first one that is ours.
+
+## 0.99.220 (2026-12-25)
+Seen in the game on 0.99.218:
+- **A move on 1 July**: the first save at the new club filed that club's last season as ours, with a review, and hid the season at the old club. A season belongs to the club where the manager was on 1 May.
+- **Match reports** from a playing before an older save was loaded stayed in the Inbox, also for a match still to come. They go, the match is written up as the game now holds it, and the record against the opponent follows.
+- **Match facts** could show shots and xG of another playing of the match: 3 goals from 2 shots. Shots that cannot belong to the score are left out.
+
+## 0.99.219 (2026-12-25)
+Seen in the game on 0.99.218:
+- **Match day with the game's press conference still open**: the match buttons were grey and nothing said why. To do and "Do this first" say now that the game waits on a screen of its own, and lead back to it.
+- **Continue on deadline day**: the second press counts while the warning is up, not for the rest of the day.
+- With ML_FastForward 2.9: after No to the game's question its Forward Time menu is closed, the run ends, and the note about it comes up.
+
+## 0.99.218 (2026-12-25)
+Seen in the game on 0.99.216 and 0.99.217:
+- **Past seasons** listed players twice when a season had been finished, an older save loaded and the season finished again. A season is filed once now, the later one counts, and files that already hold both are read right.
+- With ML_FastForward 2.8: **No to a question the game asks during a run** ends the run and opens the app with a note. The run stayed on, also through a save loaded after it.
+- With fl27_ai_transfers v141: **players from Serbia, Montenegro, Kosovo and Taiwan** had a wrong nation and flag on their page.
+
+## 0.99.217 (2026-12-25)
+Seen in the game on 0.99.216:
+- **Continue on the Office** still shut the page on deadline day to ask for the second press, and the cursor went to the Office tab. The page and the cursor stay now, as with the Continue at the top.
+
+## 0.99.216 (2026-12-25)
+Seen in the game with the controller at 145% text, card by card:
+- **A long letter read to its end** could not be read back up when its only link stood in its first lines.
+- **While a letter is read**, the cursor waited on Archive, where one press of A put the letter away. It waits on the flag now.
+- The help line says how to get from the list into the letter card by card.
+
+Seen in the game on 0.99.215:
+- **Straight to a date** still stopped after our last match on the way: the home screen also opened the app on the match days, and it lay over the last leg. It stays shut for the whole run.
+- **Continue on deadline day** no longer shuts the page to ask for the second press, and the cursor stays on it.
+- A warning stays up for twelve seconds instead of six, and a run that cannot start opens the app with the reason.
+
+## 0.99.215 (2026-12-25)
+Seen in the game on the GigaPack:
+- **Straight to a date over a cup match** stopped at the cup's tree, which nothing answered. Technical Area answers that screen now, and notes in sider.log when a screen of that family is up that it does not know. When a run is given up, the page says so. (0.99.213 and 0.99.214 were test builds.)
+- **Back at a club managed before**, a Lua error stopped the change of desk: the board's mood, talks and letters of the earlier spell stayed. It used `os.rename`, which Sider's Lua does not have. Since 0.99.154.
+- **Continue on deadline day with a deal still open** asks for a second press, but Technical Area shut at the first one and nobody saw the question. An order that is not carried out now leaves it open, with the reason.
+- **Straight to a date after the last match on the way**: the home screen opened Technical Area just as Fast Forward began to press on, and the run ended days short. The app stays shut from the order on, and says so when a run stops before its day.
+- **A save without a copy of its own** gets one as soon as it is loaded. Loaded again after more days of play, it went back to an older copy and lost a month of letters.
+
+## 0.99.212 (2026-12-25)
+Seen in the game on 0.99.208: **a later save could lose its records after an early one was looked at.** A save from before Technical Area kept a copy for each (before 0.99.157), saved last by an older version, has no copy of its own. Loading a save from before the installation starts afresh and keeps the records aside; loading the later save again then went on with the early save's letters, moods and training. Those records now come back from where they were kept, and the save gets its own copy.
+
+## 0.99.211 (2026-12-25)
+Seen in the game on 0.99.208: **the first load of a save could stop that day's moods halfway**, with "One part of Technical Area hit an error (the day's letters)" on the screen. It happened when the save's letters were written already, the moods were not, and a player had something to tell the papers. The facts of the day are now gathered before the moods, not only with the letters.
+
+## 0.99.210 (2026-12-25)
+**The first Continue of a new career** opened the game's empty match menu (a goalkeeper against a goalkeeper), seen in the game. Technical Area no longer presses the match button on a day without a match of ours, and ML_FastForward 2.7 waits for the home screen instead of giving the start up.
+
+From a check that reads every page in every theme and walks it with the controller (`tools/shots/check.py`, docs/TESTING.md).
+
+- **Staff, Scouting at TV size**: the controller could not get to the scouts for hire. A panel wholly out of sight is not laid out, so nothing knew what was in it; while the controller has the cursor, it is.
+- **Compare players**: "Have a scout watch" was at the foot of a text the controller cannot scroll to. It stands under that player's result now.
+- **The Original office**: "Got it" stood in a corner the controller passed by. It is under the messages.
+- **A letter taller than its card** (TV size): the name in its first lines can be selected before the letter is read on.
+- **Under 21s**: right from a player is the panel beside the list. It went up to the filters.
+- **Words that could not be read**: good and bad in the papers, on white; "Our answer" in a letter on the light sheet; "Refuse" on its button; the studio's verdict on light themes; the blue for "delighted" and marks over 90 on dark themes; the training week's match day; the months to come in the season so far; the season review's examples; initials where a picture or a club badge is missing.
+- **Season's end at TV size**: the home and away card was too low for its text.
+
+## 0.99.209 (2026-12-25)
+**A new career begun from another one**, a fault seen in the game: the first letters at the new club were the old club's under 21 result and academy report, and the welcome was addressed to the old club. The new club's own under 21 letters then stayed away for weeks.
+
+## 0.99.208 (2026-12-25)
+**Under 21s after an older save**, a fault seen in the game: a save of August opened after one of October had a result of round 8 in its inbox, and boys with eight games. Rounds after the loaded day are taken back now. The scores of our own matches up to that day stand; the table and the boys' figures are made again from them. Two more of the kind: the letter about the under 21s' latest match did not come in a second season until they had played more rounds than in the first, and right after a load it could be about the save before. Closes issue 326.
+
+**Continue and Sim to a date** go on when the game itself stops before the chosen day (seen on the standard game: aimed at 22 August, it stopped on the 21st and the app said "Running" without end). ML_FastForward 2.6 presses on after three seconds, up to three times, then ends the run. Technical Area no longer opens over the home screen in between.
+
+**The board's objectives** no longer say "Behind, we are 11th today" in August before the first match.
+
+## 0.99.207 (2026-12-25)
+**Last season's place** was read from the wrong column of our records: it was the number of clubs in the league, 20th for everybody. The press never asked a champion about the title, or anybody about a better or worse season than the last. Found by playing careers in the simulation.
+
+## 0.99.206 (2026-12-25)
+Found by living a career twice from the same save in the test rig.
+
+- **A save from before you installed Technical Area** starts afresh, as on its first day. Until now only part of what later days had written was taken back: training was given to the players a second time, a trophy or a met ultimatum counted twice for the reputation, and Past seasons could show one that had not been played. The records are kept aside, and your later saves keep theirs.
+- **A save whose own copy of our records is gone** takes the last ones written before it, from whichever save they are.
+- **A bad day with the board** counts once. Every load of the same save counted it again, so an ultimatum could come days early.
+- An awards file cut short by a crash stopped the day's work, every day.
+
+## 0.99.205 (2026-12-25)
+**The world's top scorers and assists** had the same fault as the results in 0.99.204: an empty first answer after a load stayed for the whole day. They are asked for again now until they are there.
+
+## 0.99.204 (2026-12-25)
+**Results, form and scorers** no longer stay empty after a save is loaded, a fault seen in the game. Technical Area kept the first answer for the whole day, also when the matches were not read yet. It asks again now until the matches the table counts are there, and forgets the answer when a save is loaded. Goes with version 140 of the transfer module.
+
+## 0.99.203 (2026-12-25)
+Loading an older save without a copy of our records.
+
+- **Money**: the board could take money out of the transfer budget a second time for the same month, a wage bill over the limit was counted a month too many (from the third the board takes money), and a sponsor paid again for a season already paid, with a year gone from the deal.
+- **Contract warnings** that are taken back with the later days are written again when their day comes. They never came again.
+
+## 0.99.202 (2026-12-25)
+Two faults seen in the game.
+
+- **Formations** have the name the game's Game Plan gives them. It goes by positions alone: defenders; DMF and CMF; LMF, RMF and AMF; wingers and strikers. A 4-3-3 could read 4-1-2-3 here.
+- **The letter "Sponsor offers are in"** had stray ">>" and "!!" in its text.
+
+## 0.99.201 (2026-12-25)
+- **Club badges and country flags on a standard game**: every club was a circle with initials, because Technical Area only looked for loose files in Sider's folders and a standard game has its badges inside `Data\dt15_x64.cpk`. They are now read from the game's own archives, the way players' faces already were. Loose files still come first, and nothing is added to the download.
+
+## 0.99.200 (2026-12-25)
+A read through everything since 0.99.187. Each fault shown by a failing test first.
+
+- **An older save without a copy of our records**: its first letters were written before the inbox had gone back to that day. In December came "The transfer window has closed", the board's papers of the summer a second time, a man fit again who had not been hurt yet, and a second academy report. The week's news stopped until the calendar had caught up, and warnings about contracts running down never came again.
+- **Sim to a date over a match day**: leaving for the main menu ends a run that waits for the skipped match. It could have started in another save of the same career.
+
+## 0.99.199 (2026-12-25)
+From the look at 0.99.187 to 0.99.193 in the game.
+
+- **League centre at TV size**: a long club name ran into its gap to the top. When the room is short the bars give way first, then the last five. The figures at the top have the room the league's name leaves, a club name there is no longer tiny or cut in half, and "Round 22" comes before the country. "The big leagues and our country's" goes onto a second line.
+- **Calendar at TV size**: a week without a match was so low that what is on that day lay over the next week.
+- **Calendar**: "Y: sim to it" is only shown once a day to come is picked, when it does something.
+- **Card by card with the pad**: right at the end of a row stays there. In Settings it went from TV to a colour theme, and from Top tabs to HDR screen.
+
+## 0.99.198 (2026-12-25)
+**The press office's news comes once.** A story could stand in the inbox several times when a save was loaded a day after its day, and Deadline day and the day's transfer news came again at every start of the game that day.
+
+## 0.99.197 (2026-12-25)
+Four faults the game showed in the long-running careers.
+
+- **Continue to a date with a match day on the way**: after a match is skipped the game goes on by itself, sometimes as far as your next match. The run to the date was dropped there. It goes on now, skips that match too, and the game's own days end on the date you picked.
+- **The academy report** comes once a month. It came again at every start of the game.
+- **Managers of the month**: loading an earlier save no longer lists a month twice, and an award from after the loaded day is taken back. A list that already has doubles is put right.
+- **The head physio** of a new career is at most a level above the club. A small club could begin with a five-star one it could not pay.
+
+## 0.99.196 (2026-12-25)
+
+- **The save window in FL26 and PES 2021** looked in the folder of Football Life 2027: it showed that game's saves or none, could copy one of them over another, and Technical Area's own copies never followed a save. Each game has its own folder now, and its own backups. When that folder is not found, no saves are shown and nothing can be copied.
+- **The installer and PES 2021**: Sider there is usually a folder of its own, and the installer refused it. Choose the folder of `sider.exe`.
+
+## 0.99.195 (2026-12-25)
+With the pad, right along the row of a page's views (Squad, Transfers, Finances) goes from one view to the next, then to the button at its end that opens the game's own screen. It went straight from the first view to that button.
+
+## 0.99.194 (2026-12-25)
+From walking the everyday tasks press by press in the test rig.
+
+- **Letters that need our answer** stay in their block, and in the count on To action, until they are answered or their date has passed. Opening one was enough to lose it.
+- **Letters with the pad**: right from the list is the letter's answer, and left goes back to that letter. They were the flag and the archive button, and whichever letter stood beside the button.
+- **Talks**: down from the figures is Send the offer. It was Walk away. At TV size what has been said so far stands under the terms, not beside them one word wide.
+- **Matchday**: the page starts on Go to the match, The game plan, Team talk and The press. Down from Back went past them.
+
+## 0.99.193 (2026-12-25)
+Two more faults the game showed in a long-running career.
+
+- **Club records** hold every match since you took over. When Technical Area first saw a career some days into the job, the matches of those days were missing. They are added at the next change of day. The runs without defeat are counted in the order of the matches.
+- **Dates**: letter titles say December 2026 and no longer 2026-12, and Continue, a running calendar and a promoted player's card show dates in the format you chose.
+
+## 0.99.192 (2026-12-25)
+
+- **Long letters with the pad**: up and down read the open letter and stop at the player, club or picture it is about. At TV size he could not be reached, and moving on from him went to the list. Right from the list goes into the letter, no longer to the News page button over it.
+
+## 0.99.191 (2026-12-25)
+
+- **Letters after a crash**: when the game was shut at the very moment the story file of a career was being written, the half line it left stopped the day's letters for good. It is taken out when the career is opened.
+- **Install check**: ML Home and ML_FastForward in another place in sider.ini are only noted. They work wherever they stand.
+
+## 0.99.190 (2026-12-25)
+
+- **Install check**: Technical Area looks for its modules, their order in sider.ini, the settings it needs, every folder of the download, the content bank and the game version each time it opens. What is missing or in the wrong place is named on the Office and in Settings, Inbox, saving and help, with what to do about it. It changes nothing.
+- **Copy the install check** gives a short text for a comment or a message, without any name or folder of yours. The same text is in `modules\technical_area\install_check.txt`, also when the app cannot open.
+- **Report a problem** begins with that text, and your Windows user name is taken out of the log lines.
+- The installer refuses a transfers module older than v131: this version needs the career addresses that came with it.
+
+## 0.99.189 (2026-12-25)
+
+- **Light themes**: everything that was pale gold, silver or white on a light card can be read: the awards, the leading scorers, the board's target in The season, the corners of Attack and defence. The head of a league table is white on the competition's colour.
+- **Board objectives**: a tile is as tall as its words need. At TV size the longest one lost its last line.
+- **Medical**: the weeks under Back in the coming weeks no longer run into each other.
+- **Matchday**: the dates of our last meetings are written out.
+
+## 0.99.188 (2026-12-25)
+
+- **Good news about a player** could lower the form of a man who was already excellent, and bad news could lift one who was very poor. Now good news never makes him worse and bad news never makes him better.
+
+## 0.99.187 (2026-12-25)
+A read through everything since 0.99.163. Each fault shown by a failing test first.
+
+- **Pages after loading a save again**: with the same day loaded a second time, staff, finances, transfers and more than twenty other parts of the app stayed empty until the next day. Needs fl27_budget 6.20 for the budgets themselves.
+- **Sim to a date over a match day**: when the skipped match was not finished within two minutes, the rest of the run stayed waiting and could start after a later match, or in another career. It is for that career and that match only.
+- **A content bank copied in part** (one of its two files missing or from another version) stopped the inbox and most pages. It now counts as missing, and a note in the app says to install again.
+
+## 0.99.186 (2026-12-25)
+
+- **Light themes**: the gold names of players rated 85 and more are dark enough to read, and so is the player type on a player card.
+
+## 0.99.185 (2026-12-25)
+
+- **Controller, card by card**: down from a card taller than two screens goes to the next card (it jumped up to the search), and a card entered with A is read to its own end and not left.
+- **Controller**: a column that has more below is read on before down leaps into the column beside it (Past winners on a cup's page).
+- **Season road**: the board's target stands on the scale at the left, and its name never sits on a result: where the full name has no room it is shortened or left out.
+
+## 0.99.184 (2026-12-25)
+Faults the game showed in a long-running career.
+
+- **Injuries** change once. When a save from the day of a setback was loaded, the same setback was drawn again on top of the saved days: a man with 11 days left had 16, and two letters about it. The same held for an early return.
+- **Club records**: loading an older save takes out the matches played after it. A save from December showed a match from February.
+- **Formation**: the Office, the Club page and the Game plan give the same name for the same shape. The defenders are one line, as in the game's own Game Plan. A 5-2-2-1 read 7-2-1 in the Office and 3-2-2-2-1 on the Game plan page.
+
+## 0.99.183 (2026-12-25)
+What the first round in the game showed about the new look (0.99.172 on a standard FL27: all six Offices, the themes and the pages opened without errors).
+
+- **TV size**: Play the match is back in the bar at the top. The search box makes room for it; with the sections across the top it reads Play.
+- **Long pages with the controller**: where a long table or text has nothing to select, down reads on instead of stopping. At TV size the League centre ended a quarter of the way down.
+
+## 0.99.182 (2026-12-25)
+
+- **Letters** from the assistant, the fitness coach and the under 21s coach are signed by the people on the Staff page. They carried invented names.
+- **Our eleven** on the match page marks an injured man and says that the game picks somebody else before kick-off. The plan still showed him, and the game's own line-up did not.
+
+## 0.99.181 (2026-12-25)
+Loading an older save that has no copy of our records, for example one from before Technical Area kept copies (issue 99).
+
+- **Finances**: the days between the older save and the later one were paid twice. The season's accounts are worked out again up to the day of the save. Prize money already paid for the league stays.
+- **Career**: a season that had ended in the later save is open again, so it gets its review, its verdict and its place in the history when it really ends.
+- **The papers**: rumours, headlines and interviews dated after the save are gone, and so are later lines under Board and supporters, Why.
+- **The assistant** no longer waits for an answer to something he asked after the save.
+- **Large text on a small screen**: the hints at the bottom leave out the last ones when there is no room, and the Inbox search says "Search". They were cut off (issue 96).
+
+## 0.99.180 (2026-12-25)
+- **Speed**: our squad, a club, a table and a Game Plan are read once in a look at the game, not four to ten times. In the test rig that is a fifth less time spent reading the game; the time in the game itself is still to be measured.
+
+## 0.99.179 (2026-12-25)
+Two finds from ten simulated seasons with a big, a mid-table and a small club.
+
+- **One Ballon d'Or winner.** Every May the letter named one player, and the award and the higher rating went to another. The letter had an older sum of its own. Now all three are the winner of the race on World, Awards.
+- **Lighter days**: the inbox file is written once at the end of a look at the game, not after every letter of the day. That was a third of the longest look of a day. No letter waits longer than the frame it came in.
+
+## 0.99.178 (2026-12-25)
+Faults found by playing on a standard FL27.
+
+- **Finances**: a new career's income is worked out once the board's target is known. Before, it could be fitted to the club's place in a table nobody had played in yet, and stay there. Careers from before keep the fit they have.
+- **Sim to a date**, straight to it, from a day we play: today's match is skipped first and the days run on after it. The match screen opened and the run ended there.
+- **The board's letter** is called "The board's objectives, signed without us" (or "signed"), so it is not taken for the sponsors.
+- The advanced instruction **Wing Back** has its name.
+
+## 0.99.177 (2026-12-25)
+Staff cost what a club our size can pay.
+
+- **Small clubs**: a club whose squad earns less than 50M a year in all now pays that much less for its assistant, scouts, coaches, scouting trips, scout files, the assistant's course and his staff request. An assistant at a League Two club asked for 65,000 a week, twice what the whole squad earned; now he earns about 2,300.
+- **Big clubs**: nothing changes.
+- **Careers under way**: contracts and candidates at a small club are brought down once, on the first day after the update. An offer or pay talk that was open then starts again. Money already spent stays spent.
+- The pay sliders for staff move in smaller steps when the wage is small.
+
+## 0.99.176 (2026-12-25)
+
+The pictures over letters and in the papers. **This version needs the new `scenes` folder**: its pictures are JPEG files now.
+
+- **No picture comes back before the others had their turn.** A letter used to take one of five by chance. Now up to nineteen pictures suit a subject, the career remembers which it has shown, and the season decides too: Christmas lights in December, autumn leaves in November. In a simulated season of 323 letters 114 pictures were seen instead of 75, the most frequent one 7 times instead of 21, and never twice within ten letters (76 times before).
+- Training letters and reminders have a picture too. The week's news shows the league, a reminder about an agent shows the agent.
+- **A smaller download**: the scene pictures take 25 MB instead of 93, with better colours. Three of them had a white frame and are cut clean.
+- **Less memory**: only the picture on show is loaded, not all of its kind, and it is let go when it has not been drawn for a while.
+
+## 0.99.175 (2026-12-25)
+The whole update gone through as a new user would: a small club, the first day of a career, two seasons played through, an update from 0.99.163, TV size, and the controller alone.
+
+- **The bar at the top**: Settings and Do this first no longer touch the search button.
+- **League table on World**: at TV size the club names are readable again. The form column gives way when there is no room for both. The league in numbers is only shown where its tiles fit.
+- **Front page**: two clubs with long names stand on two lines instead of being cut, and so does the note when no match is known.
+- **Season road**: the board's target is written where no match is in its way.
+- **Season page**: the chapters are numbered without gaps, the two labels of the points graph keep clear of the lines and of each other, a table that is not finished is called The table so far, and the managers of the month go on to a second row.
+- **Finances**: the months under The season so far no longer run into each other.
+- **Training**: down goes from the filters straight to the players, without A first.
+- **Staff**: the form for a match instruction stands above the list, on the first screen, and an interim assistant keeps his name at TV size.
+- **Head to head**: the goals are no longer cut at TV size.
+- **Fixed**: the letter about the window named it "summer-2026". On the first day at a new club the season's own card could show for a moment.
+
+## 0.99.174 (2026-12-25)
+Every button within reach of the controller. A new check presses every direction from every button of a page and names what no press reaches; it went over all pages, the six Offices and the pop-ups, with cards as one page and card by card.
+
+- **Down** from a card is the card under it, not a taller one beside it, and it goes on to what is further down the page before it goes to another column.
+- **Left and right** reach a panel beside even when its buttons are further down than its first screen (the scout's reports), and run along a row of the training table to the player's name.
+- **Up** from the first cards of a page is the Back button or the row over them, before the bar.
+- **The Dugout**: every man on the pitch can be selected. **The Original**: the coming matches too.
+- **The accounts in full** scroll with up and down. The cursor went onto the table's headings and was not seen.
+
+## 0.99.173 (2026-12-25)
+A new walk-through (issue 278).
+
+- **Five cards at the side of the screen**: the button names, the text size (at a desk or on the TV), the colours with our club's own among them, and the Office layout. The page beside the panel changes as you move from one choice to the next. Hold LT (F3) to see the whole page. B takes a choice back.
+- **Show me round** at the end goes through the nine pages, each with one thing to try.
+- **Once for everybody**, not in every new career. If you come from an older version, one card says what is new, and your theme and text size stay as they are.
+- **Shut half-way**, it opens at the same card next time. Settings, Inbox, saving and help, plays the walk-through or What's new again.
+- **Fixed: the pad lost the card.** After the first change of page the cursor was on the page behind, and A pressed things there. The panel keeps the pad now, in both ways of moving.
+- **Fixed: two welcomes at once.** The new club's welcome and the other pop-ups wait until the walk-through is over.
+- The Club colours tile in Settings shows our kit's colours before it is chosen.
+
+## 0.99.172 (2026-12-25)
+The new look on every other page (third part of issue 280).
+
+- **Readable text**: nothing on the pages is smaller than 18 pixels on a 1080p screen at 100% now (about ninety labels were).
+- **Tables** keep a margin at both ends, and names that are too long end in "..." where they ran into the next figure.
+- **Letters at TV size**: the picture gets lower, or goes, so that the words are on the first screen. A letter from the board showed only its picture.
+- **Finances**: the cards at the top say what fits, the rings and their lists stand clear of each other, and the season's card is short to read.
+- **Calendar**: months of six weeks fit on the page.
+- **Light themes**: paper names, tags in the Inbox and the club names over Matchday can be read.
+- **The pad**: left and right stay on the page; the bar over it is up. Right at the end of a row went up to the bar, and one press further into the clock's menu. Up from the first row of that menu goes back to the clock. Transfers starts on the open page and not on the first name of a list.
+
+## 0.99.171 (2026-12-25)
+The standard FL27, and the other games on the same engine. Seen working in the game on a new career.
+
+- **Standard FL27** (without the GigaPack): Technical Area said that the transfers module was not running and then stopped updating, because that module knew the tables of a career for the GigaPack only. It knows them for the standard game now. This needs `fl27_game.lua`, which comes in the download and loads before the transfers module.
+- **Continue and Sim to a date** work on a new installation. The folder that they work through (`content\ml-immersion\bridge`) was missing.
+- **A career that cannot be read** shows empty pages. One of them raised an error, and Technical Area stopped updating.
+- **SP Football Life 2026 and PES 2021**: the installer takes them too. Nobody has tested them, and the installer and Technical Area both say so. Where the game's own code is not the one we know, Technical Area only shows the career and changes nothing in it.
+
+## 0.99.170 (2026-12-25)
+Six Offices to choose from (second part of issue 280).
+
+- **Matchday** is the standard one: the next match across the top with Play, Simulate, the scouting report and the game plan, and under it what waits for you, the table, the Inbox and where we stand.
+- **Control room**: every number at once, for a big monitor. **Dugout**: our eleven on the pitch, with the plan and the injured under it. **Front page**: the story of the club as a newspaper front. **Season road**: the way behind us and the way ahead, with the forecast. **Original**: the Office as it was, in the new look, with its News and Match views.
+- **Choose it** in Settings, Look and screen, The Office, or press Y (F3) on the Office to go to the next one. It is remembered.
+- **Play first**: the cursor starts on the button that takes you to the match, on every one of them. Up and down stay in their column.
+- **The foot of the Office** shows the last save, the transfer window and the media room.
+- Before the club's figures are there (the budget module off, or the first day after loading) the Office shows what it does know. It was an empty page with one sentence.
+- **The pad**: down reads a page to its end before it goes to the line at the foot, right goes along a row before it goes up to the bar, and A shows where the cursor stands if you have not moved it yet.
+
+## 0.99.169 (2026-12-25)
+Letters, papers and commentary that do not repeat themselves (issue 284).
+
+- **Match reports**: about 160 verdicts by the kind of result, new lines on the run we are on and the week ahead, and their own lines for derbies. After a jump of the calendar each report talks about its own match.
+- **The commentary**: about 170 lines, where it had 15.
+- **The league round-up** knows what changed since last week: a new leader, how many weeks a club has been on top, and how many places we moved.
+- **Press room and papers**: about 160 headlines, and new words for the verdict, the room, the stands and the boardroom.
+- **Players' interviews**: 90, chosen for the player (his age, his goals, how much he plays, what is on his mind), where there were nine.
+- **Match previews, contracts, agents, injuries, the assistant, the fitness coach and the lighter side of club life** have several times more wording.
+
+## 0.99.168 (2026-12-25)
+Seasons that do not repeat themselves (issue 284).
+
+- **The press room** has more than 800 questions, where it had about 60, and more than 1,000 answers. What you have heard is not asked again for three seasons, as long as there is something new to ask. The reporters pick what fits: the score, the last meeting with the next opponent, their manager, last season's finish, the time of year.
+- **They remember what you said.** A bold or an honest answer can come back months later, when it has turned out right, or wrong.
+- **Players who left** come back. When we meet a club with a former player of ours, the room and the papers know what he did here, when he went and for how much. The papers also follow how the ones who left are doing. It works for careers already under way.
+- **New rivals.** Heavy results, cup ties and players who changed sides can turn an ordinary opponent into a rival. It fades again when nothing happens.
+- **Something happens at training**: more than 80 stories instead of 18, chosen for the player: his age, his position, new here or not, on the bench or worn out. The same player is left alone for two months, and a story is not told twice in four seasons.
+- **The board's wish for the year** shows how it stands and is judged in the summer (issue 277). Only two of the styles signed with the board counted before; a fortress at home, developing a player, points off the clubs around us, a young player brought through and a quiet dressing room never did.
+
+## 0.99.167 (2026-12-25)
+One look for every page (first part of issue 280).
+
+- **New letters**: Sofia Sans, with Sofia Sans Extra Condensed for page titles and big figures. They come with Technical Area, so it looks the same on every PC. Text is larger: 20 px at 1080p.
+- **Nine colour themes** in place of the fourteen: Technical Area (standard), Broadcast, Floodlight, Cup final, Pitchside, Claret and sky, Programme, Away kit and Club colours. If you had one of the old ones, you are on the nearest new one.
+- **Settings, Look and screen**: the themes as small screens in their own colours, Monitor or TV, text size from 80% to 150%, and good and bad in blue and orange if green and red look alike to you. "Layout" is now called "Menu".
+- **Cards** stand out from the page, with a plain title in ordinary letters instead of a coloured band in capitals.
+- **One kind of button**: the one that does the thing is in the theme's colour, the others are plain, and a refusal has its word in red.
+- **Names that lead somewhere** are plain until the cursor is on them. They were all underlined.
+- **The buttons of the pad** stand in small keys in the line at the foot and beside the views.
+- **Pop-ups** darken the page behind them. The page turned pale grey.
+- **The whole screen** is used. It was 97% each way.
+- **New installs start with the top tabs.** Your own choice stays.
+
+## 0.99.166 (2026-12-25)
+Faults of the academy (issue 279).
+
+- **Names from everywhere**: the academy of a Belgian, Danish or Japanese club has boys with names from there. Only nine countries had names before, and every other club was filled with foreigners.
+- **What you invest shows**: the pull with young players fades by a quarter each season and is topped up by the league place, the academy budget, the youth facilities and the assistant's youth work. It used to fill up in a few years whatever the club spent.
+- **A promoted boy keeps his own potential**. He went into the game with the top of the coaches' guess, about four points too high.
+- **Boys too old for the under 21s** no longer vanish. The academy report in May names those in their last weeks at this level, and the letter of intake day says who left and what became of him.
+- **Other clubs' under 21s** are the same boys next season, a year older and further on, with new ones for those who left. They were all replaced every summer.
+- **The youth coach** brings the under 21s on as well: his stars change how fast they improve.
+- **The board's own gift to the academy** can reach stages six and seven.
+- **Settings**: "Where young players come from" is gone. It never did anything.
+
+## 0.99.165 (2026-12-24)
+Faults found in the game on 0.99.163.
+
+- **Career, The job**: the pad reaches "Call the move off" after "Take the job". When the item under the cursor goes away, the cursor goes to the nearest one in the same panel.
+- **Agreeing a move** costs nothing at the club we are at. Calling it off costs 15 points of the board's confidence, 12 of the supporters' and 3 of our reputation, and the button says so before it is pressed. A move that falls through by itself costs nothing.
+- **Buttons that ask twice** on The job say "Press again" the second time.
+- **One chairman**: the letters are signed by the same chairman and finance director who sit in the boardroom. A club that writes to us is signed for by its own board, and those people are there if we take the job.
+- **Board confidence**: no league position before the league has started.
+- **End of season review** opened after 1 July showed the empty figures of the new season. It is put together from the final table, our results and the squad's last figures, and kept under Career, Past seasons. What was not kept is said to be missing.
+- **The game's Negotiations** can be opened from Transfers at any time, and from Settings, The game's own screens.
+- **Finances, The boardroom**: the board's mood opens its reasons with the pad.
+- **World, The squads**: down from a heading is the first row. It went to the club with the longest name.
+- **B after LB or RB**: leafing through the pages is one step back, to where it began.
+- **Transfers, Shortlist**: with nobody on it, the page shows where our squad is thin.
+- **The new season box** is as high as what is in it, and also shows how old the squad is, the supporters and the seasons before the last one.
+
+## 0.99.164 (2026-12-24)
+Ways of the pad and empty space, found in the game on 0.99.163.
+
+- **Office, News view**: the row under the club's name (the next match, our place, the job, the media room, Match view, Saved) could be used with the mouse only. The pad reaches it now, down from the club's name.
+- **Finances, The boardroom**: down on a card taller than the page reads it to its end. It jumped up to the row of sub-pages, and down again went back.
+- **Going up a scrolled page** passes what is scrolled out at its top before it leaves for the sub-pages or the bar, and the page is then shown from its top. Match view also starts at its top after LB or RB.
+- **Right and left** on a list of headlines no longer go to a line above or below.
+- **Media**: a room with little in it has the other rooms under it, each with its newest headlines, and the press pack beside them. The doors of the press room show their newest headlines too.
+- **The papers, How the press has us**: the names of the papers are whole at large text sizes.
+
 ## 0.99.163 (2026-12-24)
 Old saves keep their own records. Checked in the test rig.
 

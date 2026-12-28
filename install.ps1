@@ -20,8 +20,10 @@ param(
 $ErrorActionPreference = "Stop"
 $here = Split-Path -Parent $MyInvocation.MyCommand.Path
 $LINE = 'lua.module = "technical_area.lua"'
-$NEED_TRANSFERS = 124                # the lowest AI transfers module this Technical Area works with (since 0.99.74)
+$NEED_TRANSFERS = 167                # the lowest AI transfers module this Technical Area works with (TA_INSTALL in technical_area.lua says the same)
 $KNOWN_EXE = @(461007872)            # FL_2027.exe sizes of the game builds the in-memory features were measured on
+# The games it can go into: the program and the name. Only the first has been tested.
+$GAMES = @(@("FL_2027.exe", "SP Football Life 2027"), @("FL_2026.exe", "SP Football Life 2026"), @("PES2021.exe", "eFootball PES 2021"))
 $script:log = @()
 $script:problems = 0
 
@@ -36,7 +38,13 @@ function Done($code) {
     }
     exit $code
 }
-function IsGame($p) { return ($p -and (Test-Path (Join-Path $p "SiderAddons\sider.ini"))) }
+# where Sider is for the folder given: Football Life has it in SiderAddons; with PES 2021 it is a folder of its own, anywhere
+function SiderOf($p) {
+    if (-not $p) { return $null }
+    if (Test-Path (Join-Path $p "SiderAddons\sider.ini")) { return (Join-Path $p "SiderAddons") }
+    if ((Split-Path -Leaf $p) -ne "SiderAddons" -and (Test-Path (Join-Path $p "sider.ini")) -and (Test-Path (Join-Path $p "sider.exe"))) { return $p }
+    return $null
+}
 
 # sider.ini is kept byte for byte: read with the encoding it has, written back the same way, same line ends
 function ReadIni($path) {
@@ -70,35 +78,36 @@ foreach ($d in [IO.DriveInfo]::GetDrives() | Where-Object { $_.DriveType -eq "Fi
     foreach ($f in @("Games\SP Football Life 2027", "SP Football Life 2027", "Program Files (x86)\SP Football Life 2027", "Program Files\SP Football Life 2027", "Games\Football Life 2027")) { $guesses += (Join-Path $d.Name $f) }
 }
 $game = $null
-foreach ($g in $guesses) { if (IsGame $g) { $game = $g; break } }
-if (-not $game -and $GamePath) { Warn ("No SiderAddons\sider.ini in " + $GamePath) }
+foreach ($g in $guesses) { if (SiderOf $g) { $game = $g; break } }
+if (-not $game -and $GamePath) { Warn ("No SiderAddons\sider.ini and no sider.exe in " + $GamePath) }
 if (-not $game) {
     try {
         Add-Type -AssemblyName System.Windows.Forms
         $dlg = New-Object System.Windows.Forms.FolderBrowserDialog
-        $dlg.Description = "Choose the SP Football Life 2027 folder (the one that holds SiderAddons)"
+        $dlg.Description = "Choose the game's folder, for example SP Football Life 2027 (the one that holds SiderAddons). For PES 2021, choose the folder of sider.exe"
         $dlg.ShowNewFolderButton = $false
         while (-not $game -and $dlg.ShowDialog() -eq "OK") {
             $p = $dlg.SelectedPath
             if ((Split-Path -Leaf $p) -eq "SiderAddons") { $p = Split-Path -Parent $p }
-            if (IsGame $p) { $game = $p } else { [void][System.Windows.Forms.MessageBox]::Show("There is no SiderAddons\sider.ini in that folder. Pick the game's main folder.", "Technical Area") }
+            if (SiderOf $p) { $game = $p } else { [void][System.Windows.Forms.MessageBox]::Show("Sider is not in that folder. Pick the game's main folder, or for PES 2021 the folder of sider.exe.", "Technical Area") }
         }
     } catch { }
 }
 while (-not $game) {
-    $g = Read-Host "Folder of SP Football Life 2027 (the one that holds SiderAddons), or Enter to give up"
+    $g = Read-Host "The game's folder, for example SP Football Life 2027 (the one that holds SiderAddons), for PES 2021 the folder of sider.exe, or Enter to give up"
     if (-not $g) { Bad "The game was not found."; Done 1 }
     $g = $g.Trim('"').TrimEnd('\')
-    if (IsGame $g) { $game = $g } else { Warn "No SiderAddons\sider.ini there." }
+    if (SiderOf $g) { $game = $g } else { Warn "Sider is not in that folder." }
 }
-$sider = Join-Path $game "SiderAddons"
+$sider = SiderOf $game
+$own = $sider -eq $game           # a Sider folder of its own: the game itself can be anywhere
 $modules = Join-Path $sider "modules"
 $script:taDir = Join-Path $modules "technical_area"
 $iniPath = Join-Path $sider "sider.ini"
 Good ("the game: " + $game)
 
 # 1. that copy of the game must be closed (another copy running elsewhere does not matter)
-$running = @(Get-Process -Name "FL_2027" -ErrorAction SilentlyContinue | Where-Object { -not $_.Path -or $_.Path -like ($game + "\*") })
+$running = @(Get-Process -Name "FL_2027", "FL_2026", "PES2021" -ErrorAction SilentlyContinue | Where-Object { $own -or -not $_.Path -or $_.Path -like ($game + "\*") })
 if ($running.Count) {
     Bad "The game is running. Close it and run the installer again."
     Done 1
@@ -126,9 +135,9 @@ if (-not $Check) {
 # ---- what this installer manages ------------------------------------------------------------------------------
 # Modules in the order sider.ini must load them. Technical Area needs the transfers module; the others come in the
 # same download when the release carries them. ML Home must load after Technical Area.
-$CHAIN = @("fl27_write_guard.lua", "fl27_ai_transfers.lua", "fl27_budget.lua", "technical_area.lua", "fl27_ml_home.lua", "ML_FastForward.lua")
+$CHAIN = @("fl27_write_guard.lua", "fl27_game.lua", "fl27_ai_transfers.lua", "fl27_regens.lua", "fl27_budget.lua", "technical_area.lua", "fl27_ml_home.lua", "ML_FastForward.lua")
 # Settings files the user may have changed: an existing one is never replaced.
-$KEEP_IF_THERE = @("fl27_ai_transfers.ini", "fl27_ai_transfers_advanced.ini", "fl27_budget.ini", "settings.txt", "ta.ini")
+$KEEP_IF_THERE = @("fl27_ai_transfers.ini", "fl27_ai_transfers_advanced.ini", "fl27_budget.ini", "fl27_regens.ini", "settings.txt", "ta.ini")
 # Other career mods that change the same things in the running game: the module, its name, what overlaps.
 $OVERLAP = @(@("GafferLive.lua", "The Gaffer", "(transfers)"), @("GafferNative.lua", "The Gaffer", "(transfers)"), @("GrowthBridge.lua", "The Gaffer", "(player growth)"),
              @("MLManagerSacking.lua", "Touchline", "(the manager's dismissal)"), @("MLForcedTransfers.lua", "Touchline", "(transfers)"), @("BudgetSetter.lua", "BudgetSetter", "(budgets)"))
@@ -149,23 +158,27 @@ if ($Remove) {
     $keep = @($ini.lines | Where-Object { $l = $_; -not ($drop | Where-Object { $l -match ('^\s*lua\.module\s*=\s*"' + [regex]::Escape($_) + '"') }) })
     if ($keep.Count -ne $ini.lines.Count) { Copy-Item $iniPath ($iniPath + ".before-removing-technical-area") -Force; WriteIni $iniPath $ini $keep; Good ("sider.ini no longer loads: " + ($drop -join ", ")) }
     # files the installer added: modules that were not there before, ML Home's content, TA's shipped data (crests,
-    # portraits, ...). What Technical Area wrote itself (settings, career data, reports) is not in the list and stays.
-    $gone = 0
+    # portraits, ...). What Technical Area wrote itself (career data, reports) is not in the list and stays. The modules'
+    # settings files are in it and stay too, unless -Purge is given: the user may have changed them.
+    $gone = 0; $stay = @()
     foreach ($f in $addedFiles) {
         $p = Join-Path $sider $f
+        if (-not $Purge -and (Test-Path $p) -and ($KEEP_IF_THERE -contains (Split-Path -Leaf $p))) { $stay += $f; continue }
         if (Test-Path $p) { Remove-Item $p -Force; $gone++ }
         $dir = Split-Path -Parent $p      # folders the installer made and left empty (ML Home's content)
         while ($dir -and $dir.Length -gt $sider.Length -and (Test-Path $dir) -and -not (Get-ChildItem $dir -Force)) { Remove-Item $dir -Force; $dir = Split-Path -Parent $dir }
     }
     if ($gone) { Good ("removed the " + $gone + " modules and files the installer had added") }
-    if (Test-Path $manifestPath) { Remove-Item $manifestPath -Force }      # a later install starts a new list
+    if ($stay) { Good ("your settings files stay: " + (($stay | ForEach-Object { Split-Path -Leaf (Join-Path $sider $_) }) -join ", ")) }
+    # a later install starts a new list. The settings files stay on it, so that -Remove -Purge finds them afterwards too
+    if ($stay) { Set-Content -Path $manifestPath -Value @($stay | ForEach-Object { "file|" + $_ }) -Encoding UTF8 } elseif (Test-Path $manifestPath) { Remove-Item $manifestPath -Force }
     $lua = Join-Path $modules "technical_area.lua"
     if (Test-Path $lua) { Remove-Item $lua -Force; Good "technical_area.lua removed" }
     if (Test-Path $script:taDir) {
         if ($Purge) { Remove-Item $script:taDir -Recurse -Force; $script:taDir = $null; Good "the technical_area folder and all career data removed" }
         else {
             $dll = Join-Path $script:taDir "ta.dll"; if (Test-Path $dll) { Remove-Item $dll -Force }
-            Good "ta.dll removed; settings and career data kept in modules\technical_area (run again with -Remove -Purge to delete them too)"
+            Good "ta.dll removed; career data kept in modules\technical_area (run again with -Remove -Purge to delete them too)"
         }
     }
     Say "Technical Area is removed. Modules that were there before it was installed stay." "Green"
@@ -198,11 +211,13 @@ function TransfersVersion($file) {
 }
 
 # 5. what Technical Area needs
-$exe = Join-Path $game "FL_2027.exe"
-if (-not (Test-Path $exe)) { Bad "FL_2027.exe is not in that folder: this is not SP Football Life 2027." }
-elseif ($KNOWN_EXE -notcontains (Get-Item $exe).Length) { Warn "This is a different build of the game than the one Technical Area was measured on. It installs and runs; the features that reach into the game (its own buttons, dismissal) switch themselves off and say so." }
+$found = @($GAMES | Where-Object { Test-Path (Join-Path $game $_[0]) })
+if ($own) { Warn ("Sider is in a folder of its own here, as it is with " + $GAMES[2][1] + ". Technical Area is made for " + $GAMES[0][1] + " and nobody has tested it in another game yet. Back up your saves first. What it does not recognise stays off.") }
+elseif (-not $found.Count) { Bad ("None of the games Technical Area can go into is in that folder (" + (($GAMES | ForEach-Object { $_[0] }) -join ", ") + ").") }
+elseif ($found[0][0] -ne $GAMES[0][0]) { Warn ("This is " + $found[0][1] + ". Technical Area is made for " + $GAMES[0][1] + " and nobody has tested it here yet. Back up your saves first. What it does not recognise in this game stays off.") }
+elseif ($KNOWN_EXE -notcontains (Get-Item (Join-Path $game $GAMES[0][0])).Length) { Warn "This is a different build of the game than the one Technical Area was measured on. It installs and runs; the features that reach into the game (its own buttons, dismissal) switch themselves off and say so." }
 else { Good "game build recognised" }
-if (-not (Test-Path (Join-Path $sider "sider.exe"))) { Warn "sider.exe is not in SiderAddons. Technical Area only runs when the game is started through Sider." }
+if (-not (Test-Path (Join-Path $sider "sider.exe"))) { Warn "sider.exe is not beside sider.ini. Technical Area only runs when the game is started through Sider." }
 
 $ini = ReadIni $iniPath
 foreach ($need in @("lua.enabled", "luajit.ext.enabled", "livecpk.enabled")) {
@@ -220,6 +235,12 @@ if ($tShip -gt 0) {
 } elseif ($tHave -eq 0) { Bad "The FL27 AI transfers module (modules\fl27_ai_transfers.lua) is missing from this download. Get TechnicalArea-<version>.zip from the Releases page; the green Code button on GitHub does not have everything." }
 elseif ($tHave -lt $NEED_TRANSFERS) { Bad ("The AI transfers module is v" + $tHave + "; Technical Area " + $Version + " needs v" + $NEED_TRANSFERS + " or later. Update it first.") }
 else { Good ("AI transfers module v" + $tHave) }
+# Mod Studio has regens of its own and two modules would each rename them: ours stays out unless it was there already
+if ((ModuleLineAt $ini.lines "fl26regen.lua") -ge 0 -and (ModuleLineAt $ini.lines "fl27_regens.lua") -lt 0) {
+    Warn "Mod Studio's regens are on (fl26regen.lua), so the regens module in this download is left out. Promoting players from the Under 21s needs ours: INSTALL.md says how to change over."
+    $skipFiles += @("modules\fl27_regens.lua", "modules\fl27_regens.ini", "modules\fl27_regens_names.txt", "modules\fl27_regens_faces.txt", "modules\fl27_regens_lightbeard.txt")
+    $CHAIN = @($CHAIN | Where-Object { $_ -ne "fl27_regens.lua" })
+}
 foreach ($o in $OVERLAP) {
     if ((ModuleLineAt $ini.lines $o[0]) -ge 0) { Warn ($o[1] + " is on in sider.ini (" + $o[0] + "). It does the same job as Technical Area " + $o[2] + ", so use one of the two in a career. The installer leaves it on.") }
 }
@@ -302,7 +323,7 @@ else {
             Bad "sider.ini could not be changed safely and was put back. Add the lines by hand (see INSTALL.md)."
             Done 1
         }
-        Good ("sider.ini: " + ($changed -join ", ") + " (the file as it was: sider.ini.before-technical-area)")
+        Good ("sider.ini: " + ($changed -join ", ") + " (sider.ini.before-technical-area is the file from before Technical Area)")
     } else { Good "sider.ini already loads everything in the right order" }
 }
 Set-Content -Path $manifestPath -Value $manifest -Encoding UTF8

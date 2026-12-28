@@ -1,0 +1,540 @@
+academy/advice|0|2833|5 seasons
+academy/away|2833|1467|never
+academy/bids|4300|1840|3 seasons
+academy/bye|6140|1033|never
+academy/cupday|7173|2762|6 seasons
+academy/cuplost|9935|3153|never
+academy/cupwon|13088|3512|never
+academy/door|16600|3163|5 seasons
+academy/firstword|19763|5444|3 seasons
+academy/fit|25207|2465|6 seasons
+academy/heard|27672|2017|4 seasons
+academy/home|29689|1753|5 seasons
+academy/hurry|31442|1336|never
+academy/injlong|32778|1892|never
+academy/intake|34670|2146|never
+academy/letgo|36816|2100|never
+academy/level|38916|2130|never
+academy/loanask|41046|2354|never
+academy/loanback|43400|4069|6 seasons
+academy/loanword|47469|3420|3 seasons
+academy/mentor|50889|2038|5 seasons
+academy/open|52927|8198|never
+academy/plan|61125|4904|5 seasons
+academy/preview|66029|3621|never
+academy/quit|69650|1119|never
+academy/ring|70769|3533|never
+academy/share|74302|1787|4 seasons
+academy/signed|76089|1860|never
+academy/signedin|77949|1015|never
+academy/slump|78964|2804|5 seasons
+academy/trial|81768|2218|never
+academy/view|83986|7104|6 seasons
+aide/facing|91090|2061|season
+aide/moved|93151|6151|never
+ask/lapse|99302|5921|season
+ask/letter|105223|5772|4 seasons
+ask/no|110995|2216|4 seasons
+ask/yes|113211|2534|4 seasons
+board/after|115745|796|3 seasons
+board/alone|116541|725|4 seasons
+board/chase|117266|886|4 seasons
+board/down|118152|1975|never
+board/longer|120127|1179|2 seasons
+board/meters|121306|1276|season
+board/nothing|122582|493|4 seasons
+board/papers|123075|1545|4 seasons
+board/patience|124620|1879|2 seasons
+board/rule|126499|1050|3 seasons
+board/signed|127549|889|4 seasons
+board/stake|128438|9242|season
+board/unsigned|137680|561|4 seasons
+board/up|138241|1769|never
+board/way|140010|6774|4 seasons
+board/why|146784|2273|5 seasons
+challenge/offer|149057|9092|never
+chem/read|158149|3157|60 days
+chem/row|161306|2410|2 seasons
+chem/sat|163716|779|60 days
+chem/satbad|164495|552|60 days
+chem/tune|165047|3198|season
+choice/club|168245|91987|never
+choice/player|260232|40603|never
+choice/works|300835|13336|never
+choice/years|314171|35236|never
+city/news|349407|95232|never
+club/ago|444639|9875|never
+club/date|454514|15879|never
+club/fun|470393|22197|never
+club/mile|492590|1669|never
+comm/end|494259|21489|season
+comm/ours|515748|4230|season
+comm/theirs|519978|2713|season
+crisis/choice|522691|13826|never
+crisis/end|536517|22629|never
+crisis/mid|559146|6827|never
+crisis/start|565973|29797|never
+crisis/still|595770|4867|never
+deal/again|600637|4245|season
+deal/agent|604882|11596|season
+deal/bidwords|616478|5017|season
+deal/bigger|621495|1788|season
+deal/ends|623283|3300|season
+deal/fallen|626583|1022|60 days
+deal/loanagainst|627605|1353|season
+deal/loanask|628958|1412|season
+deal/loanfor|630370|1900|season
+deal/runs|632270|1100|season
+deal/wait|633370|8659|season
+deal/wants|642029|6630|season
+deal/war|648659|4422|2 seasons
+demand/ask|653081|2192|season
+demand/met|655273|1822|season
+demand/missed|657095|1828|season
+event/day|658923|82041|4 seasons
+fashion/end|740964|3879|10 seasons
+fashion/start|744843|7860|10 seasons
+fashion/year|752703|3852|10 seasons
+finance/room|756555|2496|4 seasons
+first/ability|759051|831|2 seasons
+first/am|759882|1501|2 seasons
+first/amyou|761383|1050|2 seasons
+first/fans|762433|830|2 seasons
+first/hello|763263|2669|2 seasons
+first/level|765932|3433|2 seasons
+first/luck|769365|788|2 seasons
+first/money|770153|633|2 seasons
+first/nocount|770786|722|2 seasons
+first/patience|771508|1550|2 seasons
+first/promise|773058|1185|2 seasons
+first/roomcold|774243|532|2 seasons
+first/roomend|774775|972|2 seasons
+first/roomlook|775747|476|2 seasons
+first/roomopen|776223|872|2 seasons
+first/scout|777095|743|2 seasons
+first/scoutbye|777838|522|2 seasons
+first/scoutneed|778360|683|2 seasons
+first/sees|779043|9442|season
+first/self|788485|9105|2 seasons
+first/squad|797590|1553|2 seasons
+first/want|799143|1340|2 seasons
+first/welcome|800483|1652|2 seasons
+first/why|802135|1680|2 seasons
+first/whyopen|803815|477|2 seasons
+foe/end|804292|1534|6 seasons
+foe/moved|805826|2145|6 seasons
+foe/start|807971|4625|12 seasons
+foe/turn|812596|1707|6 seasons
+head/broadsheet|814303|11726|3 seasons
+head/finance|826029|2247|3 seasons
+head/local|828276|5541|3 seasons
+head/radio|833817|5016|3 seasons
+head/tabloid|838833|8020|3 seasons
+head/tv|846853|4298|3 seasons
+iv/again|851151|1347|3 seasons
+iv/bad|852498|8940|3 seasons
+iv/goes|861438|1589|3 seasons
+iv/good|863027|51400|3 seasons
+iv/vowed|914427|1363|3 seasons
+job/leftchallenge|915790|425|never
+job/no|916215|1679|3 seasons
+job/offer|917894|5012|3 seasons
+journey/ask|922906|1883|never
+journey/captain|924789|2889|never
+journey/coach|927678|1725|never
+journey/debut|929403|3021|never
+journey/evening|932424|4191|never
+journey/firstgoal|936615|2369|never
+journey/goals|938984|2593|never
+journey/gone|941577|1969|never
+journey/last|943546|3371|never
+journey/matches|946917|6291|never
+journey/on|953208|1229|never
+journey/stays|954437|1268|never
+last/after|955705|1183|3 seasons
+last/calls|956888|1376|2 seasons
+last/ceiling|958264|1461|3 seasons
+last/contracts|959725|1088|3 seasons
+last/enough|960813|476|3 seasons
+last/grade|961289|2252|3 seasons
+last/hours|963541|2659|4 seasons
+last/morning|966200|999|4 seasons
+last/open|967199|827|3 seasons
+last/phone|968026|590|4 seasons
+late/after|968616|1214|5 seasons
+late/ask|969830|4672|never
+late/comes|974502|1302|5 seasons
+late/gone|975804|781|5 seasons
+late/means|976585|1537|5 seasons
+late/met|978122|820|never
+late/passed|978942|2370|never
+legacy/keen|981312|2868|6 seasons
+legacy/less|984180|2383|6 seasons
+legacy/step|986563|6122|20 seasons
+letter/backchair|992685|2007|never
+letter/backfans|994692|1304|never
+letter/backwhy|995996|1271|never
+letter/derbydrew|997267|1030|3 seasons
+letter/derbylost|998297|1491|3 seasons
+letter/derbywon|999788|1740|3 seasons
+letter/drew|1001528|5461|season
+letter/five|1006989|7850|season
+letter/lost|1014839|6272|season
+letter/next|1021111|28126|season
+letter/place|1049237|9451|season
+letter/run|1058688|27520|season
+letter/week|1086208|4195|season
+letter/won|1090403|8605|season
+life/approach|1099008|2698|never
+life/brokenpress|1101706|1576|never
+life/content|1103282|2668|season
+life/demandmet|1105950|2420|2 seasons
+life/demandmissed|1108370|3005|2 seasons
+life/demandwhy|1111375|7624|2 seasons
+life/interview|1118999|12251|2 seasons
+life/legacy|1131250|1094|3 seasons
+life/options|1132344|2938|season
+life/speaks|1135282|985|season
+life/vowlost|1136267|3026|3 seasons
+life/vowwon|1139293|2134|3 seasons
+life/ways|1141427|2473|season
+life/withdraw|1143900|3549|2 seasons
+me/profile|1147449|9301|never
+medical/ahead|1156750|2560|season
+medical/back|1159310|14253|season
+medical/cover|1173563|8697|season
+medical/guess|1182260|9397|season
+medical/long|1191657|16659|3 seasons
+medical/mid|1208316|11450|season
+medical/out|1219766|2025|season
+medical/ready|1221791|12157|season
+medical/setback|1233948|6468|season
+medical/short|1240416|3541|season
+medical/target|1243957|12343|season
+mind/him|1256300|26769|60 days
+mind/hurt|1283069|3417|60 days
+mind/off|1286486|7511|60 days
+mind/soon|1293997|1675|60 days
+mind/think|1295672|15289|60 days
+move/against|1310961|902|season
+move/arrived|1311863|1166|season
+move/bye|1313029|1202|season
+move/clause|1314231|727|season
+move/clock|1314958|664|season
+move/enough|1315622|740|season
+move/late|1316362|923|season
+move/loanin|1317285|1071|season
+move/notforsale|1318356|2253|3 seasons
+move/recalled|1320609|827|season
+move/renewed|1321436|1071|season
+move/rival|1322507|883|season
+move/rivalbid|1323390|1258|season
+move/rivalout|1324648|873|season
+move/rivalwon|1325521|982|season
+move/short|1326503|866|season
+move/shut|1327369|819|3 seasons
+move/signed|1328188|1211|season
+move/silent|1329399|841|season
+move/theirprice|1330240|1650|3 seasons
+move/walkaway|1331890|767|season
+news/ballon|1332657|3187|never
+news/best|1335844|2304|60 days
+news/bigmove|1338148|1136|60 days
+news/bottom|1339284|19705|season
+news/chase|1358989|16152|season
+news/decided|1375141|3406|3 seasons
+news/down|1378547|3758|3 seasons
+news/famedown|1382305|1841|4 seasons
+news/famein|1384146|1127|5 seasons
+news/fameout|1385273|1034|5 seasons
+news/fameup|1386307|1877|4 seasons
+news/final|1388184|5063|3 seasons
+news/goals|1393247|10600|season
+news/lead|1403847|24732|season
+news/maker|1428579|1138|60 days
+news/middle|1429717|8102|season
+news/motm|1437819|4874|4 seasons
+news/motmo|1442693|2593|3 seasons
+news/mover|1445286|5598|season
+news/opening|1450884|5982|3 seasons
+news/ranks|1456866|4873|3 seasons
+news/scorer|1461739|2503|60 days
+news/totw|1464242|2158|60 days
+news/us|1466400|16362|season
+news/worst|1482762|7501|season
+owner/ask|1490263|3978|never
+owner/fell|1494241|1993|never
+owner/rumour|1496234|5627|never
+owner/sold|1501861|2573|never
+owner/talks|1504434|3584|never
+owner/visit|1508018|3790|never
+paper/again|1511808|1355|season
+paper/crisis|1513163|49589|6 seasons
+paper/elsewhere|1562752|1223|season
+paper/going|1563975|7409|2 seasons
+paper/happy|1571384|2826|season
+paper/noharm|1574210|1249|season
+paper/oldboy|1575459|3925|3 seasons
+paper/oldboyhurt|1579384|2558|3 seasons
+paper/oldboynews|1581942|3871|3 seasons
+paper/rival|1585813|1985|never
+paper/stays|1587798|1057|3 seasons
+paper/unhappy|1588855|1615|season
+pic/scene|1590470|27861|season
+plan/again|1618331|4484|never
+plan/builder|1622815|973|never
+plan/end|1623788|2399|never
+plan/local|1626187|876|never
+plan/quiet|1627063|937|never
+plan/showman|1628000|886|never
+plan/trader|1628886|890|never
+plan/winner|1629776|871|never
+plan/year|1630647|3646|never
+press/ahead|1634293|15683|3 seasons
+press/behind|1649976|10525|3 seasons
+press/boardq|1660501|6106|3 seasons
+press/cold|1666607|6713|3 seasons
+press/contract|1673320|9279|3 seasons
+press/crisis|1682599|10020|never
+press/defence|1692619|5847|3 seasons
+press/derby|1698466|43466|3 seasons
+press/drew|1741932|24074|3 seasons
+press/drought|1766006|6821|3 seasons
+press/exclub|1772827|5012|3 seasons
+press/fanshigh|1777839|22905|3 seasons
+press/fanslow|1800744|7361|3 seasons
+press/fashion|1808105|6999|6 seasons
+press/fixtures|1815104|5599|3 seasons
+press/foe|1820703|4058|3 seasons
+press/follow|1824761|8066|3 seasons
+press/ground|1832827|5141|never
+press/home|1837968|6851|3 seasons
+press/injuries|1844819|8539|3 seasons
+press/legacy|1853358|4634|6 seasons
+press/light|1857992|21547|never
+press/losing|1879539|12250|3 seasons
+press/lost|1891789|34895|3 seasons
+press/me|1926684|42326|never
+press/money|1969010|5515|3 seasons
+press/newboy|1974525|6401|3 seasons
+press/newseason|1980926|9033|never
+press/nextm|1989959|51198|3 seasons
+press/none|2041157|7568|3 seasons
+press/offway|2048725|4394|never
+press/oldboy|2053119|13633|3 seasons
+press/oldboyhurt|2066752|5508|3 seasons
+press/quote|2072260|34678|2 seasons
+press/race|2106938|18887|3 seasons
+press/rule|2125825|5598|6 seasons
+press/sale|2131423|4619|3 seasons
+press/scorer|2136042|7873|3 seasons
+press/shift|2143915|6431|6 seasons
+press/star|2150346|13996|3 seasons
+press/table|2164342|9497|3 seasons
+press/target|2173839|5926|3 seasons
+press/theme|2179765|133954|never
+press/unbeaten|2313719|8814|3 seasons
+press/unhappy|2322533|6063|3 seasons
+press/unveil|2328596|6103|never
+press/veteran|2334699|5388|3 seasons
+press/way|2340087|10348|3 seasons
+press/window|2350435|15931|3 seasons
+press/winless|2366366|10158|3 seasons
+press/winning|2376524|9498|3 seasons
+press/won|2386022|38049|3 seasons
+press/year|2424071|11374|3 seasons
+press/youth|2435445|7891|3 seasons
+preview/ahead|2443336|840|season
+preview/ball|2444176|1402|60 days
+preview/behind|2445578|946|season
+preview/chase|2446524|1379|60 days
+preview/fashion|2447903|3183|2 seasons
+preview/foe|2451086|2295|2 seasons
+preview/formation|2453381|819|60 days
+preview/friendly|2454200|612|60 days
+preview/leaky|2454812|6389|season
+preview/level|2461201|29814|season
+preview/met|2491015|11475|season
+preview/plan|2502490|595|60 days
+preview/setup|2503085|3660|season
+preview/shape|2506745|4917|season
+preview/sharp|2511662|867|60 days
+preview/shift|2512529|3118|2 seasons
+preview/strangers|2515647|3132|season
+preview/strong|2518779|4286|season
+preview/table|2523065|13038|season
+preview/tip|2536103|3935|60 days
+preview/watch|2540038|7544|season
+preview/way|2547582|5596|2 seasons
+preview/weak|2553178|3890|season
+remark/early|2557068|2382|never
+remark/later|2559450|1870|never
+report/cutshort|2561320|440|season
+report/foe|2561760|2319|2 seasons
+report/friendly|2564079|1110|60 days
+report/head|2565189|4729|60 days
+report/how|2569918|9645|season
+report/voice|2579563|7634|season
+report/walkout|2587197|565|never
+room/boardroom|2587762|4290|season
+room/glad|2592052|7677|2 seasons
+room/mood|2599729|11406|season
+room/pass|2611135|1706|season
+room/reach|2612841|5801|60 days
+room/react|2618642|7284|60 days
+room/row|2625926|2290|season
+room/sour|2628216|1464|season
+room/stand|2629680|1954|season
+room/temper|2631634|4106|season
+room/terraces|2635740|4452|season
+room/tonight|2640192|4655|season
+room/upstairs|2644847|6143|60 days
+room/verdict|2650990|12008|season
+room/why|2662998|4947|60 days
+rule/end|2667945|2801|12 seasons
+rule/now|2670746|2969|12 seasons
+rule/over|2673715|1721|3 seasons
+rule/vote|2675436|5599|12 seasons
+rumour/bid|2681035|1141|season
+rumour/link|2682176|805|season
+rumour/poach|2682981|15215|season
+scout/again|2698196|8131|never
+scout/contracts|2706327|1247|season
+scout/view|2707574|2923|season
+scout/way|2710497|2094|season
+scout/why|2712591|1452|season
+shift/end|2714043|3853|12 seasons
+shift/start|2717896|7311|12 seasons
+shift/year|2725207|4586|12 seasons
+staff/course|2729793|1080|season
+staff/coursegain|2730873|883|season
+staff/form|2731756|7186|season
+staff/ignored|2738942|3278|season
+staff/ignorednext|2742220|3277|season
+staff/late|2745497|3642|60 days
+staff/plancheck|2749139|895|season
+staff/quit|2750034|2048|never
+staff/reminder|2752082|5545|season
+staff/scoutno|2757627|811|season
+staff/scoutout|2758438|966|season
+staff/scoutroad|2759404|1281|season
+staff/search|2760685|890|season
+staff/silent|2761575|3815|2 seasons
+staff/squadnow|2765390|3152|never
+staff/standin|2768542|904|season
+staff/stood|2769446|4239|season
+staff/week|2773685|3211|60 days
+staff/worth|2776896|3604|season
+summer/aim|2780500|1048|4 seasons
+summer/allfit|2781548|907|4 seasons
+summer/ask|2782455|3272|4 seasons
+summer/autumn|2785727|1107|4 seasons
+summer/back|2786834|1495|4 seasons
+summer/behind|2788329|1134|4 seasons
+summer/count|2789463|930|4 seasons
+summer/fans|2790393|1328|4 seasons
+summer/friendlies|2791721|1729|4 seasons
+summer/keep|2793450|1704|4 seasons
+summer/money|2795154|1018|4 seasons
+summer/noaim|2796172|468|4 seasons
+summer/nohole|2796640|739|4 seasons
+summer/noknock|2797379|681|3 seasons
+summer/noold|2798060|607|4 seasons
+summer/numbers|2798667|920|4 seasons
+summer/papers|2799587|1403|4 seasons
+summer/planask|2800990|687|4 seasons
+summer/praise|2801677|2035|4 seasons
+summer/ready|2803712|592|4 seasons
+summer/request|2804304|925|4 seasons
+summer/room|2805229|1067|4 seasons
+summer/runs|2806296|638|4 seasons
+summer/short|2806934|796|4 seasons
+summer/shrug|2807730|729|4 seasons
+summer/slowly|2808459|1288|4 seasons
+summer/stands|2809747|1752|4 seasons
+summer/tests|2811499|1105|4 seasons
+summer/way|2812604|3096|3 seasons
+summer/weeks|2815700|2362|4 seasons
+talk/broken|2818062|2019|season
+talk/end|2820081|3449|season
+talk/kept|2823530|2189|season
+talk/knock|2825719|1310|season
+talk/stake|2827029|804|season
+talk/word|2827833|5533|season
+theme/after|2833366|2079|never
+theme/basics|2835445|2461|never
+theme/beauty|2837906|2568|never
+theme/bench|2840474|2574|never
+theme/bigger|2843048|1876|never
+theme/book|2844924|2737|never
+theme/cage|2847661|2579|never
+theme/class|2850240|2423|never
+theme/climb|2852663|1991|never
+theme/corners|2854654|2631|never
+theme/data|2857285|2462|never
+theme/defence|2859747|3272|never
+theme/farewell|2863019|2926|never
+theme/film|2865945|2317|never
+theme/fortress|2868262|1801|never
+theme/fronts|2870063|2798|never
+theme/grass|2872861|2537|never
+theme/grudge|2875398|2005|never
+theme/holders|2877403|2141|never
+theme/hunted|2879544|2927|never
+theme/kids|2882471|1914|never
+theme/late|2884385|2605|never
+theme/lodgers|2886990|2478|never
+theme/names|2889468|3395|6 seasons
+theme/namesake|2892863|2675|never
+theme/nearly|2895538|1809|never
+theme/newman|2897347|2444|never
+theme/quiet|2899791|1556|never
+theme/repair|2901347|2015|never
+theme/reunion|2903362|2623|never
+theme/road|2905985|1836|never
+theme/seconds|2907821|2390|never
+theme/song|2910211|1977|never
+theme/stand|2912188|2400|never
+theme/tongues|2914588|2528|never
+theme/underdog|2917116|2035|never
+theme/walker|2919151|2520|never
+theme/whistle|2921671|2627|never
+train/block|2924298|4126|4 seasons
+train/down|2928424|1074|season
+train/fine|2929498|5401|season
+train/hurt|2934899|3935|season
+train/load|2938834|1417|season
+train/nostep|2940251|1612|season
+train/open|2941863|3510|season
+train/room|2945373|4255|season
+train/skill|2949628|1124|season
+train/step|2950752|3557|season
+train/style|2954309|1090|season
+train/tired|2955399|2139|season
+train/unhurt|2957538|3011|season
+tv/heart|2960549|5589|season
+tv/number|2966138|5347|season
+tv/point|2971485|5331|season
+tv/shape|2976816|5471|season
+verdict/board|2982287|1737|3 seasons
+verdict/chair|2984024|3930|never
+verdict/next|2987954|1418|3 seasons
+verdict/thanks|2989372|584|never
+verdict/title|2989956|608|never
+verdict/way|2990564|1589|4 seasons
+voice/counter|2992153|4444|60 days
+voice/down|2996597|2386|60 days
+voice/no|2998983|4048|60 days
+voice/up|3003031|2570|60 days
+voice/yes|3005601|4591|60 days
+way/signing|3010192|3661|never
+way/welcome|3013853|4396|2 seasons
+window/budget|3018249|2172|3 seasons
+wish/back|3020421|1147|200 days
+wish/club|3021568|1314|200 days
+wish/clubback|3022882|1090|200 days
+wish/player|3023972|1433|200 days
+works/done|3025405|5129|never
+world/boss|3030534|2708|2 seasons
+world/era|3033242|5085|4 seasons
+year/kind|3038327|14137|never
