@@ -6,6 +6,7 @@ Technical Area began with other people's work. None of them made it or answers f
 
 - **CalcioM, PES M and the PESM Coaching Zone** by Fabian Zettl: the largest single influence. The meaning of the game's match statistics, the world map and its data, club challenges, the season told in chapters, "how much happens" and the half-time rules all started from his projects, which he shares under the MIT licence with his notes.
 - **Touchline** by ahmadsk-cell: showed that the game's own dismissal can be reached from a module. Technical Area's sacking stands on that code.
+- **FL Dugout** by SofyanKG: its showcase video gave the ideas for five things in 1.0: teaching a player a skill, rival bids on any day of the window, opponents that change their plan by strength, the assistant's two plans, and the New face button. The ideas only; none of its files or code are used.
 - **LM AI Director** by Adriel: the planner behind the CPU clubs' transfers. Our transfers module is a port of it.
 - **Crow, also known as KonEllin**: found how the game runs its own days, which is what Continue and sim to a date use.
 - **Football Manager, and the career modes of the FIFA and FC games**: the standard for what an inbox, a scout's report, a press conference and a deadline day should feel like.
