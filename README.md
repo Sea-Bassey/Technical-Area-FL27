@@ -9,7 +9,8 @@ Status: **1.0**. Back up your saves before you try it.
 ![Office](docs/images/office.jpg)
 
 **[Download](https://github.com/Sea-Bassey/Technical-Area-FL27/releases)** · [Install](INSTALL.md) ·
-[Every page, with pictures](FEATURES.md) · [How the systems work](docs/systems/README.md) · [What comes next](ROADMAP.md) · [Credits](CREDITS.md)
+[Every page, with pictures](FEATURES.md) · [How the systems work](docs/systems/README.md) · [What comes next](ROADMAP.md) · [Credits](CREDITS.md) ·
+[Discord](https://discord.gg/KhWJ58BSrZ)
 
 ## A week in the job
 
@@ -63,7 +64,7 @@ Releases, not the green Code button: only the zip has the pictures and the modul
 ## Help test it
 
 Play a week of your career and say how it went, also when nothing broke. The
-[tester form](https://github.com/Sea-Bassey/Technical-Area-FL27/issues/new?template=tester.yml) tells us what you play and what you would like to try.
+[tester form](https://github.com/Sea-Bassey/Technical-Area-FL27/issues/new?template=tester.yml) tells us what you play and what you would like to try. Or come and say it on the [Discord](https://discord.gg/KhWJ58BSrZ).
 
 ## Good to know
 

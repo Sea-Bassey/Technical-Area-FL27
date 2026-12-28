@@ -1,1 +1,5 @@
 blank_issues_enabled: false
+contact_links:
+  - name: Questions and help
+    url: https://discord.gg/KhWJ58BSrZ
+    about: Ask on the Technical Area Discord. Bugs are better here, so they do not get lost.

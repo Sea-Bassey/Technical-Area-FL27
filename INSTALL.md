@@ -111,6 +111,8 @@ under Settings, Controls and screens to see its button names.
 
 ## Problems
 
+Stuck on something that is not here? Ask in download-and-install on the [Discord](https://discord.gg/KhWJ58BSrZ).
+
 | What you see | What to do |
 |---|---|
 | Alt+T does nothing | Start the game through Sider, and load a Master League career first. Then open `SiderAddons\modules\technical_area\install_check.txt`: it says what is missing and what to do. No such file means Sider did not load Technical Area: run `install.bat` again |
